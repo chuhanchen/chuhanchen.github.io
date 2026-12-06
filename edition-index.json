@@ -1,5 +1,5 @@
 {
-  "revision": "292428bde1c3756135cb7be3",
+  "revision": "e04fba0b480653a554bb7d6c",
   "channels": {
     "news": 25,
     "military": 25,
@@ -8,11 +8,11 @@
   },
   "articles": [
     {
-      "id": "a03ef933b3def269d9482",
-      "title": "俄外长发长文炮轰欧洲：乌克兰危机的账，该算一算了",
-      "source": "欧亚新观察",
-      "url": "https://news.ifeng.com/c/8yakdfgAupy",
-      "published": "2026-12-05T00:01:00+08:00",
+      "id": "a7fd7b27223d6e938967a",
+      "title": "“读懂中国”圆桌论坛：中国商品卖遍全球，为什么还不等于“读懂中国”？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/GuanChaZheWang/2026_12_06_911109_s.shtml",
+      "published": "2026-12-06 07:02:48",
       "genre": "分析评论"
     },
     {
@@ -32,19 +32,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a1b2bcfb7fcdf93ad8d86",
-      "title": "原创 54岁演员刘丹近况曝光！嫁给日本籍丈夫生下一子，如今婚姻很幸福",
-      "source": "代军哥哥",
-      "url": "https://www.sohu.com/a/1110515853_120695645",
-      "published": "2026-12-05 07:20",
+      "id": "a3752274be070dfbbcc76",
+      "title": "原创 他是女星徐松子的前夫，离婚13年，两人至今单身无儿无女",
+      "source": "细品名人",
+      "url": "https://www.sohu.com/a/1110946424_120617247",
+      "published": "2026-12-06 07:42",
       "genre": "人物与往事"
     },
     {
-      "id": "acc67a95566d240652f0d",
-      "title": "所有国际组织都被拒之门外，特朗普为何把G20开成“闭门会”？",
-      "source": "总编辑时间",
-      "url": "https://original.ifeng.com/c/8yafatk0tuk",
-      "published": "2026-12-04T22:45:11+08:00",
+      "id": "a03ef933b3def269d9482",
+      "title": "俄外长发长文炮轰欧洲：乌克兰危机的账，该算一算了",
+      "source": "欧亚新观察",
+      "url": "https://news.ifeng.com/c/8yakdfgAupy",
+      "published": "2026-12-05T00:01:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -64,19 +64,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a3da1449bf1bfd012c571",
-      "title": "原创 张怡宁最新露面像少女！平凡母亲是她幸福婚姻的推手",
-      "source": "细品名人",
-      "url": "https://www.sohu.com/a/1110102185_120617247",
-      "published": "2026-12-04 07:31",
+      "id": "a1b2bcfb7fcdf93ad8d86",
+      "title": "原创 54岁演员刘丹近况曝光！嫁给日本籍丈夫生下一子，如今婚姻很幸福",
+      "source": "代军哥哥",
+      "url": "https://www.sohu.com/a/1110515853_120695645",
+      "published": "2026-12-05 07:20",
       "genre": "人物与往事"
     },
     {
-      "id": "aade47b3551211510d385",
-      "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/RafaelZerbetto/2026_12_04_911047_s.shtml",
-      "published": "2026-12-04 13:39:30",
+      "id": "acc67a95566d240652f0d",
+      "title": "所有国际组织都被拒之门外，特朗普为何把G20开成“闭门会”？",
+      "source": "总编辑时间",
+      "url": "https://original.ifeng.com/c/8yafatk0tuk",
+      "published": "2026-12-04T22:45:11+08:00",
       "genre": "分析评论"
     },
     {
@@ -96,19 +96,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "ada8dcdcc6700ff17be39",
-      "title": "原创 她是《红楼梦》中的王夫人，丧偶6年住养老院，儿女都是著名演员",
+      "id": "a3da1449bf1bfd012c571",
+      "title": "原创 张怡宁最新露面像少女！平凡母亲是她幸福婚姻的推手",
       "source": "细品名人",
-      "url": "https://www.sohu.com/a/1109620618_120617247",
-      "published": "2026-12-03 07:23",
+      "url": "https://www.sohu.com/a/1110102185_120617247",
+      "published": "2026-12-04 07:31",
       "genre": "人物与往事"
     },
     {
-      "id": "a67baf330a935a85b7437",
-      "title": "美国推进重大审批制度改革，基建困局能否破解？",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8yYH82S4RLc",
-      "published": "2026-12-03T12:07:29+08:00",
+      "id": "aade47b3551211510d385",
+      "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/RafaelZerbetto/2026_12_04_911047_s.shtml",
+      "published": "2026-12-04 13:39:30",
       "genre": "分析评论"
     },
     {
@@ -128,19 +128,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "ab983fce4a5a03ac1f2e9",
-      "title": "原创 她是八一厂著名演员，做饭做来了婚姻，与巫刚离婚后现状如何？",
+      "id": "ada8dcdcc6700ff17be39",
+      "title": "原创 她是《红楼梦》中的王夫人，丧偶6年住养老院，儿女都是著名演员",
       "source": "细品名人",
-      "url": "https://www.sohu.com/a/1109126087_120617247",
-      "published": "2026-12-02 07:32",
+      "url": "https://www.sohu.com/a/1109620618_120617247",
+      "published": "2026-12-03 07:23",
       "genre": "人物与往事"
     },
     {
-      "id": "af95fa3643489bc430d4c",
-      "title": "西班牙政坛“变天”，欧洲右翼为何欢呼？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_01_910580_s.shtml",
-      "published": "2026-12-01 14:18:00",
+      "id": "a67baf330a935a85b7437",
+      "title": "美国推进重大审批制度改革，基建困局能否破解？",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8yYH82S4RLc",
+      "published": "2026-12-03T12:07:29+08:00",
       "genre": "分析评论"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a78ef9d601ccde2c879c6",
-      "title": "智利媒体人布鲁诺：我们只有通往美国的海底光缆，试想哪天被切断，我们怎么办？",
+      "id": "af95fa3643489bc430d4c",
+      "title": "西班牙政坛“变天”，欧洲右翼为何欢呼？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/BrunoSommer/2026_11_30_909571_s.shtml",
-      "published": "2026-11-30 08:21:22",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_01_910580_s.shtml",
+      "published": "2026-12-01 14:18:00",
       "genre": "分析评论"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aefc6f5fd6d6cf69d9830",
-      "title": "江宇舟| 两个美国，多个驴象：中期选举后的角力与共识",
+      "id": "a78ef9d601ccde2c879c6",
+      "title": "智利媒体人布鲁诺：我们只有通往美国的海底光缆，试想哪天被切断，我们怎么办？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/jiangyuzhou/2026_11_30_910200_s.shtml",
-      "published": "2026-11-30 08:20:42",
+      "url": "https://www.guancha.cn/BrunoSommer/2026_11_30_909571_s.shtml",
+      "published": "2026-11-30 08:21:22",
       "genre": "分析评论"
     },
     {
@@ -264,19 +264,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a2995e523adc195b9ec55",
-      "title": "纵容在台协会大放厥词，这个欧洲大国想干什么",
-      "source": "胡锡进",
-      "url": "https://news.ifeng.com/c/8ycMV4qo05b",
-      "published": "2026-12-05T23:28:15+08:00",
-      "genre": "新闻动态"
+      "id": "aefc6f5fd6d6cf69d9830",
+      "title": "江宇舟| 两个美国，多个驴象：中期选举后的角力与共识",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/jiangyuzhou/2026_11_30_910200_s.shtml",
+      "published": "2026-11-30 08:20:42",
+      "genre": "分析评论"
     },
     {
-      "id": "a21fd1610d1fd7515a061",
-      "title": "张维为《这就是中国》第354期：工农红军踏出的山川战略密码",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/ZhangWeiWei/2026_10_25_905649_s.shtml",
-      "published": "2026-10-25 08:23:25",
+      "id": "a697367063de953696261",
+      "title": "美评论员称美方考虑对伊动用核武器，白宫驳斥：他根本不懂军事",
+      "source": "前哨",
+      "url": "https://mil.ifeng.com/c/8xkmZ57RdGv",
+      "published": "2026-11-03T16:33:25+08:00",
       "genre": "分析评论"
     },
     {
@@ -296,19 +296,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af3283549736b4efff2f9",
-      "title": "欧洲央行高官很急：中国进步太快，咱别沦为“旧产业博物馆”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8ycFBCBHG12",
-      "published": "2026-12-05T21:45:25+08:00",
+      "id": "a349a765b413fcd486af9",
+      "title": "“纽约辜负了梁杰才！”美国纽约因为华人厨师遇害爆发大规模游行，要求严惩凶手",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yd2AHWGTcx",
+      "published": "2026-12-06T08:54:26+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a697367063de953696261",
-      "title": "美评论员称美方考虑对伊动用核武器，白宫驳斥：他根本不懂军事",
-      "source": "前哨",
-      "url": "https://mil.ifeng.com/c/8xkmZ57RdGv",
-      "published": "2026-11-03T16:33:25+08:00",
+      "id": "a95ade0a68fde6b99debf",
+      "title": "飞行员培训不统一，“阵风”首降印度航母后麻烦多",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8xk7NX10Bc5",
+      "published": "2026-11-03T06:49:43+08:00",
       "genre": "分析评论"
     },
     {
@@ -328,19 +328,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af193384227c24989187c",
-      "title": "坚信美军能打赢海外战争的美国人，已不足4成",
-      "source": "新华社",
-      "url": "https://news.ifeng.com/c/8ycEV9hdMSo",
-      "published": "2026-12-05T21:16:44+08:00",
+      "id": "a25853e51c7c8794d8d9a",
+      "title": "国产9000公斤级涡扇发动机亮相中国航展",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8ycsffiWLXu",
+      "published": "2026-12-06T06:44:21+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a95ade0a68fde6b99debf",
-      "title": "飞行员培训不统一，“阵风”首降印度航母后麻烦多",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8xk7NX10Bc5",
-      "published": "2026-11-03T06:49:43+08:00",
+      "id": "a21fd1610d1fd7515a061",
+      "title": "张维为《这就是中国》第354期：工农红军踏出的山川战略密码",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/ZhangWeiWei/2026_10_25_905649_s.shtml",
+      "published": "2026-10-25 08:23:25",
       "genre": "分析评论"
     },
     {
@@ -360,12 +360,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a314db603cea01991d188",
-      "title": "“重要战略意义”，中国团队实现火星制氧新突破",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8ySDJPV3lec",
-      "published": "2026-11-29T20:30:16+08:00",
-      "genre": "分析评论"
+      "id": "a2995e523adc195b9ec55",
+      "title": "纵容在台协会大放厥词，这个欧洲大国想干什么",
+      "source": "胡锡进",
+      "url": "https://news.ifeng.com/c/8ycMV4qo05b",
+      "published": "2026-12-05T23:28:15+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "aae3ff04123e16e1a792a",
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa874b206f6de60a98cbc",
-      "title": "“南天门计划”新机型，亮相中国航展",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8ycHn5tyRhx",
-      "published": "2026-12-05T20:27:28+08:00",
+      "id": "af3283549736b4efff2f9",
+      "title": "欧洲央行高官很急：中国进步太快，咱别沦为“旧产业博物馆”",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8ycFBCBHG12",
+      "published": "2026-12-05T21:45:25+08:00",
       "genre": "新闻动态"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "add54e76ef7b72aa39c42",
-      "title": "马斯克：我不知道中国以外，还有谁能实现机器人量产",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8ybvHmcvDFl",
-      "published": "2026-12-05T15:49:20+08:00",
+      "id": "af193384227c24989187c",
+      "title": "坚信美军能打赢海外战争的美国人，已不足4成",
+      "source": "新华社",
+      "url": "https://news.ifeng.com/c/8ycEV9hdMSo",
+      "published": "2026-12-05T21:16:44+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5a6c29d8cca666fc4e09",
-      "title": "迈克尔·德什：是时候与俄罗斯达成和解了，美国应做出哪些让步以实现乌克兰和平",
+      "id": "a314db603cea01991d188",
+      "title": "“重要战略意义”，中国团队实现火星制氧新突破",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884_s.shtml",
-      "published": "2026-11-29 07:28:02",
+      "url": "https://news.ifeng.com/c/8ySDJPV3lec",
+      "published": "2026-11-29T20:30:16+08:00",
       "genre": "分析评论"
     },
     {
@@ -488,12 +488,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afff09f7f227d52d538fe",
-      "title": "张维为《这就是中国》第359集：国际秩序将如何变革？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/ZhangWeiWei/2026_11_29_910199_s.shtml",
-      "published": "2026-11-29 07:27:57",
-      "genre": "分析评论"
+      "id": "aa874b206f6de60a98cbc",
+      "title": "“南天门计划”新机型，亮相中国航展",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8ycHn5tyRhx",
+      "published": "2026-12-05T20:27:28+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a1783c6539437d4dbfaad",
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aef094691fa37a6b3815d",
-      "title": "媒体：黄仁勋听证会上美国议员洋相百出，不只是笑料",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8yb9XsAQ196",
-      "published": "2026-12-05T06:06:08+08:00",
+      "id": "add54e76ef7b72aa39c42",
+      "title": "马斯克：我不知道中国以外，还有谁能实现机器人量产",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8ybvHmcvDFl",
+      "published": "2026-12-05T15:49:20+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,12 +552,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae873c7114899311ea611",
-      "title": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”",
-      "source": "财联社",
-      "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
-      "published": "2026-12-05T05:21:00+08:00",
-      "genre": "新闻动态"
+      "id": "a5a6c29d8cca666fc4e09",
+      "title": "迈克尔·德什：是时候与俄罗斯达成和解了，美国应做出哪些让步以实现乌克兰和平",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/MICHAELDESCH/2026_11_29_909884_s.shtml",
+      "published": "2026-11-29 07:28:02",
+      "genre": "分析评论"
     },
     {
       "id": "ac0c0dc2d0eed76a97875",
@@ -584,12 +584,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a08d92285f574567f0410",
-      "title": "多名中国公民涉嫌非法采矿被捕，驻马拉维大使馆发布提醒",
-      "source": "中国驻马拉维大使馆",
-      "url": "https://news.ifeng.com/c/8ybKTlHWXa5",
-      "published": "2026-12-05T02:50:39+08:00",
-      "genre": "新闻动态"
+      "id": "afff09f7f227d52d538fe",
+      "title": "张维为《这就是中国》第359集：国际秩序将如何变革？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/ZhangWeiWei/2026_11_29_910199_s.shtml",
+      "published": "2026-11-29 07:27:57",
+      "genre": "分析评论"
     },
     {
       "id": "a2324d18cdbbd935ab04c",
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac0f04dce4ecb34886efa",
-      "title": "独特优势！“中国进军国际五代机市场又添利器”",
-      "source": "环时枢密院十号",
-      "url": "https://news.ifeng.com/c/8yafatk0u3B",
-      "published": "2026-12-04T22:44:16+08:00",
+      "id": "aef094691fa37a6b3815d",
+      "title": "媒体：黄仁勋听证会上美国议员洋相百出，不只是笑料",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8yb9XsAQ196",
+      "published": "2026-12-05T06:06:08+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a10a040f4fdc64aeea2d3",
-      "title": "世界科先声：美国有AI、中国有规模、日本有精密制造，韩国的机器人靠什么？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/shijiekexiansheng/2026_12_01_910569_s.shtml",
-      "published": "2026-12-01 13:22:46",
+      "id": "ae873c7114899311ea611",
+      "title": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”",
+      "source": "财联社",
+      "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
+      "published": "2026-12-05T05:21:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a19aac0097b5b7c629c21",
-      "title": "中国机器狼又进化了！“狼窝”内部画面公开",
-      "source": "中央广播电视总台中国之声",
-      "url": "https://news.ifeng.com/c/8yadXxU29uh",
-      "published": "2026-12-04T21:58:29+08:00",
+      "id": "a08d92285f574567f0410",
+      "title": "多名中国公民涉嫌非法采矿被捕，驻马拉维大使馆发布提醒",
+      "source": "中国驻马拉维大使馆",
+      "url": "https://news.ifeng.com/c/8ybKTlHWXa5",
+      "published": "2026-12-05T02:50:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afbd119a87feef59d9245",
-      "title": "美国前防长呼吁换掉现防长：特朗普必须采取行动",
+      "id": "aafa26eb9cbd7e4e6d710",
+      "title": "勒庞：法国人别天真了，你以为德国人爱你，他根本不知道你的存在",
       "source": "凤凰网天下事",
-      "url": "https://original.ifeng.com/c/8ya5fSiHIyb",
-      "published": "2026-12-04T14:26:51+08:00",
+      "url": "https://original.ifeng.com/c/8yd8c1gFiU1",
+      "published": "2026-12-06T10:45:27+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a114500a40c5f4fd8cf54",
-      "title": "两党罕见一致施压，黄仁勋的公开听证会更像是美国政客的一场秀",
-      "source": "看看新闻",
-      "url": "https://news.ifeng.com/c/8ya3me2Gjv3",
-      "published": "2026-12-04T13:53:00+08:00",
+      "id": "ac0f04dce4ecb34886efa",
+      "title": "独特优势！“中国进军国际五代机市场又添利器”",
+      "source": "环时枢密院十号",
+      "url": "https://news.ifeng.com/c/8yafatk0u3B",
+      "published": "2026-12-04T22:44:16+08:00",
       "genre": "新闻动态"
     },
     {
@@ -776,11 +776,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ad8e9228e5e9d160e805b",
-      "title": "光头强逆袭成神！熊出没最炸裂反转，从搞笑反派到正义英雄，他藏得太深了！",
-      "source": "电影大达人",
-      "url": "https://www.360kuai.com/94ce01160d9d7635a",
-      "published": "2026-12-01T21:32:42.000Z",
+      "id": "a10a040f4fdc64aeea2d3",
+      "title": "世界科先声：美国有AI、中国有规模、日本有精密制造，韩国的机器人靠什么？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/shijiekexiansheng/2026_12_01_910569_s.shtml",
+      "published": "2026-12-01 13:22:46",
       "genre": "新闻动态"
     },
     {
