@@ -1,5 +1,5 @@
 {
-  "revision": "2a4537c99e2ea5c433fc9852",
+  "revision": "89081c66d905c665366a5d28",
   "channels": {
     "news": 25,
     "military": 25,
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a1c88094ca7823434241b",
-      "title": "沙特和胡塞冲突，叙利亚会扮演什样角色？专家解读",
-      "source": "新闻今日谈",
-      "url": "https://original.ifeng.com/c/8ydm7KcavNV",
-      "published": "2026-12-06T19:44:26+08:00",
+      "id": "a067433fc1969b8776a03",
+      "title": "埃森科特或宣布组建少数派政府",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8ye4rkum07r",
+      "published": "2026-12-06T23:48:56+08:00",
       "genre": "新闻动态"
     },
     {
@@ -264,19 +264,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a78ef9d601ccde2c879c6",
-      "title": "智利媒体人布鲁诺：我们只有通往美国的海底光缆，试想哪天被切断，我们怎么办？",
+      "id": "a1668c33bbe2ea70aa5f7",
+      "title": "“中国足球小将”创始人董路多平台账号被禁止关注，微博已停更两天",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/BrunoSommer/2026_11_30_909571_s.shtml",
-      "published": "2026-11-30 08:21:22",
-      "genre": "分析评论"
+      "url": "https://news.ifeng.com/c/8yduZKzn1ju",
+      "published": "2026-12-06T20:47:13+08:00",
+      "genre": "新闻动态"
     },
     {
-      "id": "adfaaf862727f230080fd",
-      "title": "美军导弹，又打向岛上",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8xmoY8CmKzF",
-      "published": "2026-11-04T21:50:00+08:00",
+      "id": "aae3ff04123e16e1a792a",
+      "title": "陈赓的军事生涯：为何未能授予元帅军衔",
+      "source": "历史长河无尽头",
+      "url": "https://www.360kuai.com/9fbe51f1873d2c114",
+      "published": "2026-10-19T06:05:21.000Z",
       "genre": "分析评论"
     },
     {
@@ -296,19 +296,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aefc6f5fd6d6cf69d9830",
-      "title": "江宇舟| 两个美国，多个驴象：中期选举后的角力与共识",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/jiangyuzhou/2026_11_30_910200_s.shtml",
-      "published": "2026-11-30 08:20:42",
-      "genre": "分析评论"
+      "id": "a1c88094ca7823434241b",
+      "title": "沙特和胡塞冲突，叙利亚会扮演什样角色？专家解读",
+      "source": "新闻今日谈",
+      "url": "https://original.ifeng.com/c/8ydm7KcavNV",
+      "published": "2026-12-06T19:44:26+08:00",
+      "genre": "新闻动态"
     },
     {
-      "id": "a697367063de953696261",
-      "title": "美评论员称美方考虑对伊动用核武器，白宫驳斥：他根本不懂军事",
-      "source": "前哨",
-      "url": "https://mil.ifeng.com/c/8xkmZ57RdGv",
-      "published": "2026-11-03T16:33:25+08:00",
+      "id": "adfaaf862727f230080fd",
+      "title": "美军导弹，又打向岛上",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8xmoY8CmKzF",
+      "published": "2026-11-04T21:50:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -328,19 +328,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a349a765b413fcd486af9",
-      "title": "“纽约辜负了梁杰才！”美国纽约因为华人厨师遇害爆发大规模游行，要求严惩凶手",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8yd2AHWGTcx",
-      "published": "2026-12-06T08:54:26+08:00",
-      "genre": "新闻动态"
+      "id": "a78ef9d601ccde2c879c6",
+      "title": "智利媒体人布鲁诺：我们只有通往美国的海底光缆，试想哪天被切断，我们怎么办？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/BrunoSommer/2026_11_30_909571_s.shtml",
+      "published": "2026-11-30 08:21:22",
+      "genre": "分析评论"
     },
     {
-      "id": "a95ade0a68fde6b99debf",
-      "title": "飞行员培训不统一，“阵风”首降印度航母后麻烦多",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8xk7NX10Bc5",
-      "published": "2026-11-03T06:49:43+08:00",
+      "id": "a697367063de953696261",
+      "title": "美评论员称美方考虑对伊动用核武器，白宫驳斥：他根本不懂军事",
+      "source": "前哨",
+      "url": "https://mil.ifeng.com/c/8xkmZ57RdGv",
+      "published": "2026-11-03T16:33:25+08:00",
       "genre": "分析评论"
     },
     {
@@ -360,19 +360,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a25853e51c7c8794d8d9a",
-      "title": "国产9000公斤级涡扇发动机亮相中国航展",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8ycsffiWLXu",
-      "published": "2026-12-06T06:44:21+08:00",
-      "genre": "新闻动态"
+      "id": "aefc6f5fd6d6cf69d9830",
+      "title": "江宇舟| 两个美国，多个驴象：中期选举后的角力与共识",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/jiangyuzhou/2026_11_30_910200_s.shtml",
+      "published": "2026-11-30 08:20:42",
+      "genre": "分析评论"
     },
     {
-      "id": "aae3ff04123e16e1a792a",
-      "title": "陈赓的军事生涯：为何未能授予元帅军衔",
-      "source": "历史长河无尽头",
-      "url": "https://www.360kuai.com/9fbe51f1873d2c114",
-      "published": "2026-10-19T06:05:21.000Z",
+      "id": "a95ade0a68fde6b99debf",
+      "title": "飞行员培训不统一，“阵风”首降印度航母后麻烦多",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8xk7NX10Bc5",
+      "published": "2026-11-03T06:49:43+08:00",
       "genre": "分析评论"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a2995e523adc195b9ec55",
-      "title": "纵容在台协会大放厥词，这个欧洲大国想干什么",
-      "source": "胡锡进",
-      "url": "https://news.ifeng.com/c/8ycMV4qo05b",
-      "published": "2026-12-05T23:28:15+08:00",
+      "id": "a349a765b413fcd486af9",
+      "title": "“纽约辜负了梁杰才！”美国纽约因为华人厨师遇害爆发大规模游行，要求严惩凶手",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yd2AHWGTcx",
+      "published": "2026-12-06T08:54:26+08:00",
       "genre": "新闻动态"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af3283549736b4efff2f9",
-      "title": "欧洲央行高官很急：中国进步太快，咱别沦为“旧产业博物馆”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8ycFBCBHG12",
-      "published": "2026-12-05T21:45:25+08:00",
+      "id": "a25853e51c7c8794d8d9a",
+      "title": "国产9000公斤级涡扇发动机亮相中国航展",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8ycsffiWLXu",
+      "published": "2026-12-06T06:44:21+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af193384227c24989187c",
-      "title": "坚信美军能打赢海外战争的美国人，已不足4成",
-      "source": "新华社",
-      "url": "https://news.ifeng.com/c/8ycEV9hdMSo",
-      "published": "2026-12-05T21:16:44+08:00",
+      "id": "a2995e523adc195b9ec55",
+      "title": "纵容在台协会大放厥词，这个欧洲大国想干什么",
+      "source": "胡锡进",
+      "url": "https://news.ifeng.com/c/8ycMV4qo05b",
+      "published": "2026-12-05T23:28:15+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa874b206f6de60a98cbc",
-      "title": "“南天门计划”新机型，亮相中国航展",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8ycHn5tyRhx",
-      "published": "2026-12-05T20:27:28+08:00",
+      "id": "af3283549736b4efff2f9",
+      "title": "欧洲央行高官很急：中国进步太快，咱别沦为“旧产业博物馆”",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8ycFBCBHG12",
+      "published": "2026-12-05T21:45:25+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "add54e76ef7b72aa39c42",
-      "title": "马斯克：我不知道中国以外，还有谁能实现机器人量产",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8ybvHmcvDFl",
-      "published": "2026-12-05T15:49:20+08:00",
+      "id": "af193384227c24989187c",
+      "title": "坚信美军能打赢海外战争的美国人，已不足4成",
+      "source": "新华社",
+      "url": "https://news.ifeng.com/c/8ycEV9hdMSo",
+      "published": "2026-12-05T21:16:44+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9608d5f1565200abd4d9",
-      "title": "枪杀美保险巨头CEO的嫌犯道歉：“我不是什么英雄”",
-      "source": "全球速报",
-      "url": "https://original.ifeng.com/c/8ydqoYl1zj1",
-      "published": "2026-12-06T20:58:27+08:00",
+      "id": "aa874b206f6de60a98cbc",
+      "title": "“南天门计划”新机型，亮相中国航展",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8ycHn5tyRhx",
+      "published": "2026-12-05T20:27:28+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aef094691fa37a6b3815d",
-      "title": "媒体：黄仁勋听证会上美国议员洋相百出，不只是笑料",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8yb9XsAQ196",
-      "published": "2026-12-05T06:06:08+08:00",
+      "id": "add54e76ef7b72aa39c42",
+      "title": "马斯克：我不知道中国以外，还有谁能实现机器人量产",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8ybvHmcvDFl",
+      "published": "2026-12-05T15:49:20+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae873c7114899311ea611",
-      "title": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”",
-      "source": "财联社",
-      "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
-      "published": "2026-12-05T05:21:00+08:00",
+      "id": "a9608d5f1565200abd4d9",
+      "title": "枪杀美保险巨头CEO的嫌犯道歉：“我不是什么英雄”",
+      "source": "全球速报",
+      "url": "https://original.ifeng.com/c/8ydqoYl1zj1",
+      "published": "2026-12-06T20:58:27+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a08d92285f574567f0410",
-      "title": "多名中国公民涉嫌非法采矿被捕，驻马拉维大使馆发布提醒",
-      "source": "中国驻马拉维大使馆",
-      "url": "https://news.ifeng.com/c/8ybKTlHWXa5",
-      "published": "2026-12-05T02:50:39+08:00",
+      "id": "aef094691fa37a6b3815d",
+      "title": "媒体：黄仁勋听证会上美国议员洋相百出，不只是笑料",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8yb9XsAQ196",
+      "published": "2026-12-05T06:06:08+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aafa26eb9cbd7e4e6d710",
-      "title": "勒庞：法国人别天真了，你以为德国人爱你，他根本不知道你的存在",
-      "source": "凤凰网天下事",
-      "url": "https://original.ifeng.com/c/8yd8c1gFiU1",
-      "published": "2026-12-06T10:45:27+08:00",
+      "id": "ae873c7114899311ea611",
+      "title": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”",
+      "source": "财联社",
+      "url": "https://news.ifeng.com/c/8ybIpmQNNZl",
+      "published": "2026-12-05T05:21:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac0f04dce4ecb34886efa",
-      "title": "独特优势！“中国进军国际五代机市场又添利器”",
-      "source": "环时枢密院十号",
-      "url": "https://news.ifeng.com/c/8yafatk0u3B",
-      "published": "2026-12-04T22:44:16+08:00",
+      "id": "a08d92285f574567f0410",
+      "title": "多名中国公民涉嫌非法采矿被捕，驻马拉维大使馆发布提醒",
+      "source": "中国驻马拉维大使馆",
+      "url": "https://news.ifeng.com/c/8ybKTlHWXa5",
+      "published": "2026-12-05T02:50:39+08:00",
       "genre": "新闻动态"
     },
     {
