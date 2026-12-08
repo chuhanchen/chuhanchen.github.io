@@ -1,18 +1,18 @@
 {
-  "revision": "992c9214f3e3c0439856f335",
+  "revision": "a117ed704e788b9e29aecfdd",
   "channels": {
-    "news": 25,
+    "news": 24,
     "military": 25,
-    "history": 25,
+    "history": 26,
     "culture": 25
   },
   "articles": [
     {
-      "id": "a3c7d80a9a74f1e9867df",
-      "title": "管建强对话乔治・卡特鲁加洛斯：从“九一八”到高市早苗，日本欠中国一个正式道歉",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GeorgeKatrougalos/2026_12_08_911030_s.shtml",
-      "published": "2026-12-08 09:05:21",
+      "id": "ad10c5f662fafd910a19a",
+      "title": "流向美国的算力金属为何流回中国？",
+      "source": "玉渊谭天",
+      "url": "https://news.ifeng.com/c/8yhEQmTR8AN",
+      "published": "2026-12-08T21:37:54+08:00",
       "genre": "分析评论"
     },
     {
@@ -72,11 +72,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a39b9604bc320c991ef6f",
-      "title": "华人厨师之死，照见美国身份政治的“最底层”",
+      "id": "a3c7d80a9a74f1e9867df",
+      "title": "管建强对话乔治・卡特鲁加洛斯：从“九一八”到高市早苗，日本欠中国一个正式道歉",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/guanshiyin/2026_12_08_911360_s.shtml",
-      "published": "2026-12-08 08:18:11",
+      "url": "https://www.guancha.cn/GeorgeKatrougalos/2026_12_08_911030_s.shtml",
+      "published": "2026-12-08 09:05:21",
       "genre": "分析评论"
     },
     {
@@ -104,11 +104,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a7fd7b27223d6e938967a",
-      "title": "“读懂中国”圆桌论坛：中国商品卖遍全球，为什么还不等于“读懂中国”？",
+      "id": "a39b9604bc320c991ef6f",
+      "title": "华人厨师之死，照见美国身份政治的“最底层”",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/GuanChaZheWang/2026_12_06_911109_s.shtml",
-      "published": "2026-12-06 07:02:48",
+      "url": "https://www.guancha.cn/guanshiyin/2026_12_08_911360_s.shtml",
+      "published": "2026-12-08 08:18:11",
       "genre": "分析评论"
     },
     {
@@ -136,11 +136,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a03ef933b3def269d9482",
-      "title": "俄外长发长文炮轰欧洲：乌克兰危机的账，该算一算了",
-      "source": "欧亚新观察",
-      "url": "https://news.ifeng.com/c/8yakdfgAupy",
-      "published": "2026-12-05T00:01:00+08:00",
+      "id": "a7fd7b27223d6e938967a",
+      "title": "“读懂中国”圆桌论坛：中国商品卖遍全球，为什么还不等于“读懂中国”？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/GuanChaZheWang/2026_12_06_911109_s.shtml",
+      "published": "2026-12-06 07:02:48",
       "genre": "分析评论"
     },
     {
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "acc67a95566d240652f0d",
-      "title": "所有国际组织都被拒之门外，特朗普为何把G20开成“闭门会”？",
-      "source": "总编辑时间",
-      "url": "https://original.ifeng.com/c/8yafatk0tuk",
-      "published": "2026-12-04T22:45:11+08:00",
+      "id": "a03ef933b3def269d9482",
+      "title": "俄外长发长文炮轰欧洲：乌克兰危机的账，该算一算了",
+      "source": "欧亚新观察",
+      "url": "https://news.ifeng.com/c/8yakdfgAupy",
+      "published": "2026-12-05T00:01:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aade47b3551211510d385",
-      "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/RafaelZerbetto/2026_12_04_911047_s.shtml",
-      "published": "2026-12-04 13:39:30",
+      "id": "acc67a95566d240652f0d",
+      "title": "所有国际组织都被拒之门外，特朗普为何把G20开成“闭门会”？",
+      "source": "总编辑时间",
+      "url": "https://original.ifeng.com/c/8yafatk0tuk",
+      "published": "2026-12-04T22:45:11+08:00",
       "genre": "分析评论"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a67baf330a935a85b7437",
-      "title": "美国推进重大审批制度改革，基建困局能否破解？",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8yYH82S4RLc",
-      "published": "2026-12-03T12:07:29+08:00",
+      "id": "aade47b3551211510d385",
+      "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/RafaelZerbetto/2026_12_04_911047_s.shtml",
+      "published": "2026-12-04 13:39:30",
       "genre": "分析评论"
     },
     {
@@ -264,12 +264,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae579c34381c56cf5a05e",
-      "title": "万斯重申黄仁勋从未受到美联邦政府调查",
-      "source": "凤凰卫视",
-      "url": "https://original.ifeng.com/c/8ygVdcq90DK",
-      "published": "2026-12-08T10:25:01+08:00",
-      "genre": "新闻动态"
+      "id": "a67baf330a935a85b7437",
+      "title": "美国推进重大审批制度改革，基建困局能否破解？",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8yYH82S4RLc",
+      "published": "2026-12-03T12:07:29+08:00",
+      "genre": "分析评论"
     },
     {
       "id": "a697367063de953696261",
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa31edfa07152eac27a5a",
-      "title": "特朗普谈中国公民遇害案：那个12岁的小孩是畜生",
-      "source": "天下事",
-      "url": "https://news.ifeng.com/c/8ygNC995eGB",
-      "published": "2026-12-08T09:09:34+08:00",
+      "id": "a498d6c6cd417779f531d",
+      "title": "贵阳一山林遭大面积砍伐，村民急寻说法，镇政府回应",
+      "source": "百姓关注",
+      "url": "https://news.ifeng.com/c/8yhI4yFhZSs",
+      "published": "2026-12-08T22:20:55+08:00",
       "genre": "新闻动态"
     },
     {
@@ -328,12 +328,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a457e9d217dbd6766c0cd",
-      "title": "巴菲特为何长期押注中国？",
-      "source": "凤凰网天下事",
-      "url": "https://original.ifeng.com/c/8yWNdsve2er",
-      "published": "2026-12-02T08:51:43+08:00",
-      "genre": "分析评论"
+      "id": "a6eab56e1d694d5fba2d4",
+      "title": "日学者痛批“高市外交”愚蠢至极：失去中国，日企就没有未来",
+      "source": "世界论见",
+      "url": "https://original.ifeng.com/c/8yhDear39Gc",
+      "published": "2026-12-08T21:31:30+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a21fd1610d1fd7515a061",
@@ -360,12 +360,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af95fa3643489bc430d4c",
-      "title": "西班牙政坛“变天”，欧洲右翼为何欢呼？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_01_910580_s.shtml",
-      "published": "2026-12-01 14:18:00",
-      "genre": "分析评论"
+      "id": "a6bd9d9bf02505413cab4",
+      "title": "谷爱凌为在纽约遇害的中国厨师发声",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8yh9AsDnlGP",
+      "published": "2026-12-08T20:24:55+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "aae3ff04123e16e1a792a",
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a3065f372be46352815d1",
-      "title": "特朗普不邀请国际组织参加G20有何考量？专家解读",
-      "source": "新闻今日谈",
-      "url": "https://original.ifeng.com/c/8yfUVOOr1vY",
-      "published": "2026-12-07T20:33:10+08:00",
+      "id": "adebad2ed10ee81971a8c",
+      "title": "8人被骗赴俄沦为前线士兵，柬埔寨政府全力交涉营救",
+      "source": "中国侨网",
+      "url": "https://news.ifeng.com/c/8yh8jMjX5gt",
+      "published": "2026-12-08T20:13:01+08:00",
       "genre": "新闻动态"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afc20c676439ebc55705d",
-      "title": "珠海航展开幕，美国空军官员到场观摩",
-      "source": "凤凰网天下事",
-      "url": "https://original.ifeng.com/c/8yfDkzJ87II",
-      "published": "2026-12-07T16:35:01+08:00",
+      "id": "a9008aff7b28ff7384279",
+      "title": "梁杰财代理律师：他不抽烟也不喝酒，一度深信“美国梦”",
+      "source": "大象新闻",
+      "url": "https://news.ifeng.com/c/8yh7ODUD6QE",
+      "published": "2026-12-08T19:48:21+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aad73ec76a59381d72e50",
-      "title": "美国一男子在商场反手扇了女童后“微笑离开”，警方正全力追捕",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8yeps30hyx8",
-      "published": "2026-12-07T10:56:57+08:00",
+      "id": "ae579c34381c56cf5a05e",
+      "title": "万斯重申黄仁勋从未受到美联邦政府调查",
+      "source": "凤凰卫视",
+      "url": "https://original.ifeng.com/c/8ygVdcq90DK",
+      "published": "2026-12-08T10:25:01+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5c26bf9259799c160fc1",
-      "title": "创历届之最！中国航展开幕，空军选派33型60余件主战装备参展",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8yendHtHLFN",
-      "published": "2026-12-07T09:59:45+08:00",
+      "id": "aa31edfa07152eac27a5a",
+      "title": "特朗普谈中国公民遇害案：那个12岁的小孩是畜生",
+      "source": "天下事",
+      "url": "https://news.ifeng.com/c/8ygNC995eGB",
+      "published": "2026-12-08T09:09:34+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,12 +520,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a573df530b0ad71dbf20a",
-      "title": "中国留学生推人致死后，人们重新认识那个19岁日本女孩",
-      "source": "新周刊",
-      "url": "https://news.ifeng.com/c/8yeqiUS6yEM",
-      "published": "2026-12-07T09:34:57+08:00",
-      "genre": "新闻动态"
+      "id": "a457e9d217dbd6766c0cd",
+      "title": "巴菲特为何长期押注中国？",
+      "source": "凤凰网天下事",
+      "url": "https://original.ifeng.com/c/8yWNdsve2er",
+      "published": "2026-12-02T08:51:43+08:00",
+      "genre": "分析评论"
     },
     {
       "id": "ab1ad8da6e9b5cc923825",
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a092e2749e55791cbdd2c",
-      "title": "以反对派领导人组阁讲话全文：别无选择，只能先组建“紧急政府”",
-      "source": "凤凰网天下事",
-      "url": "https://original.ifeng.com/c/8yedixuZvAl",
-      "published": "2026-12-07T08:16:09+08:00",
+      "id": "a3065f372be46352815d1",
+      "title": "特朗普不邀请国际组织参加G20有何考量？专家解读",
+      "source": "新闻今日谈",
+      "url": "https://original.ifeng.com/c/8yfUVOOr1vY",
+      "published": "2026-12-07T20:33:10+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aca3a35f46f3ab7910319",
-      "title": "被骂后，她终于就梁杰财遇害表态，但仍未谴责袭击者",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8yga9gq0BOk",
-      "published": "2026-12-08T12:20:58+08:00",
+      "id": "afc20c676439ebc55705d",
+      "title": "珠海航展开幕，美国空军官员到场观摩",
+      "source": "凤凰网天下事",
+      "url": "https://original.ifeng.com/c/8yfDkzJ87II",
+      "published": "2026-12-07T16:35:01+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac4191b32c53923f26357",
-      "title": "网红“导师”批量出事，上当的人却还在排长队",
-      "source": "冰川思想库",
-      "url": "https://news.ifeng.com/c/8ygaWymc3AB",
-      "published": "2026-12-08T12:14:12+08:00",
+      "id": "aad73ec76a59381d72e50",
+      "title": "美国一男子在商场反手扇了女童后“微笑离开”，警方正全力追捕",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8yeps30hyx8",
+      "published": "2026-12-07T10:56:57+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a067433fc1969b8776a03",
-      "title": "埃森科特或宣布组建少数派政府",
+      "id": "a5c26bf9259799c160fc1",
+      "title": "创历届之最！中国航展开幕，空军选派33型60余件主战装备参展",
       "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8ye4rkum07r",
-      "published": "2026-12-06T23:48:56+08:00",
+      "url": "https://news.ifeng.com/c/8yendHtHLFN",
+      "published": "2026-12-07T09:59:45+08:00",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a1668c33bbe2ea70aa5f7",
-      "title": "“中国足球小将”创始人董路多平台账号被禁止关注，微博已停更两天",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yduZKzn1ju",
-      "published": "2026-12-06T20:47:13+08:00",
+      "id": "a1fc71c2aa5a4c8d5916d",
+      "title": "野火盾冲一撞三！三角洲干员搭配玩出花，堵桥夺点直接碾压！",
+      "source": "电影大达人",
+      "url": "https://www.360kuai.com/9cdd63b40955e944b",
+      "published": "2026-12-02T21:02:16.000Z",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a1c88094ca7823434241b",
-      "title": "沙特和胡塞冲突，叙利亚会扮演什样角色？专家解读",
-      "source": "新闻今日谈",
-      "url": "https://original.ifeng.com/c/8ydm7KcavNV",
-      "published": "2026-12-06T19:44:26+08:00",
+      "id": "a573df530b0ad71dbf20a",
+      "title": "中国留学生推人致死后，人们重新认识那个19岁日本女孩",
+      "source": "新周刊",
+      "url": "https://news.ifeng.com/c/8yeqiUS6yEM",
+      "published": "2026-12-07T09:34:57+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,19 +744,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a349a765b413fcd486af9",
-      "title": "“纽约辜负了梁杰才！”美国纽约因为华人厨师遇害爆发大规模游行，要求严惩凶手",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8yd2AHWGTcx",
-      "published": "2026-12-06T08:54:26+08:00",
+      "id": "a092e2749e55791cbdd2c",
+      "title": "以反对派领导人组阁讲话全文：别无选择，只能先组建“紧急政府”",
+      "source": "凤凰网天下事",
+      "url": "https://original.ifeng.com/c/8yedixuZvAl",
+      "published": "2026-12-07T08:16:09+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a98cc56ef4c544b4b3ef0",
-      "title": "汾酒·凤凰军机处丨美以伊战争进入下半场，多国聚焦弹道导弹",
-      "source": "军机处",
-      "url": "https://mil.ifeng.com/c/8ybhS9atc2O",
-      "published": "2026-12-07T12:41:40+08:00",
+      "id": "a1dd8f10329df92f9d83a",
+      "title": "“王炸天团！”航母舰载机“五虎上将”成体系亮相",
+      "source": "新闻今日谈",
+      "url": "https://original.ifeng.com/c/8yh9HGx40fx",
+      "published": "2026-12-08T20:29:23+08:00",
       "genre": "新闻动态"
     },
     {
@@ -774,14 +774,6 @@
       "url": "https://www.sohu.com/a/1093404944_260616",
       "published": "2026-10-27 16:07",
       "genre": "人物与往事"
-    },
-    {
-      "id": "a10a040f4fdc64aeea2d3",
-      "title": "世界科先声：美国有AI、中国有规模、日本有精密制造，韩国的机器人靠什么？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/shijiekexiansheng/2026_12_01_910569_s.shtml",
-      "published": "2026-12-01 13:22:46",
-      "genre": "新闻动态"
     },
     {
       "id": "ab669c38bbcce09f41617",
@@ -806,6 +798,14 @@
       "url": "https://www.sohu.com/a/1111697975_123043499",
       "published": "2026-12-08 08:06",
       "genre": "人物与往事"
+    },
+    {
+      "id": "a08f04e4c82c12f02bbc0",
+      "title": "红船根脉续“新声” 浙江“党史面对面”走进嘉兴平湖",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745197.shtml",
+      "published": "2026年12月08日 23:23",
+      "genre": "历史故事"
     }
   ]
 }
