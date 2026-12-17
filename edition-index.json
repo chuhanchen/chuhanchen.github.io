@@ -1,9 +1,9 @@
 {
-  "revision": "1df4fa07483335c05e9b6a6f",
+  "revision": "e64f2c4d867e25e7378a1c8f",
   "channels": {
-    "news": 23,
+    "news": 24,
     "military": 24,
-    "history": 27,
+    "history": 26,
     "culture": 26
   },
   "articles": [
@@ -40,11 +40,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0c80237661e6d2e13a27",
-      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
+      "id": "aba3ca865969634da977c",
+      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
-      "published": "2026-12-15 10:02:08",
+      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
+      "published": "2026-12-17 08:55:44",
       "genre": "分析评论"
     },
     {
@@ -72,11 +72,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8ec65bd867b7c6ae796a",
-      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "id": "a0c80237661e6d2e13a27",
+      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
-      "published": "2026-12-14 08:09:13",
+      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
+      "published": "2026-12-15 10:02:08",
       "genre": "分析评论"
     },
     {
@@ -104,11 +104,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae23b90b01776537ab384",
-      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
+      "id": "a8ec65bd867b7c6ae796a",
+      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
-      "published": "2026-12-13 06:38:22",
+      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
+      "published": "2026-12-14 08:09:13",
       "genre": "分析评论"
     },
     {
@@ -136,12 +136,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a06add120f85db47abf23",
-      "title": "12月31日之后，谁来主持联合国？",
-      "source": "世界论见",
-      "url": "https://original.ifeng.com/c/8yvJccICYbb",
-      "published": "2026-12-17T09:13:54+08:00",
-      "genre": "新闻动态"
+      "id": "ae23b90b01776537ab384",
+      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
+      "published": "2026-12-13 06:38:22",
+      "genre": "分析评论"
     },
     {
       "id": "ae85be9d209972a98d904",
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a39c2ec8e3a15f5a0055c",
-      "title": "中国科研团队刷新超导转变温度纪录",
-      "source": "新华社",
-      "url": "https://news.ifeng.com/c/8yvEbkU0fG8",
-      "published": "2026-12-17T08:15:37+08:00",
+      "id": "a50462c8e0be366058b4f",
+      "title": "美国一架私人飞机坠毁致9人遇难，官方披露：曾有机会逃过一劫",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yvgbeJQd2r",
+      "published": "2026-12-17T14:25:29+08:00",
       "genre": "新闻动态"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ad6ff2803b0301d28bbde",
-      "title": "扎波罗热局势吃紧，乌方下令撤离部分行政机构，一地又现合围风险",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yvDzXZUF8s",
-      "published": "2026-12-17T07:56:09+08:00",
+      "id": "a3af589febd84682c4218",
+      "title": "菲律宾副总统弹劾案今日宣判，总统表态",
+      "source": "全球速报",
+      "url": "https://original.ifeng.com/c/8yvfYLQY4Tm",
+      "published": "2026-12-17T14:18:50+08:00",
       "genre": "新闻动态"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a71b19f2e59f6364f6c4a",
-      "title": "中国民航局：充电宝上飞机新规将留过渡期",
-      "source": "人民日报",
-      "url": "https://news.ifeng.com/c/8yvBgccbXhx",
-      "published": "2026-12-17T07:51:42+08:00",
+      "id": "acce8e2ad9ec6359cc570",
+      "title": "美国四州起诉多家AI巨头",
+      "source": "第一财经",
+      "url": "https://news.ifeng.com/c/8yveDrN37e3",
+      "published": "2026-12-17T13:58:31+08:00",
       "genre": "新闻动态"
     },
     {
@@ -264,11 +264,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a561a4836a67a4f0f03ac",
-      "title": "古特雷斯即将卸任，联合国安理会新一轮投票仍未打破僵局",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8yvBT6uMILI",
-      "published": "2026-12-17T07:34:24+08:00",
+      "id": "a06add120f85db47abf23",
+      "title": "12月31日之后，谁来主持联合国？",
+      "source": "世界论见",
+      "url": "https://original.ifeng.com/c/8yvJccICYbb",
+      "published": "2026-12-17T09:13:54+08:00",
       "genre": "新闻动态"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a866cee75bb135dd55506",
-      "title": "中美元首会晤释放重大信号",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8yvBjLLiNIC",
-      "published": "2026-12-17T07:06:26+08:00",
+      "id": "a39c2ec8e3a15f5a0055c",
+      "title": "中国科研团队刷新超导转变温度纪录",
+      "source": "新华社",
+      "url": "https://news.ifeng.com/c/8yvEbkU0fG8",
+      "published": "2026-12-17T08:15:37+08:00",
       "genre": "新闻动态"
     },
     {
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ad7af86cc1007ca897ba2",
-      "title": "弹劾案今日宣判！菲副总统发布黑白照片，称已在为最坏结果作准备",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8yv8bNA5pPl",
-      "published": "2026-12-17T07:04:27+08:00",
+      "id": "ad6ff2803b0301d28bbde",
+      "title": "扎波罗热局势吃紧，乌方下令撤离部分行政机构，一地又现合围风险",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yvDzXZUF8s",
+      "published": "2026-12-17T07:56:09+08:00",
       "genre": "新闻动态"
     },
     {
@@ -344,11 +344,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "aff097fd7529d7fc3bb6c",
-      "title": "原创 最奇葩的国民党上将：明知道手下有两千共产党员，愣是一个都没抓",
-      "source": "朝史暮今",
-      "url": "https://www.sohu.com/a/1104711185_122157694",
-      "published": "2026-11-22 06:20",
+      "id": "a3a8fcec46ae3417ca78d",
+      "title": "绿营大佬欠台糖1.7亿还债遥遥无期，国民党团斥双标：根本是特权",
+      "source": "海峡导报",
+      "url": "https://news.ifeng.com/c/8yOM9PlYDT3",
+      "published": "2026-11-27T12:45:29+08:00",
       "genre": "历史故事"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae06320743af25161730f",
-      "title": "王毅谈习近平主席赴美国出席G20峰会",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8yucGzBEE2e",
-      "published": "2026-12-16T23:01:52+08:00",
+      "id": "a71b19f2e59f6364f6c4a",
+      "title": "中国民航局：充电宝上飞机新规将留过渡期",
+      "source": "人民日报",
+      "url": "https://news.ifeng.com/c/8yvBgccbXhx",
+      "published": "2026-12-17T07:51:42+08:00",
       "genre": "新闻动态"
     },
     {
@@ -376,11 +376,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a3a8fcec46ae3417ca78d",
-      "title": "绿营大佬欠台糖1.7亿还债遥遥无期，国民党团斥双标：根本是特权",
-      "source": "海峡导报",
-      "url": "https://news.ifeng.com/c/8yOM9PlYDT3",
-      "published": "2026-11-27T12:45:29+08:00",
+      "id": "acc49f74c724ff7de801e",
+      "title": "绝食72小时，国民党新竹县长候选人被紧急送医",
+      "source": "海峡新干线新媒体",
+      "url": "https://news.ifeng.com/c/8yIKNgjTJl1",
+      "published": "2026-11-23T20:52:14+08:00",
       "genre": "历史故事"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a4cb52583fd63a9e22ebf",
-      "title": "带着小狗在古巴上空撒传单的飞行员已在美国被捕，罪名是殴打和拒捕",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8yuZzRf2UZk",
-      "published": "2026-12-16T22:39:23+08:00",
+      "id": "a561a4836a67a4f0f03ac",
+      "title": "古特雷斯即将卸任，联合国安理会新一轮投票仍未打破僵局",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8yvBT6uMILI",
+      "published": "2026-12-17T07:34:24+08:00",
       "genre": "新闻动态"
     },
     {
@@ -408,11 +408,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "acc49f74c724ff7de801e",
-      "title": "绝食72小时，国民党新竹县长候选人被紧急送医",
-      "source": "海峡新干线新媒体",
-      "url": "https://news.ifeng.com/c/8yIKNgjTJl1",
-      "published": "2026-11-23T20:52:14+08:00",
+      "id": "aff097fd7529d7fc3bb6c",
+      "title": "原创 最奇葩的国民党上将：明知道手下有两千共产党员，愣是一个都没抓",
+      "source": "朝史暮今",
+      "url": "https://www.sohu.com/a/1104711185_122157694",
+      "published": "2026-11-22 06:20",
       "genre": "历史故事"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae466ded3725de6da328b",
-      "title": "华裔男子在纽约持枪反杀非裔劫匪，美国检方不起诉",
-      "source": "中国侨网",
-      "url": "https://news.ifeng.com/c/8yuUbZ4y5A2",
-      "published": "2026-12-16T21:12:11+08:00",
+      "id": "a866cee75bb135dd55506",
+      "title": "中美元首会晤释放重大信号",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8yvBjLLiNIC",
+      "published": "2026-12-17T07:06:26+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a721115e98f478b3bee9b",
-      "title": "因为中国，世界正掌握一项“特殊技能”",
-      "source": "环球时报",
-      "url": "https://news.ifeng.com/c/8yuUkkaYBWQ",
-      "published": "2026-12-16T20:41:26+08:00",
+      "id": "ad7af86cc1007ca897ba2",
+      "title": "弹劾案今日宣判！菲副总统发布黑白照片，称已在为最坏结果作准备",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yv8bNA5pPl",
+      "published": "2026-12-17T07:04:27+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a300178526193be5b04e3",
-      "title": "英首相：如果勒庞当法国总统，英国就不回欧盟了",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yuQph2dMuR",
-      "published": "2026-12-16T20:30:39+08:00",
+      "id": "ae06320743af25161730f",
+      "title": "王毅谈习近平主席赴美国出席G20峰会",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8yucGzBEE2e",
+      "published": "2026-12-16T23:01:52+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa670d595dbdfecb5dff4",
-      "title": "六鞠躬、站后排，高市早苗G20“卑微外交”奏效了吗？",
-      "source": "看看新闻",
-      "url": "https://news.ifeng.com/c/8yuTP61xTZv",
-      "published": "2026-12-16T20:11:26+08:00",
+      "id": "a4cb52583fd63a9e22ebf",
+      "title": "带着小狗在古巴上空撒传单的飞行员已在美国被捕，罪名是殴打和拒捕",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yuZzRf2UZk",
+      "published": "2026-12-16T22:39:23+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a47c7336db3b76786983a",
-      "title": "被美国制裁的瓜子，赚得更多了",
-      "source": "南风窗",
-      "url": "https://news.ifeng.com/c/8ytuDmr8AUW",
-      "published": "2026-12-16T12:06:28+08:00",
+      "id": "ae466ded3725de6da328b",
+      "title": "华裔男子在纽约持枪反杀非裔劫匪，美国检方不起诉",
+      "source": "中国侨网",
+      "url": "https://news.ifeng.com/c/8yuUbZ4y5A2",
+      "published": "2026-12-16T21:12:11+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ad22cf3893c34950860b4",
-      "title": "普京G20讲话遭欧洲领导人猛攻，克宫：早料到了",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8yslibhaGk7",
-      "published": "2026-12-15T20:43:11+08:00",
+      "id": "a721115e98f478b3bee9b",
+      "title": "因为中国，世界正掌握一项“特殊技能”",
+      "source": "环球时报",
+      "url": "https://news.ifeng.com/c/8yuUkkaYBWQ",
+      "published": "2026-12-16T20:41:26+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a16fa17af465767c43c4d",
-      "title": "两岸圆桌派｜中国大陆在准备的第六代装备，其实和台湾没什么关系",
+      "id": "a300178526193be5b04e3",
+      "title": "英首相：如果勒庞当法国总统，英国就不回欧盟了",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/tangxianglong/2026_12_14_911862_s.shtml",
-      "published": "2026-12-14 09:11:38",
+      "url": "https://news.ifeng.com/c/8yuQph2dMuR",
+      "published": "2026-12-16T20:30:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a930457f3d744de9ebb11",
-      "title": "菲利蒲：塞尔维亚新旧政府交替，这场军工厂大爆炸，影响几何？",
+      "id": "a16fa17af465767c43c4d",
+      "title": "两岸圆桌派｜中国大陆在准备的第六代装备，其实和台湾没什么关系",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/feilipu/2026_12_13_912207_s.shtml",
-      "published": "2026-12-13 13:52:15",
+      "url": "https://www.guancha.cn/tangxianglong/2026_12_14_911862_s.shtml",
+      "published": "2026-12-14 09:11:38",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a61bfa677bf91a24db1d6",
-      "title": "中国足协主席宋凯：当下正是投资中国足球最好的时代窗口",
+      "id": "aa670d595dbdfecb5dff4",
+      "title": "六鞠躬、站后排，高市早苗G20“卑微外交”奏效了吗？",
       "source": "看看新闻",
-      "url": "https://news.ifeng.com/c/8ysloed8ivU",
-      "published": "2026-12-15T20:14:20+08:00",
+      "url": "https://news.ifeng.com/c/8yuTP61xTZv",
+      "published": "2026-12-16T20:11:26+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a11f32ec46de1f80b213a",
-      "title": "美国“精简”G20峰会议程，是否“矫枉过正”？",
-      "source": "大湾区评论",
-      "url": "https://news.ifeng.com/c/8yskOqKlvWL",
-      "published": "2026-12-15T20:00:00+08:00",
+      "id": "a47c7336db3b76786983a",
+      "title": "被美国制裁的瓜子，赚得更多了",
+      "source": "南风窗",
+      "url": "https://news.ifeng.com/c/8ytuDmr8AUW",
+      "published": "2026-12-16T12:06:28+08:00",
       "genre": "新闻动态"
     },
     {
@@ -742,6 +742,14 @@
       "url": "https://www.sohu.com/a/1096192849_120020376",
       "published": "2026-11-02 17:49",
       "genre": "人物与往事"
+    },
+    {
+      "id": "ad22cf3893c34950860b4",
+      "title": "普京G20讲话遭欧洲领导人猛攻，克宫：早料到了",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8yslibhaGk7",
+      "published": "2026-12-15T20:43:11+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "ac6c23d189a60e749df95",
@@ -776,36 +784,28 @@
       "genre": "历史故事"
     },
     {
+      "id": "ae06d76c264ad04637c0d",
+      "title": "电影《无名之辈：意义非凡》预告海报双发 陈建斌刘德华王俊凯锁住窘迫留个新年盼头",
+      "source": "凤凰网娱乐",
+      "url": "https://ent.ifeng.com/c/8yvOKoMGqfb",
+      "published": "2026-12-17T10:32:53+08:00",
+      "genre": "作品解读"
+    },
+    {
+      "id": "a11184cb961df539564f1",
+      "title": "俾斯麦的饮食生活：来自普鲁士的干饭王，每天都在暴饮暴食",
+      "source": "冷炮历史",
+      "url": "https://www.sohu.com/a/1116086785_100140957",
+      "published": "2026-12-17 14:05",
+      "genre": "历史故事"
+    },
+    {
       "id": "afb27a63db43a19fb29e1",
       "title": "原创 她出道31年绯闻不断，无戏可拍后当了瑜伽老师，46岁嫁给普通厨师",
       "source": "姩姩有娱",
       "url": "https://www.sohu.com/a/1115405161_122430278",
       "published": "2026-12-16 08:28",
       "genre": "人物与往事"
-    },
-    {
-      "id": "acaf56c5afbf9b74caaaa",
-      "title": "采访王光美及其子女的回忆：是谁真正要把刘少奇和家人置于死地？",
-      "source": "国史网",
-      "url": "https://history.ifeng.com/c/8hKwaYeq8ss",
-      "published": "2025-02-28T10:56:30+08:00",
-      "genre": "历史故事"
-    },
-    {
-      "id": "a4297c2f83c9ed491e931",
-      "title": "原创 霍启山海岛浪漫求婚，婚礼伴手礼却只有75块，是低调还是抠门？",
-      "source": "文娱阁",
-      "url": "https://www.sohu.com/a/1114795938_120477065",
-      "published": "2026-12-15 01:02",
-      "genre": "人物与往事"
-    },
-    {
-      "id": "a4f415dfd43cac92fcd39",
-      "title": "有一种中国美，叫三峡！",
-      "source": "光明网",
-      "url": "https://www.sohu.com/a/1115919138_162758",
-      "published": "2026-12-17 08:45",
-      "genre": "历史故事"
     }
   ]
 }
