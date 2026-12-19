@@ -1,5 +1,5 @@
 {
-  "revision": "366bd0fa0a5120f26adc3c15",
+  "revision": "7bb6d36f53180213b46eadf0",
   "channels": {
     "news": 25,
     "military": 25,
@@ -200,12 +200,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8ec65bd867b7c6ae796a",
-      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "id": "a52ca0d3a28433ab1f364",
+      "title": "特朗普：当前中美关系处于历史最佳水平",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
-      "published": "2026-12-14 08:09:13",
-      "genre": "分析评论"
+      "url": "https://news.ifeng.com/c/8yyjeVYQrZl",
+      "published": "2026-12-19T10:37:01+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a08717d66d0413390262d",
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae23b90b01776537ab384",
-      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
+      "id": "a8ec65bd867b7c6ae796a",
+      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
-      "published": "2026-12-13 06:38:22",
+      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
+      "published": "2026-12-14 08:09:13",
       "genre": "分析评论"
     },
     {
@@ -264,11 +264,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aec4023b263d64b3ebd77",
-      "title": "担忧2028年选不赢，美媒：鲁比奥倾向于不参加美国大选",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yyXftt6Qo6",
-      "published": "2026-12-19T08:32:52+08:00",
+      "id": "a46c9410aeb252b2ce7b2",
+      "title": "特朗普政府扩大关税退款范围，涉300亿美元",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yz3yep3J5Z",
+      "published": "2026-12-19T15:14:51+08:00",
       "genre": "新闻动态"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae048851d836347283bc7",
-      "title": "72年来，美国移民首现负增长",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxsXMZHo2v",
-      "published": "2026-12-18T22:20:13+08:00",
+      "id": "adde4591facf7fcdd3e55",
+      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+      "source": "商务部",
+      "url": "https://news.ifeng.com/c/8yz3d7jtQQS",
+      "published": "2026-12-19T14:46:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -328,12 +328,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5cad264f3268512a4a3f",
-      "title": "刘江永：日方此举已对中国的周边国际局势造成严重损害",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yxrmSd4Ynj",
-      "published": "2026-12-18T22:13:20+08:00",
-      "genre": "新闻动态"
+      "id": "ae23b90b01776537ab384",
+      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
+      "published": "2026-12-13 06:38:22",
+      "genre": "分析评论"
     },
     {
       "id": "a95ade0a68fde6b99debf",
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9a63862f71b561136058",
-      "title": "福布斯最新公布：23岁中国选手谷爱凌，今年收入1.68亿元，99.6%来自场外",
+      "id": "a6f5f188dcacf9d44e6f7",
+      "title": "本月首发45亿元熊猫债，巴西：目标是每年都在中国发行",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxq7wjMM2K",
-      "published": "2026-12-18T21:46:33+08:00",
+      "url": "https://news.ifeng.com/c/8yyvwQ9fE8r",
+      "published": "2026-12-19T13:07:04+08:00",
       "genre": "新闻动态"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0f9ef59541cd80de6145",
-      "title": "美国批准“验血查癌”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxoppIWrZC",
-      "published": "2026-12-18T21:25:27+08:00",
+      "id": "aebf2882d32a065012954",
+      "title": "国务院食安办等四部门约谈哈尔滨市政府主要负责人",
+      "source": "市场监管总局",
+      "url": "https://news.ifeng.com/c/8yymaT8EqTw",
+      "published": "2026-12-19T11:36:53+08:00",
       "genre": "新闻动态"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aab806d01eef73847b328",
-      "title": "工行、农行拟向中国互联网投资基金出资共150亿元",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxgXIkKO1P",
-      "published": "2026-12-18T19:40:24+08:00",
+      "id": "aec4023b263d64b3ebd77",
+      "title": "担忧2028年选不赢，美媒：鲁比奥倾向于不参加美国大选",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yyXftt6Qo6",
+      "published": "2026-12-19T08:32:52+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ab5be09d06e991acda42b",
-      "title": "张化：副总统莎拉被弹劾，菲律宾政局将再陷动荡？",
+      "id": "ae048851d836347283bc7",
+      "title": "72年来，美国移民首现负增长",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/zhanghuayi/2026_12_18_912934_s.shtml",
-      "published": "2026-12-18 10:15:25",
+      "url": "https://news.ifeng.com/c/8yxsXMZHo2v",
+      "published": "2026-12-18T22:20:13+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a02ffdbd3d77bc4caf5f1",
-      "title": "闻博|两个弱者的外交博弈：电报解密1899年中意三门湾事件",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/Wenbo/2026_12_18_911080_s.shtml",
-      "published": "2026-12-18 08:55:33",
+      "id": "a5cad264f3268512a4a3f",
+      "title": "刘江永：日方此举已对中国的周边国际局势造成严重损害",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yxrmSd4Ynj",
+      "published": "2026-12-18T22:13:20+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa80c425eb44cdff257e7",
-      "title": "美媒：泽连斯基认为特朗普“无可救药”，鲁比奥拒接乌总统电话",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8yxTYzIpcNf",
-      "published": "2026-12-18T16:34:55+08:00",
+      "id": "a9a63862f71b561136058",
+      "title": "福布斯最新公布：23岁中国选手谷爱凌，今年收入1.68亿元，99.6%来自场外",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yxq7wjMM2K",
+      "published": "2026-12-18T21:46:33+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a4eb44d536780b3252a07",
-      "title": "中美正拟议在中国提炼美国原油协议？外交部回应",
-      "source": "政知见",
-      "url": "https://news.ifeng.com/c/8yxPDUOtrEG",
-      "published": "2026-12-18T15:26:59+08:00",
+      "id": "a0f9ef59541cd80de6145",
+      "title": "美国批准“验血查癌”",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yxoppIWrZC",
+      "published": "2026-12-18T21:25:27+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "add1150fe0bc39339f0ea",
-      "title": "日本政府正式确定新版“安保三文件”",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8yxPAHAlM1o",
-      "published": "2026-12-18T15:26:21+08:00",
+      "id": "aab806d01eef73847b328",
+      "title": "工行、农行拟向中国互联网投资基金出资共150亿元",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yxgXIkKO1P",
+      "published": "2026-12-18T19:40:24+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "adcabe24ae85a750d3620",
-      "title": "美国常驻联合国副代表遭特朗普解雇",
-      "source": "新华社",
-      "url": "https://news.ifeng.com/c/8yxCtmLq95J",
-      "published": "2026-12-18T12:34:00+08:00",
+      "id": "ab5be09d06e991acda42b",
+      "title": "张化：副总统莎拉被弹劾，菲律宾政局将再陷动荡？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/zhanghuayi/2026_12_18_912934_s.shtml",
+      "published": "2026-12-18 10:15:25",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aacd34ff460dcaa3797fc",
-      "title": "中国公民在智利首都遭持枪抢劫身亡，中使馆发声",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8ywkn77ntmJ",
-      "published": "2026-12-18T06:30:21+08:00",
+      "id": "a02ffdbd3d77bc4caf5f1",
+      "title": "闻博|两个弱者的外交博弈：电报解密1899年中意三门湾事件",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/Wenbo/2026_12_18_911080_s.shtml",
+      "published": "2026-12-18 08:55:33",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0208066efc304e0b34e8",
-      "title": "公然挑战二战后国际秩序，日本拟今日通过新版“安保三文件”",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8ywu6Ncw6Za",
-      "published": "2026-12-18T06:02:07+08:00",
+      "id": "aa80c425eb44cdff257e7",
+      "title": "美媒：泽连斯基认为特朗普“无可救药”，鲁比奥拒接乌总统电话",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8yxTYzIpcNf",
+      "published": "2026-12-18T16:34:55+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af8901fadc15662b623be",
-      "title": "马来西亚总理曝数日前曾有政党试图推翻现政府",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8ywO70fyihy",
-      "published": "2026-12-18T00:59:00+08:00",
+      "id": "a4eb44d536780b3252a07",
+      "title": "中美正拟议在中国提炼美国原油协议？外交部回应",
+      "source": "政知见",
+      "url": "https://news.ifeng.com/c/8yxPDUOtrEG",
+      "published": "2026-12-18T15:26:59+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,19 +744,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8a88f20d51c5e6d7de55",
-      "title": "美国罕见大撕裂，总统支持的对华策略被批“叛国”",
-      "source": "胡锡进",
-      "url": "https://news.ifeng.com/c/8ywQVbnx55x",
-      "published": "2026-12-17T23:28:31+08:00",
+      "id": "add1150fe0bc39339f0ea",
+      "title": "日本政府正式确定新版“安保三文件”",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8yxPAHAlM1o",
+      "published": "2026-12-18T15:26:21+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a555398aebc7e13782380",
-      "title": "美“哨兵”洲际导弹项目成本翻番，单发成本近3亿",
-      "source": "新华网",
-      "url": "https://news.ifeng.com/c/8yw8pzh0MIu",
-      "published": "2026-12-19T06:09:05+08:00",
+      "id": "aaca22c7e43c7cc9737a1",
+      "title": "从经济封锁到军事施压 美国对古政策引发多重质疑",
+      "source": "环球网",
+      "url": "https://mil.ifeng.com/c/8yyxk2bGNJH",
+      "published": "2026-12-19T14:05:50+08:00",
       "genre": "新闻动态"
     },
     {
@@ -776,19 +776,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6f7782cdea920ac24087",
-      "title": "加拿大总理被罚100加元，涉23亿政府合同",
-      "source": "环球时报",
-      "url": "https://news.ifeng.com/c/8ywV2rD6Yg9",
-      "published": "2026-12-17T21:52:53+08:00",
+      "id": "adcabe24ae85a750d3620",
+      "title": "美国常驻联合国副代表遭特朗普解雇",
+      "source": "新华社",
+      "url": "https://news.ifeng.com/c/8yxCtmLq95J",
+      "published": "2026-12-18T12:34:00+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a0e883fed9bece3ddf8c2",
-      "title": "乌军F-16战机在境外排队维护，免费装备却开销巨大",
-      "source": "环球网",
-      "url": "https://mil.ifeng.com/c/8ywMvkGcXbx",
-      "published": "2026-12-19T06:05:15+08:00",
+      "id": "a555398aebc7e13782380",
+      "title": "美“哨兵”洲际导弹项目成本翻番，单发成本近3亿",
+      "source": "新华网",
+      "url": "https://news.ifeng.com/c/8yw8pzh0MIu",
+      "published": "2026-12-19T06:09:05+08:00",
       "genre": "新闻动态"
     },
     {
