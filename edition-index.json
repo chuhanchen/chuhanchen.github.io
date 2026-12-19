@@ -1,5 +1,5 @@
 {
-  "revision": "e0d41ddb85652cbb1a04f917",
+  "revision": "fb8a07f3326c364e21a22d01",
   "channels": {
     "news": 26,
     "military": 24,
@@ -8,11 +8,11 @@
   },
   "articles": [
     {
-      "id": "a6149a4342b79592c64b2",
-      "title": "当中国成为学习对象，西方准备好了吗？",
+      "id": "ae905ce46f820973f63d4",
+      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
-      "published": "2026-12-19 06:35:20",
+      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
+      "published": "2026-12-19T22:08:35+08:00",
       "genre": "分析评论"
     },
     {
@@ -40,11 +40,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aebf2a7772bfb815dd05b",
-      "title": "印度国产攻击核潜艇开工，三句话不离中国",
+      "id": "a6149a4342b79592c64b2",
+      "title": "当中国成为学习对象，西方准备好了吗？",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxsqum7Yu2",
-      "published": "2026-12-18T22:15:53+08:00",
+      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
+      "published": "2026-12-19 06:35:20",
       "genre": "分析评论"
     },
     {
@@ -72,11 +72,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae555f1dbab396fc6cf12",
-      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
+      "id": "aebf2a7772bfb815dd05b",
+      "title": "印度国产攻击核潜艇开工，三句话不离中国",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
-      "published": "2026-12-17 20:33:17",
+      "url": "https://news.ifeng.com/c/8yxsqum7Yu2",
+      "published": "2026-12-18T22:15:53+08:00",
       "genre": "分析评论"
     },
     {
@@ -104,11 +104,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aba3ca865969634da977c",
-      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
+      "id": "ae555f1dbab396fc6cf12",
+      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
-      "published": "2026-12-17 08:55:44",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
+      "published": "2026-12-17 20:33:17",
       "genre": "分析评论"
     },
     {
@@ -136,11 +136,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aad08d25adbe2d8e3eaad",
-      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
+      "id": "aba3ca865969634da977c",
+      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
-      "published": "2026-12-17 08:48:45",
+      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
+      "published": "2026-12-17 08:55:44",
       "genre": "分析评论"
     },
     {
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0c80237661e6d2e13a27",
-      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
+      "id": "aad08d25adbe2d8e3eaad",
+      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
-      "published": "2026-12-15 10:02:08",
+      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
+      "published": "2026-12-17 08:48:45",
       "genre": "分析评论"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8ec65bd867b7c6ae796a",
-      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "id": "a0c80237661e6d2e13a27",
+      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
-      "published": "2026-12-14 08:09:13",
+      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
+      "published": "2026-12-15 10:02:08",
       "genre": "分析评论"
     },
     {
@@ -232,12 +232,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a84d5628e770f15dac866",
-      "title": "年度十大科学突破中国占两席，国际同行点赞",
+      "id": "a8ec65bd867b7c6ae796a",
+      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzGKKSxTuE",
-      "published": "2026-12-19T18:20:38+08:00",
-      "genre": "新闻动态"
+      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
+      "published": "2026-12-14 08:09:13",
+      "genre": "分析评论"
     },
     {
       "id": "ae35b1bae56f8d0ef8fb8",
@@ -264,11 +264,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a99d0e081310fcfb59a68",
-      "title": "换总统之际，军工厂爆炸了",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8yzDEfNRHdF",
-      "published": "2026-12-19T17:50:00+08:00",
+      "id": "abf7cc8d2dbe6564e9533",
+      "title": "疯狂！美国科技巨头让AI“读书”，计划扫描2000万册，把书脊切掉放进扫描仪",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yzRukYIWAE",
+      "published": "2026-12-19T21:03:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9c2ba2d1f07cbedac4f1",
-      "title": "乌克兰驻英大使扎卢日内辞职，“或为参选乌克兰总统布局”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzDAKodRQG",
-      "published": "2026-12-19T17:35:14+08:00",
+      "id": "a9db1ab82677ebe83436d",
+      "title": "被弹劾后，菲副总统莎拉发声：接受定罪结果，不鼓励支持者抗议",
+      "source": "中国侨网",
+      "url": "https://news.ifeng.com/c/8yziQZGJRP6",
+      "published": "2026-12-19T19:16:34+08:00",
       "genre": "新闻动态"
     },
     {
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5911f3b5ca4a2eac841e",
-      "title": "美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”",
+      "id": "a84d5628e770f15dac866",
+      "title": "年度十大科学突破中国占两席，国际同行点赞",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzHaDG9tLU",
-      "published": "2026-12-19T17:05:21+08:00",
+      "url": "https://news.ifeng.com/c/8yzGKKSxTuE",
+      "published": "2026-12-19T18:20:38+08:00",
       "genre": "新闻动态"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a25e1358833cb7503e47a",
-      "title": "日本政府通过“安保三文件”，民众批高市：这样的人当上首相，是耻辱",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yz9nohAGak",
-      "published": "2026-12-19T16:49:46+08:00",
+      "id": "a99d0e081310fcfb59a68",
+      "title": "换总统之际，军工厂爆炸了",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8yzDEfNRHdF",
+      "published": "2026-12-19T17:50:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a46c9410aeb252b2ce7b2",
-      "title": "特朗普政府扩大关税退款范围，涉300亿美元",
+      "id": "a9c2ba2d1f07cbedac4f1",
+      "title": "乌克兰驻英大使扎卢日内辞职，“或为参选乌克兰总统布局”",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yz3yep3J5Z",
-      "published": "2026-12-19T15:14:51+08:00",
+      "url": "https://news.ifeng.com/c/8yzDAKodRQG",
+      "published": "2026-12-19T17:35:14+08:00",
       "genre": "新闻动态"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "adde4591facf7fcdd3e55",
-      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
-      "source": "商务部",
-      "url": "https://news.ifeng.com/c/8yz3d7jtQQS",
-      "published": "2026-12-19T14:46:39+08:00",
+      "id": "a5911f3b5ca4a2eac841e",
+      "title": "美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yzHaDG9tLU",
+      "published": "2026-12-19T17:05:21+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,12 +456,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae23b90b01776537ab384",
-      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
-      "published": "2026-12-13 06:38:22",
-      "genre": "分析评论"
+      "id": "a25e1358833cb7503e47a",
+      "title": "日本政府通过“安保三文件”，民众批高市：这样的人当上首相，是耻辱",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yz9nohAGak",
+      "published": "2026-12-19T16:49:46+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a8c054800cc7f62323abc",
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6f5f188dcacf9d44e6f7",
-      "title": "本月首发45亿元熊猫债，巴西：目标是每年都在中国发行",
+      "id": "a46c9410aeb252b2ce7b2",
+      "title": "特朗普政府扩大关税退款范围，涉300亿美元",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yyvwQ9fE8r",
-      "published": "2026-12-19T13:07:04+08:00",
+      "url": "https://news.ifeng.com/c/8yz3yep3J5Z",
+      "published": "2026-12-19T15:14:51+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aebf2882d32a065012954",
-      "title": "国务院食安办等四部门约谈哈尔滨市政府主要负责人",
-      "source": "市场监管总局",
-      "url": "https://news.ifeng.com/c/8yymaT8EqTw",
-      "published": "2026-12-19T11:36:53+08:00",
+      "id": "adde4591facf7fcdd3e55",
+      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+      "source": "商务部",
+      "url": "https://news.ifeng.com/c/8yz3d7jtQQS",
+      "published": "2026-12-19T14:46:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,12 +552,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a52ca0d3a28433ab1f364",
-      "title": "特朗普：当前中美关系处于历史最佳水平",
+      "id": "ae23b90b01776537ab384",
+      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yyjeVYQrZl",
-      "published": "2026-12-19T10:37:01+08:00",
-      "genre": "新闻动态"
+      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
+      "published": "2026-12-13 06:38:22",
+      "genre": "分析评论"
     },
     {
       "id": "ab1ad8da6e9b5cc923825",
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aec4023b263d64b3ebd77",
-      "title": "担忧2028年选不赢，美媒：鲁比奥倾向于不参加美国大选",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yyXftt6Qo6",
-      "published": "2026-12-19T08:32:52+08:00",
+      "id": "a6f5f188dcacf9d44e6f7",
+      "title": "本月首发45亿元熊猫债，巴西：目标是每年都在中国发行",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yyvwQ9fE8r",
+      "published": "2026-12-19T13:07:04+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae048851d836347283bc7",
-      "title": "72年来，美国移民首现负增长",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxsXMZHo2v",
-      "published": "2026-12-18T22:20:13+08:00",
+      "id": "aebf2882d32a065012954",
+      "title": "国务院食安办等四部门约谈哈尔滨市政府主要负责人",
+      "source": "市场监管总局",
+      "url": "https://news.ifeng.com/c/8yymaT8EqTw",
+      "published": "2026-12-19T11:36:53+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5cad264f3268512a4a3f",
-      "title": "刘江永：日方此举已对中国的周边国际局势造成严重损害",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yxrmSd4Ynj",
-      "published": "2026-12-18T22:13:20+08:00",
+      "id": "a52ca0d3a28433ab1f364",
+      "title": "特朗普：当前中美关系处于历史最佳水平",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yyjeVYQrZl",
+      "published": "2026-12-19T10:37:01+08:00",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9a63862f71b561136058",
-      "title": "福布斯最新公布：23岁中国选手谷爱凌，今年收入1.68亿元，99.6%来自场外",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxq7wjMM2K",
-      "published": "2026-12-18T21:46:33+08:00",
+      "id": "aec4023b263d64b3ebd77",
+      "title": "担忧2028年选不赢，美媒：鲁比奥倾向于不参加美国大选",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yyXftt6Qo6",
+      "published": "2026-12-19T08:32:52+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0f9ef59541cd80de6145",
-      "title": "美国批准“验血查癌”",
+      "id": "ae048851d836347283bc7",
+      "title": "72年来，美国移民首现负增长",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxoppIWrZC",
-      "published": "2026-12-18T21:25:27+08:00",
+      "url": "https://news.ifeng.com/c/8yxsXMZHo2v",
+      "published": "2026-12-18T22:20:13+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aab806d01eef73847b328",
-      "title": "工行、农行拟向中国互联网投资基金出资共150亿元",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxgXIkKO1P",
-      "published": "2026-12-18T19:40:24+08:00",
+      "id": "a5cad264f3268512a4a3f",
+      "title": "刘江永：日方此举已对中国的周边国际局势造成严重损害",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yxrmSd4Ynj",
+      "published": "2026-12-18T22:13:20+08:00",
       "genre": "新闻动态"
     },
     {
