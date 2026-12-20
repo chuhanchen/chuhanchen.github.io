@@ -1,5 +1,5 @@
 {
-  "revision": "0ba2bea9f0f74dc967a89f62",
+  "revision": "e0ef30587d51502e77de678d",
   "channels": {
     "news": 26,
     "military": 24,
@@ -8,11 +8,11 @@
   },
   "articles": [
     {
-      "id": "ae905ce46f820973f63d4",
-      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
-      "published": "2026-12-19T22:08:35+08:00",
+      "id": "aef79611dc89aede9abed",
+      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
+      "source": "文化纵横",
+      "url": "https://news.ifeng.com/c/8z113Raq4cz",
+      "published": "2026-12-20T17:30:28+08:00",
       "genre": "分析评论"
     },
     {
@@ -40,11 +40,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6149a4342b79592c64b2",
-      "title": "当中国成为学习对象，西方准备好了吗？",
+      "id": "ae905ce46f820973f63d4",
+      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
-      "published": "2026-12-19 06:35:20",
+      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
+      "published": "2026-12-19T22:08:35+08:00",
       "genre": "分析评论"
     },
     {
@@ -61,6 +61,38 @@
       "source": "海峡导报",
       "url": "https://news.ifeng.com/c/8yz89hiSiyL",
       "published": "2026-12-19T16:31:26+08:00",
+      "genre": "历史故事"
+    },
+    {
+      "id": "a1fe8b21e66d4061d6c84",
+      "title": "原创 王菲兄长离世内幕揭开！终身未娶无后代，在妹妹出家的佛寺安详离世",
+      "source": "娱乐一人行",
+      "url": "https://www.sohu.com/a/1089561001_100115139",
+      "published": "2026-12-17 14:21",
+      "genre": "人物与往事"
+    },
+    {
+      "id": "a6149a4342b79592c64b2",
+      "title": "当中国成为学习对象，西方准备好了吗？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
+      "published": "2026-12-19 06:35:20",
+      "genre": "分析评论"
+    },
+    {
+      "id": "aa1a47d272c594ce0deeb",
+      "title": "洪秀柱：两岸同胞要传承抗日先贤守护国土的精神，坚决反对“台独”分裂",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8xVu585zcuB",
+      "published": "2026-10-25T16:59:25+08:00",
+      "genre": "战史回忆"
+    },
+    {
+      "id": "a2f34555648810b59fc58",
+      "title": "最奇葩的国民党上将：明知道手下有两千共产党员，硬是一个都没抓",
+      "source": "王封臣",
+      "url": "https://www.sohu.com/a/1116590565_120968894",
+      "published": "2026-12-18 13:50",
       "genre": "历史故事"
     },
     {
@@ -88,38 +120,6 @@
       "genre": "战史回忆"
     },
     {
-      "id": "a2f34555648810b59fc58",
-      "title": "最奇葩的国民党上将：明知道手下有两千共产党员，硬是一个都没抓",
-      "source": "王封臣",
-      "url": "https://www.sohu.com/a/1116590565_120968894",
-      "published": "2026-12-18 13:50",
-      "genre": "历史故事"
-    },
-    {
-      "id": "a1fe8b21e66d4061d6c84",
-      "title": "原创 王菲兄长离世内幕揭开！终身未娶无后代，在妹妹出家的佛寺安详离世",
-      "source": "娱乐一人行",
-      "url": "https://www.sohu.com/a/1089561001_100115139",
-      "published": "2026-12-17 14:21",
-      "genre": "人物与往事"
-    },
-    {
-      "id": "ae555f1dbab396fc6cf12",
-      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
-      "published": "2026-12-17 20:33:17",
-      "genre": "分析评论"
-    },
-    {
-      "id": "aa1a47d272c594ce0deeb",
-      "title": "洪秀柱：两岸同胞要传承抗日先贤守护国土的精神，坚决反对“台独”分裂",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8xVu585zcuB",
-      "published": "2026-10-25T16:59:25+08:00",
-      "genre": "战史回忆"
-    },
-    {
       "id": "a347bf255d32b7da89ee4",
       "title": "原创 57位开国上将中，为何宋时轮争议最大，甚至被认为“过大于功”？",
       "source": "博览文史说",
@@ -136,11 +136,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aba3ca865969634da977c",
-      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
+      "id": "ae555f1dbab396fc6cf12",
+      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
-      "published": "2026-12-17 08:55:44",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
+      "published": "2026-12-17 20:33:17",
       "genre": "分析评论"
     },
     {
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aad08d25adbe2d8e3eaad",
-      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
+      "id": "aba3ca865969634da977c",
+      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
-      "published": "2026-12-17 08:48:45",
+      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
+      "published": "2026-12-17 08:55:44",
       "genre": "分析评论"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0c80237661e6d2e13a27",
-      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
+      "id": "aad08d25adbe2d8e3eaad",
+      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
-      "published": "2026-12-15 10:02:08",
+      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
+      "published": "2026-12-17 08:48:45",
       "genre": "分析评论"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8ec65bd867b7c6ae796a",
-      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "id": "a0c80237661e6d2e13a27",
+      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
-      "published": "2026-12-14 08:09:13",
+      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
+      "published": "2026-12-15 10:02:08",
       "genre": "分析评论"
     },
     {
@@ -264,11 +264,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a4ed4c91011f8b102bca8",
-      "title": "英媒爆料：扎卢日内曾被敦促不要参加总统竞选",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8z0S6mfZml8",
-      "published": "2026-12-20T11:37:57+08:00",
+      "id": "ae7d749d03da2f1d2e5c3",
+      "title": "中央财办：慎重出台有收缩效应的增量政策；地方政府隐性债务于2028年底前清零",
+      "source": "每日经济新闻",
+      "url": "https://news.ifeng.com/c/8z0uLppv9Bl",
+      "published": "2026-12-20T18:11:30+08:00",
       "genre": "新闻动态"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5860b444f94448dc0dec",
-      "title": "“泽连斯基愿意向他提供任何职位，只要他不竞选总统”",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z0G92vkTCo",
-      "published": "2026-12-20T09:05:58+08:00",
+      "id": "a9fc59dfd4559d641f915",
+      "title": "700项重要国家标准发布！涉高新、安全、民生",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8z11hNIVlUr",
+      "published": "2026-12-20T18:00:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afe236d7ec3572d1f4901",
-      "title": "他要辞职参选总统？泽连斯基办公室：必须与总统沟通",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z0CaOHgJaE",
-      "published": "2026-12-20T08:10:18+08:00",
+      "id": "a53dd4f9e5b3b56dc320c",
+      "title": "鲁比奥：美国在解决伊朗问题上没有更进一步，世界已适应当前局势",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8z0sM26qTkR",
+      "published": "2026-12-20T16:53:51+08:00",
       "genre": "新闻动态"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "abf7cc8d2dbe6564e9533",
-      "title": "疯狂！美国科技巨头让AI“读书”，计划扫描2000万册，把书脊切掉放进扫描仪",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8yzRukYIWAE",
-      "published": "2026-12-19T21:03:39+08:00",
+      "id": "ab2c6800f1fe218e92ef6",
+      "title": "马斯克：我对中国怀有极大的敬意",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z0okPdWOS4",
+      "published": "2026-12-20T16:32:40+08:00",
       "genre": "新闻动态"
     },
     {
@@ -392,12 +392,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9db1ab82677ebe83436d",
-      "title": "被弹劾后，菲副总统莎拉发声：接受定罪结果，不鼓励支持者抗议",
-      "source": "中国侨网",
-      "url": "https://news.ifeng.com/c/8yziQZGJRP6",
-      "published": "2026-12-19T19:16:34+08:00",
-      "genre": "新闻动态"
+      "id": "a8ec65bd867b7c6ae796a",
+      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
+      "published": "2026-12-14 08:09:13",
+      "genre": "分析评论"
     },
     {
       "id": "a21fd1610d1fd7515a061",
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a84d5628e770f15dac866",
-      "title": "年度十大科学突破中国占两席，国际同行点赞",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzGKKSxTuE",
-      "published": "2026-12-19T18:20:38+08:00",
+      "id": "a4ed4c91011f8b102bca8",
+      "title": "英媒爆料：扎卢日内曾被敦促不要参加总统竞选",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8z0S6mfZml8",
+      "published": "2026-12-20T11:37:57+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a99d0e081310fcfb59a68",
-      "title": "换总统之际，军工厂爆炸了",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8yzDEfNRHdF",
-      "published": "2026-12-19T17:50:00+08:00",
+      "id": "a5860b444f94448dc0dec",
+      "title": "“泽连斯基愿意向他提供任何职位，只要他不竞选总统”",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z0G92vkTCo",
+      "published": "2026-12-20T09:05:58+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9c2ba2d1f07cbedac4f1",
-      "title": "乌克兰驻英大使扎卢日内辞职，“或为参选乌克兰总统布局”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzDAKodRQG",
-      "published": "2026-12-19T17:35:14+08:00",
+      "id": "afe236d7ec3572d1f4901",
+      "title": "他要辞职参选总统？泽连斯基办公室：必须与总统沟通",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z0CaOHgJaE",
+      "published": "2026-12-20T08:10:18+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5911f3b5ca4a2eac841e",
-      "title": "美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzHaDG9tLU",
-      "published": "2026-12-19T17:05:21+08:00",
+      "id": "abf7cc8d2dbe6564e9533",
+      "title": "疯狂！美国科技巨头让AI“读书”，计划扫描2000万册，把书脊切掉放进扫描仪",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yzRukYIWAE",
+      "published": "2026-12-19T21:03:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a25e1358833cb7503e47a",
-      "title": "日本政府通过“安保三文件”，民众批高市：这样的人当上首相，是耻辱",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yz9nohAGak",
-      "published": "2026-12-19T16:49:46+08:00",
+      "id": "a9db1ab82677ebe83436d",
+      "title": "被弹劾后，菲副总统莎拉发声：接受定罪结果，不鼓励支持者抗议",
+      "source": "中国侨网",
+      "url": "https://news.ifeng.com/c/8yziQZGJRP6",
+      "published": "2026-12-19T19:16:34+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a46c9410aeb252b2ce7b2",
-      "title": "特朗普政府扩大关税退款范围，涉300亿美元",
+      "id": "a84d5628e770f15dac866",
+      "title": "年度十大科学突破中国占两席，国际同行点赞",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yz3yep3J5Z",
-      "published": "2026-12-19T15:14:51+08:00",
+      "url": "https://news.ifeng.com/c/8yzGKKSxTuE",
+      "published": "2026-12-19T18:20:38+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "adde4591facf7fcdd3e55",
-      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
-      "source": "商务部",
-      "url": "https://news.ifeng.com/c/8yz3d7jtQQS",
-      "published": "2026-12-19T14:46:39+08:00",
+      "id": "a99d0e081310fcfb59a68",
+      "title": "换总统之际，军工厂爆炸了",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8yzDEfNRHdF",
+      "published": "2026-12-19T17:50:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,12 +648,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae23b90b01776537ab384",
-      "title": "刘金龙：精于经济计算的巴西农场主，为何难以理性地认识中国？",
+      "id": "a9c2ba2d1f07cbedac4f1",
+      "title": "乌克兰驻英大使扎卢日内辞职，“或为参选乌克兰总统布局”",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/liujinlong/2026_12_13_911343_s.shtml",
-      "published": "2026-12-13 06:38:22",
-      "genre": "分析评论"
+      "url": "https://news.ifeng.com/c/8yzDAKodRQG",
+      "published": "2026-12-19T17:35:14+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a2324d18cdbbd935ab04c",
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6f5f188dcacf9d44e6f7",
-      "title": "本月首发45亿元熊猫债，巴西：目标是每年都在中国发行",
+      "id": "a5911f3b5ca4a2eac841e",
+      "title": "美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yyvwQ9fE8r",
-      "published": "2026-12-19T13:07:04+08:00",
+      "url": "https://news.ifeng.com/c/8yzHaDG9tLU",
+      "published": "2026-12-19T17:05:21+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aebf2882d32a065012954",
-      "title": "国务院食安办等四部门约谈哈尔滨市政府主要负责人",
-      "source": "市场监管总局",
-      "url": "https://news.ifeng.com/c/8yymaT8EqTw",
-      "published": "2026-12-19T11:36:53+08:00",
+      "id": "a25e1358833cb7503e47a",
+      "title": "日本政府通过“安保三文件”，民众批高市：这样的人当上首相，是耻辱",
+      "source": "凤凰卫视资讯台",
+      "url": "https://original.ifeng.com/c/8yz9nohAGak",
+      "published": "2026-12-19T16:49:46+08:00",
       "genre": "新闻动态"
     },
     {
@@ -728,11 +728,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a2fb9eea8a2e24459f3d0",
-      "title": "台湾“九合一选举”倒计时15天！国民党召唤沉默选民拼双北胜选",
-      "source": "海峡导报",
-      "url": "https://news.ifeng.com/c/8y0p6HZUybH",
-      "published": "2026-11-13T08:42:21+08:00",
+      "id": "ae3e7bd6076117c8b612a",
+      "title": "原创 1976年开国少将李彬山聚众数万企图顽抗，堵在虹桥机场截留中央大员，5天后阴谋土崩瓦解",
+      "source": "国际小表妹",
+      "url": "https://www.sohu.com/a/1099422973_122615833",
+      "published": "2026-11-10 08:26",
       "genre": "历史故事"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a52ca0d3a28433ab1f364",
-      "title": "特朗普：当前中美关系处于历史最佳水平",
+      "id": "a46c9410aeb252b2ce7b2",
+      "title": "特朗普政府扩大关税退款范围，涉300亿美元",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yyjeVYQrZl",
-      "published": "2026-12-19T10:37:01+08:00",
+      "url": "https://news.ifeng.com/c/8yz3yep3J5Z",
+      "published": "2026-12-19T15:14:51+08:00",
       "genre": "新闻动态"
     },
     {
@@ -760,11 +760,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "ae3e7bd6076117c8b612a",
-      "title": "原创 1976年开国少将李彬山聚众数万企图顽抗，堵在虹桥机场截留中央大员，5天后阴谋土崩瓦解",
-      "source": "国际小表妹",
-      "url": "https://www.sohu.com/a/1099422973_122615833",
-      "published": "2026-11-10 08:26",
+      "id": "a46d63dee91922b5b2cbe",
+      "title": "李恭忠、李里峰谈孙中山与中国革命",
+      "source": "澎湃新闻",
+      "url": "https://www.sohu.com/a/1098651349_260616",
+      "published": "2026-11-08 07:59",
       "genre": "历史故事"
     },
     {
@@ -784,11 +784,11 @@
       "genre": "新闻动态"
     },
     {
-      "id": "a46d63dee91922b5b2cbe",
-      "title": "李恭忠、李里峰谈孙中山与中国革命",
-      "source": "澎湃新闻",
-      "url": "https://www.sohu.com/a/1098651349_260616",
-      "published": "2026-11-08 07:59",
+      "id": "aa56a6d3343c5387520f8",
+      "title": "李大钊牺牲六年不能入土，病妻咳血挨家叩门，鲁迅和汪精卫竟同时捐了钱",
+      "source": "重温历史文化",
+      "url": "https://www.360kuai.com/94cc005727770be84",
+      "published": "2026-10-30T17:25:35.000Z",
       "genre": "历史故事"
     },
     {
