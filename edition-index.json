@@ -1,5 +1,5 @@
 {
-  "revision": "95e821836c128f423f81ca4e",
+  "revision": "f0d25f05cd651e60b83327d5",
   "channels": {
     "news": 26,
     "military": 24,
@@ -24,11 +24,11 @@
       "genre": "战史回忆"
     },
     {
-      "id": "ae0cbd4483080af5a20df",
-      "title": "九一八之后，国民党元老戴季陶为什么会说“日本不是中国之敌”？",
-      "source": "江山如此妖娆",
-      "url": "https://www.sohu.com/a/1117223481_121119017",
-      "published": "2026-12-20 05:11",
+      "id": "a8959e568761beea9ad65",
+      "title": "专访｜学校如何塑造共和国？对话法国历史学家让-弗朗索瓦·夏奈",
+      "source": "澎湃新闻",
+      "url": "https://www.sohu.com/a/1117559146_260616",
+      "published": "2026-12-21 07:27",
       "genre": "历史故事"
     },
     {
@@ -56,11 +56,43 @@
       "genre": "战史回忆"
     },
     {
-      "id": "a003ea1471d1e1487f02e",
-      "title": "郑丽文明赴台南！国民党选后检讨会藏玄机，牵动两场关键选战",
-      "source": "海峡导报",
-      "url": "https://news.ifeng.com/c/8yz89hiSiyL",
-      "published": "2026-12-19T16:31:26+08:00",
+      "id": "a7a55adcf12bc6c105e16",
+      "title": "原创 也有九个人他不敢动，军统再傲气，在这九位民国权贵面前只能收敛锋芒",
+      "source": "印靖聊时尚",
+      "url": "https://www.sohu.com/a/1117355316_122400273",
+      "published": "2026-12-20 13:48",
+      "genre": "历史故事"
+    },
+    {
+      "id": "a3ca2d3598e3608cf4687",
+      "title": "荣梓杉被刑拘，参演电影制片人：不知道他这几年经历了什么",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8yxSS9PZPYc",
+      "published": "2026-12-18T15:30:52+08:00",
+      "genre": "人物与往事"
+    },
+    {
+      "id": "a675b6eae07e87826d60b",
+      "title": "美媒：共和党期盼“鲁比奥奇迹”，美驻华大使或接任国务卿",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z1ngkdzYcU",
+      "published": "2026-12-21T07:29:23+08:00",
+      "genre": "分析评论"
+    },
+    {
+      "id": "ab64eb13110ed1d8cea9d",
+      "title": "韩国国博大乌龙：亲日分子当成抗日义士，一查更不得了",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_10_21_905303_s.shtml",
+      "published": "2026-10-21 21:43:06",
+      "genre": "战史回忆"
+    },
+    {
+      "id": "ae0cbd4483080af5a20df",
+      "title": "九一八之后，国民党元老戴季陶为什么会说“日本不是中国之敌”？",
+      "source": "江山如此妖娆",
+      "url": "https://www.sohu.com/a/1117223481_121119017",
+      "published": "2026-12-20 05:11",
       "genre": "历史故事"
     },
     {
@@ -88,43 +120,11 @@
       "genre": "战史回忆"
     },
     {
-      "id": "a2f34555648810b59fc58",
-      "title": "最奇葩的国民党上将：明知道手下有两千共产党员，硬是一个都没抓",
-      "source": "王封臣",
-      "url": "https://www.sohu.com/a/1116590565_120968894",
-      "published": "2026-12-18 13:50",
-      "genre": "历史故事"
-    },
-    {
-      "id": "a3ca2d3598e3608cf4687",
-      "title": "荣梓杉被刑拘，参演电影制片人：不知道他这几年经历了什么",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8yxSS9PZPYc",
-      "published": "2026-12-18T15:30:52+08:00",
-      "genre": "人物与往事"
-    },
-    {
-      "id": "aebf2a7772bfb815dd05b",
-      "title": "印度国产攻击核潜艇开工，三句话不离中国",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxsqum7Yu2",
-      "published": "2026-12-18T22:15:53+08:00",
-      "genre": "分析评论"
-    },
-    {
-      "id": "ab64eb13110ed1d8cea9d",
-      "title": "韩国国博大乌龙：亲日分子当成抗日义士，一查更不得了",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_10_21_905303_s.shtml",
-      "published": "2026-10-21 21:43:06",
-      "genre": "战史回忆"
-    },
-    {
-      "id": "a347bf255d32b7da89ee4",
-      "title": "原创 57位开国上将中，为何宋时轮争议最大，甚至被认为“过大于功”？",
-      "source": "博览文史说",
-      "url": "https://www.sohu.com/a/1116343562_122542350",
-      "published": "2026-12-18 02:45",
+      "id": "a003ea1471d1e1487f02e",
+      "title": "郑丽文明赴台南！国民党选后检讨会藏玄机，牵动两场关键选战",
+      "source": "海峡导报",
+      "url": "https://news.ifeng.com/c/8yz89hiSiyL",
+      "published": "2026-12-19T16:31:26+08:00",
       "genre": "历史故事"
     },
     {
@@ -136,11 +136,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae555f1dbab396fc6cf12",
-      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
+      "id": "aebf2a7772bfb815dd05b",
+      "title": "印度国产攻击核潜艇开工，三句话不离中国",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
-      "published": "2026-12-17 20:33:17",
+      "url": "https://news.ifeng.com/c/8yxsqum7Yu2",
+      "published": "2026-12-18T22:15:53+08:00",
       "genre": "分析评论"
     },
     {
@@ -152,11 +152,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "aa6df75b54013a61ec895",
-      "title": "江宇舟：从西安事变到全面抗战，不只是历史回响，也是新一轮现实启航",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/jiangyuzhou/2026_12_14_912280_s.shtml",
-      "published": "2026-12-14 08:17:11",
+      "id": "a2f34555648810b59fc58",
+      "title": "最奇葩的国民党上将：明知道手下有两千共产党员，硬是一个都没抓",
+      "source": "王封臣",
+      "url": "https://www.sohu.com/a/1116590565_120968894",
+      "published": "2026-12-18 13:50",
       "genre": "历史故事"
     },
     {
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aba3ca865969634da977c",
-      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
+      "id": "ae555f1dbab396fc6cf12",
+      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
-      "published": "2026-12-17 08:55:44",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
+      "published": "2026-12-17 20:33:17",
       "genre": "分析评论"
     },
     {
@@ -184,11 +184,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "aa328cbcf0fd2822d60c6",
-      "title": "原创 蒋介石弟弟参加开国大典，9年后毛主席得知另一身份立即下令逮捕",
-      "source": "强哥陪你说历史V",
-      "url": "https://www.sohu.com/a/1112153462_122541932",
-      "published": "2026-12-09 03:36",
+      "id": "a347bf255d32b7da89ee4",
+      "title": "原创 57位开国上将中，为何宋时轮争议最大，甚至被认为“过大于功”？",
+      "source": "博览文史说",
+      "url": "https://www.sohu.com/a/1116343562_122542350",
+      "published": "2026-12-18 02:45",
       "genre": "历史故事"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aad08d25adbe2d8e3eaad",
-      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
+      "id": "aba3ca865969634da977c",
+      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
-      "published": "2026-12-17 08:48:45",
+      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
+      "published": "2026-12-17 08:55:44",
       "genre": "分析评论"
     },
     {
@@ -216,11 +216,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "af801b26a41f5cc6f9ae5",
-      "title": "原创 中国永远无法原谅的5个国家，日本也只能排在第二，真正排第一的名字，很多人第一次听到都会愣住。1840 年 6 月，珠江口外的海面上浮起一片黑影，几十艘英国战舰逆着潮水压向虎门。坚船利炮之下，封锁了两千年的国门被砸开一道口子，中国近代史那段最灰暗的岁月，就是从这一声炮响开始翻页的。那...",
-      "source": "初一TAlk",
-      "url": "https://www.sohu.com/a/1111452174_122480070",
-      "published": "2026-12-07 15:22",
+      "id": "aa6df75b54013a61ec895",
+      "title": "江宇舟：从西安事变到全面抗战，不只是历史回响，也是新一轮现实启航",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/jiangyuzhou/2026_12_14_912280_s.shtml",
+      "published": "2026-12-14 08:17:11",
       "genre": "历史故事"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0c80237661e6d2e13a27",
-      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
+      "id": "aad08d25adbe2d8e3eaad",
+      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
-      "published": "2026-12-15 10:02:08",
+      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
+      "published": "2026-12-17 08:48:45",
       "genre": "分析评论"
     },
     {
@@ -248,11 +248,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a7be1465e0b0e449f5e42",
-      "title": "原创 台湾要员曾放话：满足这三条件，台湾自动回归，第一实行“一国两制”，第二将所有的汉字改为繁体字，第三则是改变1911辛亥革命以来的历史。",
-      "source": "锋火金生",
-      "url": "https://www.sohu.com/a/1111226021_122535601",
-      "published": "2026-12-07 07:15",
+      "id": "aa328cbcf0fd2822d60c6",
+      "title": "原创 蒋介石弟弟参加开国大典，9年后毛主席得知另一身份立即下令逮捕",
+      "source": "强哥陪你说历史V",
+      "url": "https://www.sohu.com/a/1112153462_122541932",
+      "published": "2026-12-09 03:36",
       "genre": "历史故事"
     },
     {
@@ -264,12 +264,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae7d749d03da2f1d2e5c3",
-      "title": "中央财办：慎重出台有收缩效应的增量政策；地方政府隐性债务于2028年底前清零",
-      "source": "每日经济新闻",
-      "url": "https://news.ifeng.com/c/8z0uLppv9Bl",
-      "published": "2026-12-20T18:11:30+08:00",
-      "genre": "新闻动态"
+      "id": "a0c80237661e6d2e13a27",
+      "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/wuqina/2026_12_15_912323_s.shtml",
+      "published": "2026-12-15 10:02:08",
+      "genre": "分析评论"
     },
     {
       "id": "ae35b1bae56f8d0ef8fb8",
@@ -280,11 +280,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a2d1c67b45a5db6b32c6c",
-      "title": "原创 开国上将在街头偶遇了昔日的老副军长，看到对方生活过得十分困顿，当场就发火：都穷成这样了，怎么还不去找李先念帮忙呢？",
-      "source": "我就是喜欢看小说",
-      "url": "https://www.sohu.com/a/1111217622_122576115",
-      "published": "2026-12-07 05:41",
+      "id": "af801b26a41f5cc6f9ae5",
+      "title": "原创 中国永远无法原谅的5个国家，日本也只能排在第二，真正排第一的名字，很多人第一次听到都会愣住。1840 年 6 月，珠江口外的海面上浮起一片黑影，几十艘英国战舰逆着潮水压向虎门。坚船利炮之下，封锁了两千年的国门被砸开一道口子，中国近代史那段最灰暗的岁月，就是从这一声炮响开始翻页的。那...",
+      "source": "初一TAlk",
+      "url": "https://www.sohu.com/a/1111452174_122480070",
+      "published": "2026-12-07 15:22",
       "genre": "历史故事"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9fc59dfd4559d641f915",
-      "title": "700项重要国家标准发布！涉高新、安全、民生",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8z11hNIVlUr",
-      "published": "2026-12-20T18:00:00+08:00",
+      "id": "ae7d749d03da2f1d2e5c3",
+      "title": "中央财办：慎重出台有收缩效应的增量政策；地方政府隐性债务于2028年底前清零",
+      "source": "每日经济新闻",
+      "url": "https://news.ifeng.com/c/8z0uLppv9Bl",
+      "published": "2026-12-20T18:11:30+08:00",
       "genre": "新闻动态"
     },
     {
@@ -312,11 +312,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "aa8ebaef137e5b72dc23f",
-      "title": "原创 1949年3月，一架国民党飞机迫降华北，解放军赶到后，飞行员指着货舱说：里面的东西可金贵了，众人打开一看全都愣住",
-      "source": "步菌统领",
-      "url": "https://www.sohu.com/a/1111202467_122576215",
-      "published": "2026-12-07 03:35",
+      "id": "a7be1465e0b0e449f5e42",
+      "title": "原创 台湾要员曾放话：满足这三条件，台湾自动回归，第一实行“一国两制”，第二将所有的汉字改为繁体字，第三则是改变1911辛亥革命以来的历史。",
+      "source": "锋火金生",
+      "url": "https://www.sohu.com/a/1111226021_122535601",
+      "published": "2026-12-07 07:15",
       "genre": "历史故事"
     },
     {
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a53dd4f9e5b3b56dc320c",
-      "title": "鲁比奥：美国在解决伊朗问题上没有更进一步，世界已适应当前局势",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8z0sM26qTkR",
-      "published": "2026-12-20T16:53:51+08:00",
+      "id": "a9fc59dfd4559d641f915",
+      "title": "700项重要国家标准发布！涉高新、安全、民生",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8z11hNIVlUr",
+      "published": "2026-12-20T18:00:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -344,11 +344,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a1d9d5eee78662d794e1c",
-      "title": "“山河同证——大韩民国临时政府在中国的岁月”主题图片展在韩国举办",
-      "source": "人民网",
-      "url": "https://www.sohu.com/a/1110209084_114731",
-      "published": "2026-12-04 10:37",
+      "id": "a2d1c67b45a5db6b32c6c",
+      "title": "原创 开国上将在街头偶遇了昔日的老副军长，看到对方生活过得十分困顿，当场就发火：都穷成这样了，怎么还不去找李先念帮忙呢？",
+      "source": "我就是喜欢看小说",
+      "url": "https://www.sohu.com/a/1111217622_122576115",
+      "published": "2026-12-07 05:41",
       "genre": "历史故事"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ab2c6800f1fe218e92ef6",
-      "title": "马斯克：我对中国怀有极大的敬意",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z0okPdWOS4",
-      "published": "2026-12-20T16:32:40+08:00",
+      "id": "a53dd4f9e5b3b56dc320c",
+      "title": "鲁比奥：美国在解决伊朗问题上没有更进一步，世界已适应当前局势",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8z0sM26qTkR",
+      "published": "2026-12-20T16:53:51+08:00",
       "genre": "新闻动态"
     },
     {
@@ -376,11 +376,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "ac1e3d62227a8a5d66419",
-      "title": "台湾多地爆发选务纠纷，国民党团批“中选会”螺丝掉满地",
-      "source": "海峡导报",
-      "url": "https://news.ifeng.com/c/8yUwbBjgLAb",
-      "published": "2026-12-01T12:00:29+08:00",
+      "id": "aa8ebaef137e5b72dc23f",
+      "title": "原创 1949年3月，一架国民党飞机迫降华北，解放军赶到后，飞行员指着货舱说：里面的东西可金贵了，众人打开一看全都愣住",
+      "source": "步菌统领",
+      "url": "https://www.sohu.com/a/1111202467_122576215",
+      "published": "2026-12-07 03:35",
       "genre": "历史故事"
     },
     {
@@ -392,12 +392,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8ec65bd867b7c6ae796a",
-      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "id": "ab2c6800f1fe218e92ef6",
+      "title": "马斯克：我对中国怀有极大的敬意",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
-      "published": "2026-12-14 08:09:13",
-      "genre": "分析评论"
+      "url": "https://news.ifeng.com/c/8z0okPdWOS4",
+      "published": "2026-12-20T16:32:40+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a21fd1610d1fd7515a061",
@@ -408,11 +408,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a93d59ea8401654491030",
-      "title": "国民党美女县长许淑华连任创纪录，港媒：未来政治发展潜力大",
-      "source": "海峡导报大台海",
-      "url": "https://news.ifeng.com/c/8yT6sqj1YtY",
-      "published": "2026-11-30T09:28:12+08:00",
+      "id": "a1d9d5eee78662d794e1c",
+      "title": "“山河同证——大韩民国临时政府在中国的岁月”主题图片展在韩国举办",
+      "source": "人民网",
+      "url": "https://www.sohu.com/a/1110209084_114731",
+      "published": "2026-12-04 10:37",
       "genre": "历史故事"
     },
     {
@@ -424,12 +424,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a4ed4c91011f8b102bca8",
-      "title": "英媒爆料：扎卢日内曾被敦促不要参加总统竞选",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8z0S6mfZml8",
-      "published": "2026-12-20T11:37:57+08:00",
-      "genre": "新闻动态"
+      "id": "a8ec65bd867b7c6ae796a",
+      "title": "翟东升：全球经济变局下，中国制造业如何通过“服务化”巩固优势？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/DiDongSheng/2026_12_14_911570_s.shtml",
+      "published": "2026-12-14 08:09:13",
+      "genre": "分析评论"
     },
     {
       "id": "aae3ff04123e16e1a792a",
@@ -440,11 +440,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a2728a189ae2176cdd3f3",
-      "title": "八年之后，国民党能否在高雄重现“韩流”？",
-      "source": "台湾日月谈",
-      "url": "https://original.ifeng.com/c/8yOZindNAHU",
-      "published": "2026-11-27T15:55:35+08:00",
+      "id": "ac1e3d62227a8a5d66419",
+      "title": "台湾多地爆发选务纠纷，国民党团批“中选会”螺丝掉满地",
+      "source": "海峡导报",
+      "url": "https://news.ifeng.com/c/8yUwbBjgLAb",
+      "published": "2026-12-01T12:00:29+08:00",
       "genre": "历史故事"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5860b444f94448dc0dec",
-      "title": "“泽连斯基愿意向他提供任何职位，只要他不竞选总统”",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z0G92vkTCo",
-      "published": "2026-12-20T09:05:58+08:00",
+      "id": "a4ed4c91011f8b102bca8",
+      "title": "英媒爆料：扎卢日内曾被敦促不要参加总统竞选",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8z0S6mfZml8",
+      "published": "2026-12-20T11:37:57+08:00",
       "genre": "新闻动态"
     },
     {
@@ -472,11 +472,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a3a8fcec46ae3417ca78d",
-      "title": "绿营大佬欠台糖1.7亿还债遥遥无期，国民党团斥双标：根本是特权",
-      "source": "海峡导报",
-      "url": "https://news.ifeng.com/c/8yOM9PlYDT3",
-      "published": "2026-11-27T12:45:29+08:00",
+      "id": "a93d59ea8401654491030",
+      "title": "国民党美女县长许淑华连任创纪录，港媒：未来政治发展潜力大",
+      "source": "海峡导报大台海",
+      "url": "https://news.ifeng.com/c/8yT6sqj1YtY",
+      "published": "2026-11-30T09:28:12+08:00",
       "genre": "历史故事"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afe236d7ec3572d1f4901",
-      "title": "他要辞职参选总统？泽连斯基办公室：必须与总统沟通",
+      "id": "a5860b444f94448dc0dec",
+      "title": "“泽连斯基愿意向他提供任何职位，只要他不竞选总统”",
       "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z0CaOHgJaE",
-      "published": "2026-12-20T08:10:18+08:00",
+      "url": "https://original.ifeng.com/c/8z0G92vkTCo",
+      "published": "2026-12-20T09:05:58+08:00",
       "genre": "新闻动态"
     },
     {
@@ -504,11 +504,11 @@
       "genre": "战史回忆"
     },
     {
-      "id": "acc49f74c724ff7de801e",
-      "title": "绝食72小时，国民党新竹县长候选人被紧急送医",
-      "source": "海峡新干线新媒体",
-      "url": "https://news.ifeng.com/c/8yIKNgjTJl1",
-      "published": "2026-11-23T20:52:14+08:00",
+      "id": "a2728a189ae2176cdd3f3",
+      "title": "八年之后，国民党能否在高雄重现“韩流”？",
+      "source": "台湾日月谈",
+      "url": "https://original.ifeng.com/c/8yOZindNAHU",
+      "published": "2026-11-27T15:55:35+08:00",
       "genre": "历史故事"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "abf7cc8d2dbe6564e9533",
-      "title": "疯狂！美国科技巨头让AI“读书”，计划扫描2000万册，把书脊切掉放进扫描仪",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8yzRukYIWAE",
-      "published": "2026-12-19T21:03:39+08:00",
+      "id": "afe236d7ec3572d1f4901",
+      "title": "他要辞职参选总统？泽连斯基办公室：必须与总统沟通",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z0CaOHgJaE",
+      "published": "2026-12-20T08:10:18+08:00",
       "genre": "新闻动态"
     },
     {
@@ -536,11 +536,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "aff097fd7529d7fc3bb6c",
-      "title": "原创 最奇葩的国民党上将：明知道手下有两千共产党员，愣是一个都没抓",
-      "source": "朝史暮今",
-      "url": "https://www.sohu.com/a/1104711185_122157694",
-      "published": "2026-11-22 06:20",
+      "id": "a3a8fcec46ae3417ca78d",
+      "title": "绿营大佬欠台糖1.7亿还债遥遥无期，国民党团斥双标：根本是特权",
+      "source": "海峡导报",
+      "url": "https://news.ifeng.com/c/8yOM9PlYDT3",
+      "published": "2026-11-27T12:45:29+08:00",
       "genre": "历史故事"
     },
     {
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9db1ab82677ebe83436d",
-      "title": "被弹劾后，菲副总统莎拉发声：接受定罪结果，不鼓励支持者抗议",
-      "source": "中国侨网",
-      "url": "https://news.ifeng.com/c/8yziQZGJRP6",
-      "published": "2026-12-19T19:16:34+08:00",
+      "id": "abf7cc8d2dbe6564e9533",
+      "title": "疯狂！美国科技巨头让AI“读书”，计划扫描2000万册，把书脊切掉放进扫描仪",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8yzRukYIWAE",
+      "published": "2026-12-19T21:03:39+08:00",
       "genre": "新闻动态"
     },
     {
@@ -568,11 +568,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a4241a7d83aa69b791688",
-      "title": "原创 新中国成立后，中央三次邀请她出任要职，她为何都婉拒了",
-      "source": "兴衰五千年V",
-      "url": "https://www.sohu.com/a/1104547816_122542765",
-      "published": "2026-11-21 15:09",
+      "id": "acc49f74c724ff7de801e",
+      "title": "绝食72小时，国民党新竹县长候选人被紧急送医",
+      "source": "海峡新干线新媒体",
+      "url": "https://news.ifeng.com/c/8yIKNgjTJl1",
+      "published": "2026-11-23T20:52:14+08:00",
       "genre": "历史故事"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a84d5628e770f15dac866",
-      "title": "年度十大科学突破中国占两席，国际同行点赞",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzGKKSxTuE",
-      "published": "2026-12-19T18:20:38+08:00",
+      "id": "a4f5869a1f589a52bbf15",
+      "title": "以色列上演罕见一幕",
+      "source": "牛弹琴",
+      "url": "https://news.ifeng.com/c/8z1obk6j4Sf",
+      "published": "2026-12-21T07:24:06+08:00",
       "genre": "新闻动态"
     },
     {
@@ -600,11 +600,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a760013838ee8b4760771",
-      "title": "原创 1951年，国民党官员妻子闯入中南海，毛主席怒斥：没带点东西来？",
-      "source": "南书房V",
-      "url": "https://www.sohu.com/a/1104167335_122542758",
-      "published": "2026-11-20 16:15",
+      "id": "aff097fd7529d7fc3bb6c",
+      "title": "原创 最奇葩的国民党上将：明知道手下有两千共产党员，愣是一个都没抓",
+      "source": "朝史暮今",
+      "url": "https://www.sohu.com/a/1104711185_122157694",
+      "published": "2026-11-22 06:20",
       "genre": "历史故事"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a99d0e081310fcfb59a68",
-      "title": "换总统之际，军工厂爆炸了",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8yzDEfNRHdF",
-      "published": "2026-12-19T17:50:00+08:00",
+      "id": "a9db1ab82677ebe83436d",
+      "title": "被弹劾后，菲副总统莎拉发声：接受定罪结果，不鼓励支持者抗议",
+      "source": "中国侨网",
+      "url": "https://news.ifeng.com/c/8yziQZGJRP6",
+      "published": "2026-12-19T19:16:34+08:00",
       "genre": "新闻动态"
     },
     {
@@ -632,11 +632,11 @@
       "genre": "战史回忆"
     },
     {
-      "id": "aedc082fb68c44fa7ccfd",
-      "title": "原创 他是铁道游击队创始人，抗战胜利却叛变投敌，建国后被捕结局如何",
-      "source": "社会侃侃看",
-      "url": "https://www.sohu.com/a/1102905351_122499137",
-      "published": "2026-11-18 01:18",
+      "id": "a4241a7d83aa69b791688",
+      "title": "原创 新中国成立后，中央三次邀请她出任要职，她为何都婉拒了",
+      "source": "兴衰五千年V",
+      "url": "https://www.sohu.com/a/1104547816_122542765",
+      "published": "2026-11-21 15:09",
       "genre": "历史故事"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9c2ba2d1f07cbedac4f1",
-      "title": "乌克兰驻英大使扎卢日内辞职，“或为参选乌克兰总统布局”",
+      "id": "a84d5628e770f15dac866",
+      "title": "年度十大科学突破中国占两席，国际同行点赞",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzDAKodRQG",
-      "published": "2026-12-19T17:35:14+08:00",
+      "url": "https://news.ifeng.com/c/8yzGKKSxTuE",
+      "published": "2026-12-19T18:20:38+08:00",
       "genre": "新闻动态"
     },
     {
@@ -664,11 +664,11 @@
       "genre": "战史回忆"
     },
     {
-      "id": "aa8baa6c988b751c5c35e",
-      "title": "原创 最聪明的国民党将领！登机赴台中途溜走，蒋介石终生未能等到他",
-      "source": "明月文史",
-      "url": "https://www.sohu.com/a/1102902870_122541827",
-      "published": "2026-11-18 01:10",
+      "id": "a760013838ee8b4760771",
+      "title": "原创 1951年，国民党官员妻子闯入中南海，毛主席怒斥：没带点东西来？",
+      "source": "南书房V",
+      "url": "https://www.sohu.com/a/1104167335_122542758",
+      "published": "2026-11-20 16:15",
       "genre": "历史故事"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5911f3b5ca4a2eac841e",
-      "title": "美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzHaDG9tLU",
-      "published": "2026-12-19T17:05:21+08:00",
+      "id": "a99d0e081310fcfb59a68",
+      "title": "换总统之际，军工厂爆炸了",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8yzDEfNRHdF",
+      "published": "2026-12-19T17:50:00+08:00",
       "genre": "新闻动态"
     },
     {
@@ -696,11 +696,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a8c4e61ab75a48acbc6b5",
-      "title": "原创 宋念申：西塔“变形记”，就是东北400年近代史的缩影",
-      "source": "搜狐文化",
-      "url": "https://www.sohu.com/a/1102766331_120005162",
-      "published": "2026-11-17 16:43",
+      "id": "aedc082fb68c44fa7ccfd",
+      "title": "原创 他是铁道游击队创始人，抗战胜利却叛变投敌，建国后被捕结局如何",
+      "source": "社会侃侃看",
+      "url": "https://www.sohu.com/a/1102905351_122499137",
+      "published": "2026-11-18 01:18",
       "genre": "历史故事"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a25e1358833cb7503e47a",
-      "title": "日本政府通过“安保三文件”，民众批高市：这样的人当上首相，是耻辱",
-      "source": "凤凰卫视资讯台",
-      "url": "https://original.ifeng.com/c/8yz9nohAGak",
-      "published": "2026-12-19T16:49:46+08:00",
+      "id": "a9c2ba2d1f07cbedac4f1",
+      "title": "乌克兰驻英大使扎卢日内辞职，“或为参选乌克兰总统布局”",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yzDAKodRQG",
+      "published": "2026-12-19T17:35:14+08:00",
       "genre": "新闻动态"
     },
     {
@@ -728,11 +728,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "ae3e7bd6076117c8b612a",
-      "title": "原创 1976年开国少将李彬山聚众数万企图顽抗，堵在虹桥机场截留中央大员，5天后阴谋土崩瓦解",
-      "source": "国际小表妹",
-      "url": "https://www.sohu.com/a/1099422973_122615833",
-      "published": "2026-11-10 08:26",
+      "id": "aa8baa6c988b751c5c35e",
+      "title": "原创 最聪明的国民党将领！登机赴台中途溜走，蒋介石终生未能等到他",
+      "source": "明月文史",
+      "url": "https://www.sohu.com/a/1102902870_122541827",
+      "published": "2026-11-18 01:10",
       "genre": "历史故事"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a46c9410aeb252b2ce7b2",
-      "title": "特朗普政府扩大关税退款范围，涉300亿美元",
+      "id": "a5911f3b5ca4a2eac841e",
+      "title": "美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yz3yep3J5Z",
-      "published": "2026-12-19T15:14:51+08:00",
+      "url": "https://news.ifeng.com/c/8yzHaDG9tLU",
+      "published": "2026-12-19T17:05:21+08:00",
       "genre": "新闻动态"
     },
     {
@@ -760,11 +760,11 @@
       "genre": "分析评论"
     },
     {
-      "id": "a46d63dee91922b5b2cbe",
-      "title": "李恭忠、李里峰谈孙中山与中国革命",
-      "source": "澎湃新闻",
-      "url": "https://www.sohu.com/a/1098651349_260616",
-      "published": "2026-11-08 07:59",
+      "id": "a8c4e61ab75a48acbc6b5",
+      "title": "原创 宋念申：西塔“变形记”，就是东北400年近代史的缩影",
+      "source": "搜狐文化",
+      "url": "https://www.sohu.com/a/1102766331_120005162",
+      "published": "2026-11-17 16:43",
       "genre": "历史故事"
     },
     {
@@ -784,11 +784,11 @@
       "genre": "新闻动态"
     },
     {
-      "id": "a6833d15b3c474e6799e7",
-      "title": "李小孩的金项链 藏着丝路交流交融密码",
-      "source": "新华社",
-      "url": "https://www.sohu.com/a/1117446451_267106",
-      "published": "2026-12-20 20:08",
+      "id": "ae3e7bd6076117c8b612a",
+      "title": "原创 1976年开国少将李彬山聚众数万企图顽抗，堵在虹桥机场截留中央大员，5天后阴谋土崩瓦解",
+      "source": "国际小表妹",
+      "url": "https://www.sohu.com/a/1099422973_122615833",
+      "published": "2026-11-10 08:26",
       "genre": "历史故事"
     },
     {
