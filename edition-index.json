@@ -1,18 +1,18 @@
 {
-  "revision": "9fdeaefc34103a6227bba0a7",
+  "revision": "11f5470f27cf3a83942ff1a0",
   "channels": {
-    "news": 25,
+    "news": 26,
     "military": 24,
-    "history": 26,
+    "history": 25,
     "culture": 25
   },
   "articles": [
     {
-      "id": "acd15d35448a0cc22c78d",
-      "title": "枪杀医保CEO的路易吉，为何被美国人视作英雄？",
-      "source": "Vista看天下",
-      "url": "https://news.ifeng.com/c/8z2CDbGMYmG",
-      "published": "2026-12-21T12:42:51+08:00",
+      "id": "ac12219416178c6623455",
+      "title": "在华25年的美国人看中美AI之争：决定胜负的不是模型，而是社会吸收冲击的力量",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/JoshuaCooperRamo/2026_12_23_912522_s.shtml",
+      "published": "2026-12-23 08:10:28",
       "genre": "分析评论"
     },
     {
@@ -40,11 +40,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aef79611dc89aede9abed",
-      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
-      "source": "文化纵横",
-      "url": "https://news.ifeng.com/c/8z113Raq4cz",
-      "published": "2026-12-20T17:30:28+08:00",
+      "id": "acd15d35448a0cc22c78d",
+      "title": "枪杀医保CEO的路易吉，为何被美国人视作英雄？",
+      "source": "Vista看天下",
+      "url": "https://news.ifeng.com/c/8z2CDbGMYmG",
+      "published": "2026-12-21T12:42:51+08:00",
       "genre": "分析评论"
     },
     {
@@ -72,19 +72,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae905ce46f820973f63d4",
-      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
-      "published": "2026-12-19T22:08:35+08:00",
+      "id": "aef79611dc89aede9abed",
+      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
+      "source": "文化纵横",
+      "url": "https://news.ifeng.com/c/8z113Raq4cz",
+      "published": "2026-12-20T17:30:28+08:00",
       "genre": "分析评论"
     },
     {
-      "id": "ab64eb13110ed1d8cea9d",
-      "title": "韩国国博大乌龙：亲日分子当成抗日义士，一查更不得了",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_10_21_905303_s.shtml",
-      "published": "2026-10-21 21:43:06",
+      "id": "aa1a47d272c594ce0deeb",
+      "title": "洪秀柱：两岸同胞要传承抗日先贤守护国土的精神，坚决反对“台独”分裂",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8xVu585zcuB",
+      "published": "2026-10-25T16:59:25+08:00",
       "genre": "战史回忆"
     },
     {
@@ -104,19 +104,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a675b6eae07e87826d60b",
-      "title": "美媒：共和党期盼“鲁比奥奇迹”，美驻华大使或接任国务卿",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z1ngkdzYcU",
-      "published": "2026-12-21T07:29:23+08:00",
+      "id": "ae905ce46f820973f63d4",
+      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
+      "published": "2026-12-19T22:08:35+08:00",
       "genre": "分析评论"
     },
     {
-      "id": "aa1a47d272c594ce0deeb",
-      "title": "洪秀柱：两岸同胞要传承抗日先贤守护国土的精神，坚决反对“台独”分裂",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8xVu585zcuB",
-      "published": "2026-10-25T16:59:25+08:00",
+      "id": "ab64eb13110ed1d8cea9d",
+      "title": "韩国国博大乌龙：亲日分子当成抗日义士，一查更不得了",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_10_21_905303_s.shtml",
+      "published": "2026-10-21 21:43:06",
       "genre": "战史回忆"
     },
     {
@@ -136,11 +136,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6149a4342b79592c64b2",
-      "title": "当中国成为学习对象，西方准备好了吗？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
-      "published": "2026-12-19 06:35:20",
+      "id": "a675b6eae07e87826d60b",
+      "title": "美媒：共和党期盼“鲁比奥奇迹”，美驻华大使或接任国务卿",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z1ngkdzYcU",
+      "published": "2026-12-21T07:29:23+08:00",
       "genre": "分析评论"
     },
     {
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae555f1dbab396fc6cf12",
-      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
+      "id": "a6149a4342b79592c64b2",
+      "title": "当中国成为学习对象，西方准备好了吗？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
-      "published": "2026-12-17 20:33:17",
+      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
+      "published": "2026-12-19 06:35:20",
       "genre": "分析评论"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aba3ca865969634da977c",
-      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
+      "id": "ae555f1dbab396fc6cf12",
+      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
-      "published": "2026-12-17 08:55:44",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
+      "published": "2026-12-17 20:33:17",
       "genre": "分析评论"
     },
     {
@@ -264,11 +264,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aad08d25adbe2d8e3eaad",
-      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
+      "id": "aba3ca865969634da977c",
+      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
-      "published": "2026-12-17 08:48:45",
+      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
+      "published": "2026-12-17 08:55:44",
       "genre": "分析评论"
     },
     {
@@ -296,12 +296,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa31f37aef03afe890b7b",
-      "title": "巴西递交文书：向9名中国公民及其家人正式道歉",
-      "source": "新华社",
-      "url": "https://news.ifeng.com/c/8z4w6D1wBNl",
-      "published": "2026-12-23T04:42:04+08:00",
-      "genre": "新闻动态"
+      "id": "aad08d25adbe2d8e3eaad",
+      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
+      "published": "2026-12-17 08:48:45",
+      "genre": "分析评论"
     },
     {
       "id": "adfaaf862727f230080fd",
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a59c9b04e6f01da5d39ca",
-      "title": "美国军营内被曝霉菌肆虐，5000名士兵紧急撤离",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z4fniNCAAj",
-      "published": "2026-12-22T23:48:18+08:00",
+      "id": "a4716792069b746990377",
+      "title": "欧洲官员：库什纳纯属空谈，恰恰反映了特朗普政府的挫败感",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z5Exm0gzLZ",
+      "published": "2026-12-23T08:59:47+08:00",
       "genre": "新闻动态"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a3a7659d5f47f983fc50e",
-      "title": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z4Xq77nfux",
-      "published": "2026-12-22T22:39:48+08:00",
+      "id": "a5db50af65938420c2fc5",
+      "title": "泽连斯基与特朗普通话后发声：新一批防空弹药很快运抵，感谢美国总统和所有美国人民支持",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8z5Akm6loiE",
+      "published": "2026-12-23T07:40:43+08:00",
       "genre": "新闻动态"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af8d74f5510931c0ff741",
-      "title": "乌克兰电诈产业曝光：每天向俄罗斯打800万通电话，连欧洲人一起骗",
-      "source": "红星新闻",
-      "url": "https://news.ifeng.com/c/8z4P1ERHo6H",
-      "published": "2026-12-22T20:34:17+08:00",
+      "id": "a355c282a20b7c3b561ff",
+      "title": "被警方追捕时，美国一男子将汽油泼在3岁儿子身上点燃后逃走",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z593HqsDCM",
+      "published": "2026-12-23T07:40:20+08:00",
       "genre": "新闻动态"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ab04207af6597d46b4868",
-      "title": "胡锡进：美方做得多决绝，中国的反制就将多么雷霆万钧",
-      "source": "胡锡进",
-      "url": "https://news.ifeng.com/c/8z4P1ERHoEf",
-      "published": "2026-12-22T20:23:12+08:00",
+      "id": "adf8b75f717d904ef7c7a",
+      "title": "在“让盟友难受”这件事上，美国两党终于实现了空前团结",
+      "source": "牛弹琴",
+      "url": "https://news.ifeng.com/c/8z5Aik59e9q",
+      "published": "2026-12-23T07:30:02+08:00",
       "genre": "新闻动态"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa41d1c74158f6757eca8",
-      "title": "中国人就医被要求填写歧视性问卷，日本法院判了",
-      "source": "全球速报",
-      "url": "https://original.ifeng.com/c/8z4LDERkNmg",
-      "published": "2026-12-22T19:45:52+08:00",
+      "id": "aa31f37aef03afe890b7b",
+      "title": "巴西递交文书：向9名中国公民及其家人正式道歉",
+      "source": "新华社",
+      "url": "https://news.ifeng.com/c/8z4w6D1wBNl",
+      "published": "2026-12-23T04:42:04+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "af1e5cd77c87bae021935",
-      "title": "不只是“去中国化”，民进党竟还想“日本化”",
-      "source": "海峡新干线",
-      "url": "https://news.ifeng.com/c/8z4JuCsb9kR",
-      "published": "2026-12-22T19:22:03+08:00",
+      "id": "a59c9b04e6f01da5d39ca",
+      "title": "美国军营内被曝霉菌肆虐，5000名士兵紧急撤离",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z4fniNCAAj",
+      "published": "2026-12-22T23:48:18+08:00",
       "genre": "新闻动态"
     },
     {
@@ -520,11 +520,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0b965b05a44e2c270590",
-      "title": "泽连斯基公布拟任乌克兰驻美国和驻英国大使人选",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8z4VpY1z3wM",
-      "published": "2026-12-22T19:21:57+08:00",
+      "id": "a3a7659d5f47f983fc50e",
+      "title": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z4Xq77nfux",
+      "published": "2026-12-22T22:39:48+08:00",
       "genre": "新闻动态"
     },
     {
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0ab158f3733f1241a9f6",
-      "title": "联合国被迫任命代理秘书长，英国与阿联酋争端加深",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z420hhkycS",
-      "published": "2026-12-22T15:21:20+08:00",
+      "id": "af8d74f5510931c0ff741",
+      "title": "乌克兰电诈产业曝光：每天向俄罗斯打800万通电话，连欧洲人一起骗",
+      "source": "红星新闻",
+      "url": "https://news.ifeng.com/c/8z4P1ERHo6H",
+      "published": "2026-12-22T20:34:17+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a913a00ad48e1b674c357",
-      "title": "马斯克给900万名美国儿童送股票，特朗普大赞了不起",
-      "source": "凤凰卫视",
-      "url": "https://original.ifeng.com/c/8z3sJs1sJf4",
-      "published": "2026-12-22T11:28:59+08:00",
+      "id": "ab04207af6597d46b4868",
+      "title": "胡锡进：美方做得多决绝，中国的反制就将多么雷霆万钧",
+      "source": "胡锡进",
+      "url": "https://news.ifeng.com/c/8z4P1ERHoEf",
+      "published": "2026-12-22T20:23:12+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0e7149b1d9396ca4d834",
-      "title": "蓝博洲：台湾真正有多少“统派”？还得回到“怎么认识中国共产党”的问题",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/lanbozhou/2026_12_21_913272_s.shtml",
-      "published": "2026-12-21 16:07:36",
+      "id": "aa41d1c74158f6757eca8",
+      "title": "中国人就医被要求填写歧视性问卷，日本法院判了",
+      "source": "全球速报",
+      "url": "https://original.ifeng.com/c/8z4LDERkNmg",
+      "published": "2026-12-22T19:45:52+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a705b9cdba258271ba715",
-      "title": "总统怎么了，突然缺席军方庆典？菲官方回应",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z3lKbfjSQz",
-      "published": "2026-12-22T11:23:53+08:00",
+      "id": "af1e5cd77c87bae021935",
+      "title": "不只是“去中国化”，民进党竟还想“日本化”",
+      "source": "海峡新干线",
+      "url": "https://news.ifeng.com/c/8z4JuCsb9kR",
+      "published": "2026-12-22T19:22:03+08:00",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ab5be09d06e991acda42b",
-      "title": "张化：副总统莎拉被弹劾，菲律宾政局将再陷动荡？",
+      "id": "a0e7149b1d9396ca4d834",
+      "title": "蓝博洲：台湾真正有多少“统派”？还得回到“怎么认识中国共产党”的问题",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/zhanghuayi/2026_12_18_912934_s.shtml",
-      "published": "2026-12-18 10:15:25",
+      "url": "https://www.guancha.cn/lanbozhou/2026_12_21_913272_s.shtml",
+      "published": "2026-12-21 16:07:36",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a7fd731b54cfdd0e305e3",
-      "title": "美国会禁止对战争及暗杀等事件下注",
+      "id": "a0b965b05a44e2c270590",
+      "title": "泽连斯基公布拟任乌克兰驻美国和驻英国大使人选",
       "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8z3j9TnIAMK",
-      "published": "2026-12-22T10:27:55+08:00",
+      "url": "https://news.ifeng.com/c/8z4VpY1z3wM",
+      "published": "2026-12-22T19:21:57+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a80d3aa83ed7bbe1a6576",
-      "title": "特朗普女婿向欧洲发最后通牒",
+      "id": "a0ab158f3733f1241a9f6",
+      "title": "联合国被迫任命代理秘书长，英国与阿联酋争端加深",
       "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z3g7nsz4YF",
-      "published": "2026-12-22T10:08:17+08:00",
+      "url": "https://original.ifeng.com/c/8z420hhkycS",
+      "published": "2026-12-22T15:21:20+08:00",
       "genre": "新闻动态"
     },
     {
@@ -776,11 +776,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a02ffdbd3d77bc4caf5f1",
-      "title": "闻博|两个弱者的外交博弈：电报解密1899年中意三门湾事件",
+      "id": "ab5be09d06e991acda42b",
+      "title": "张化：副总统莎拉被弹劾，菲律宾政局将再陷动荡？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/Wenbo/2026_12_18_911080_s.shtml",
-      "published": "2026-12-18 08:55:33",
+      "url": "https://www.guancha.cn/zhanghuayi/2026_12_18_912934_s.shtml",
+      "published": "2026-12-18 10:15:25",
       "genre": "新闻动态"
     },
     {
@@ -800,12 +800,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a16eb776263f56fe045c3",
-      "title": "会议纪要丨2026东亚陶瓷史研究国际研讨会",
-      "source": "澎湃新闻",
-      "url": "https://www.sohu.com/a/1118414486_260616",
-      "published": "2026-12-22 21:45",
-      "genre": "历史故事"
+      "id": "a02ffdbd3d77bc4caf5f1",
+      "title": "闻博|两个弱者的外交博弈：电报解密1899年中意三门湾事件",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/Wenbo/2026_12_18_911080_s.shtml",
+      "published": "2026-12-18 08:55:33",
+      "genre": "新闻动态"
     }
   ]
 }
