@@ -1,5 +1,5 @@
 {
-  "revision": "7b042d1ce5afa8aa19f849a3",
+  "revision": "0605a6e82f4113b2de2ee623",
   "channels": {
     "news": 26,
     "military": 24,
@@ -8,11 +8,11 @@
   },
   "articles": [
     {
-      "id": "ac12219416178c6623455",
-      "title": "在华25年的美国人看中美AI之争：决定胜负的不是模型，而是社会吸收冲击的力量",
+      "id": "a6ac352c99ef2b6572366",
+      "title": "德国没有中美这样的AI成就，教育失败了？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/JoshuaCooperRamo/2026_12_23_912522_s.shtml",
-      "published": "2026-12-23 08:10:28",
+      "url": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
+      "published": "2026-12-24 12:03:50",
       "genre": "分析评论"
     },
     {
@@ -32,19 +32,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "ae58053701eceab43ab4d",
-      "title": "原创 48岁海清近况曝光！嫁给高中同学生下一子，如今婚姻幸福被宠成公主",
-      "source": "代军哥哥",
-      "url": "https://www.sohu.com/a/1118407725_120695645",
-      "published": "2026-12-23 07:20",
+      "id": "a8ba025cede4e26329e6f",
+      "title": "原创 40岁女歌手伍佳丽病逝！她患乳腺癌后，与小7岁的丈夫离婚",
+      "source": "细品名人",
+      "url": "https://www.sohu.com/a/1119048659_120617247",
+      "published": "2026-12-24 07:54",
       "genre": "人物与往事"
     },
     {
-      "id": "acd15d35448a0cc22c78d",
-      "title": "枪杀医保CEO的路易吉，为何被美国人视作英雄？",
-      "source": "Vista看天下",
-      "url": "https://news.ifeng.com/c/8z2CDbGMYmG",
-      "published": "2026-12-21T12:42:51+08:00",
+      "id": "a57ffdc4cedd9112400b8",
+      "title": "美国祭出“知识禁运”这张牌，中国的工程师红利还能持续多久？",
+      "source": "码头青年",
+      "url": "https://news.ifeng.com/c/8z7GjLbjWyn",
+      "published": "2026-12-24T13:55:25+08:00",
       "genre": "分析评论"
     },
     {
@@ -64,19 +64,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a5053b1b2205e66bfa3d3",
-      "title": "女歌手伍佳丽与乳腺癌抗争6年后病逝，年仅40岁，她曾参加《中国好声音》第一季，获杨坤转身，妹妹：姐姐一生非常热爱音乐，临终前虽然意识模糊，还在哼唱自己歌曲",
-      "source": "极目新闻",
-      "url": "https://www.sohu.com/a/1117145371_121284943",
-      "published": "2026-12-19 22:36",
+      "id": "ae58053701eceab43ab4d",
+      "title": "原创 48岁海清近况曝光！嫁给高中同学生下一子，如今婚姻幸福被宠成公主",
+      "source": "代军哥哥",
+      "url": "https://www.sohu.com/a/1118407725_120695645",
+      "published": "2026-12-23 07:20",
       "genre": "人物与往事"
     },
     {
-      "id": "aef79611dc89aede9abed",
-      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
-      "source": "文化纵横",
-      "url": "https://news.ifeng.com/c/8z113Raq4cz",
-      "published": "2026-12-20T17:30:28+08:00",
+      "id": "ac12219416178c6623455",
+      "title": "在华25年的美国人看中美AI之争：决定胜负的不是模型，而是社会吸收冲击的力量",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/JoshuaCooperRamo/2026_12_23_912522_s.shtml",
+      "published": "2026-12-23 08:10:28",
       "genre": "分析评论"
     },
     {
@@ -96,19 +96,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a3ca2d3598e3608cf4687",
-      "title": "荣梓杉被刑拘，参演电影制片人：不知道他这几年经历了什么",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8yxSS9PZPYc",
-      "published": "2026-12-18T15:30:52+08:00",
+      "id": "a5053b1b2205e66bfa3d3",
+      "title": "女歌手伍佳丽与乳腺癌抗争6年后病逝，年仅40岁，她曾参加《中国好声音》第一季，获杨坤转身，妹妹：姐姐一生非常热爱音乐，临终前虽然意识模糊，还在哼唱自己歌曲",
+      "source": "极目新闻",
+      "url": "https://www.sohu.com/a/1117145371_121284943",
+      "published": "2026-12-19 22:36",
       "genre": "人物与往事"
     },
     {
-      "id": "ae905ce46f820973f63d4",
-      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
-      "published": "2026-12-19T22:08:35+08:00",
+      "id": "acd15d35448a0cc22c78d",
+      "title": "枪杀医保CEO的路易吉，为何被美国人视作英雄？",
+      "source": "Vista看天下",
+      "url": "https://news.ifeng.com/c/8z2CDbGMYmG",
+      "published": "2026-12-21T12:42:51+08:00",
       "genre": "分析评论"
     },
     {
@@ -128,19 +128,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a1fe8b21e66d4061d6c84",
-      "title": "原创 王菲兄长离世内幕揭开！终身未娶无后代，在妹妹出家的佛寺安详离世",
-      "source": "娱乐一人行",
-      "url": "https://www.sohu.com/a/1089561001_100115139",
-      "published": "2026-12-17 14:21",
+      "id": "a3ca2d3598e3608cf4687",
+      "title": "荣梓杉被刑拘，参演电影制片人：不知道他这几年经历了什么",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8yxSS9PZPYc",
+      "published": "2026-12-18T15:30:52+08:00",
       "genre": "人物与往事"
     },
     {
-      "id": "a675b6eae07e87826d60b",
-      "title": "美媒：共和党期盼“鲁比奥奇迹”，美驻华大使或接任国务卿",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z1ngkdzYcU",
-      "published": "2026-12-21T07:29:23+08:00",
+      "id": "aef79611dc89aede9abed",
+      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
+      "source": "文化纵横",
+      "url": "https://news.ifeng.com/c/8z113Raq4cz",
+      "published": "2026-12-20T17:30:28+08:00",
       "genre": "分析评论"
     },
     {
@@ -160,19 +160,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a221173b2568e6681c2f7",
-      "title": "原创 她是著名歌唱家，亲情、婚姻都有泪和痛，三婚丈夫离世她单身21年",
-      "source": "细品名人",
-      "url": "https://www.sohu.com/a/1114872948_120617247",
-      "published": "2026-12-15 07:41",
+      "id": "a1fe8b21e66d4061d6c84",
+      "title": "原创 王菲兄长离世内幕揭开！终身未娶无后代，在妹妹出家的佛寺安详离世",
+      "source": "娱乐一人行",
+      "url": "https://www.sohu.com/a/1089561001_100115139",
+      "published": "2026-12-17 14:21",
       "genre": "人物与往事"
     },
     {
-      "id": "a6149a4342b79592c64b2",
-      "title": "当中国成为学习对象，西方准备好了吗？",
+      "id": "ae905ce46f820973f63d4",
+      "title": "国际奥委会明确：将禁止跨性别女性参加女子组比赛",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
-      "published": "2026-12-19 06:35:20",
+      "url": "https://news.ifeng.com/c/8yzmhiY9cVc",
+      "published": "2026-12-19T22:08:35+08:00",
       "genre": "分析评论"
     },
     {
@@ -192,19 +192,19 @@
       "genre": "历史故事"
     },
     {
-      "id": "a4b86cb1f582aa3e37775",
-      "title": "传奇歌手，突然去世",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8ymP0Gu7vcf",
-      "published": "2026-12-11T23:59:00+08:00",
+      "id": "a221173b2568e6681c2f7",
+      "title": "原创 她是著名歌唱家，亲情、婚姻都有泪和痛，三婚丈夫离世她单身21年",
+      "source": "细品名人",
+      "url": "https://www.sohu.com/a/1114872948_120617247",
+      "published": "2026-12-15 07:41",
       "genre": "人物与往事"
     },
     {
-      "id": "aebf2a7772bfb815dd05b",
-      "title": "印度国产攻击核潜艇开工，三句话不离中国",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yxsqum7Yu2",
-      "published": "2026-12-18T22:15:53+08:00",
+      "id": "a675b6eae07e87826d60b",
+      "title": "美媒：共和党期盼“鲁比奥奇迹”，美驻华大使或接任国务卿",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z1ngkdzYcU",
+      "published": "2026-12-21T07:29:23+08:00",
       "genre": "分析评论"
     },
     {
@@ -224,27 +224,27 @@
       "genre": "历史故事"
     },
     {
-      "id": "a3752274be070dfbbcc76",
-      "title": "原创 他是女星徐松子的前夫，离婚13年，两人至今单身无儿无女",
-      "source": "细品名人",
-      "url": "https://www.sohu.com/a/1110946424_120617247",
-      "published": "2026-12-06 07:42",
+      "id": "a4b86cb1f582aa3e37775",
+      "title": "传奇歌手，突然去世",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8ymP0Gu7vcf",
+      "published": "2026-12-11T23:59:00+08:00",
       "genre": "人物与往事"
     },
     {
-      "id": "a24ddb2a6c66732715beb",
-      "title": "美高官发生激烈冲突！CIA局长冲进房间手戳对方：我要毁了你",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z6qYJe9FxE",
-      "published": "2026-12-24T08:04:13+08:00",
-      "genre": "新闻动态"
+      "id": "a6149a4342b79592c64b2",
+      "title": "当中国成为学习对象，西方准备好了吗？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/guanshiyin/2026_12_19_911703_s.shtml",
+      "published": "2026-12-19 06:35:20",
+      "genre": "分析评论"
     },
     {
-      "id": "a21fd1610d1fd7515a061",
-      "title": "张维为《这就是中国》第354期：工农红军踏出的山川战略密码",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/ZhangWeiWei/2026_10_25_905649_s.shtml",
-      "published": "2026-10-25 08:23:25",
+      "id": "a08717d66d0413390262d",
+      "title": "港媒分析中国不放过高市言论背后棋局，将解决台湾问题称为“现代版平津战役”",
+      "source": "胡锡进",
+      "url": "https://news.ifeng.com/c/8y3JsaasaYO",
+      "published": "2026-11-14T20:22:14+08:00",
       "genre": "分析评论"
     },
     {
@@ -256,27 +256,27 @@
       "genre": "历史故事"
     },
     {
-      "id": "a3f5c0b128b9290ffd15d",
-      "title": "【2026.12.5】关晓彤的父母？卢昱晓虞书欣过节？爽子回国生活？邓恩熙属于资源咖？沈羽洁的圈内口碑？翟潇闻开演唱会的计划？",
-      "source": "娱乐爆姐",
-      "url": "https://www.sohu.com/a/1110866221_242618",
-      "published": "2026-12-05 23:45",
+      "id": "a3752274be070dfbbcc76",
+      "title": "原创 他是女星徐松子的前夫，离婚13年，两人至今单身无儿无女",
+      "source": "细品名人",
+      "url": "https://www.sohu.com/a/1110946424_120617247",
+      "published": "2026-12-06 07:42",
       "genre": "人物与往事"
     },
     {
-      "id": "aba8c772134d7167a3d99",
-      "title": "一中国男子被从日本引渡到美国，参与诈骗美国人数十亿美元",
-      "source": "中国侨网",
-      "url": "https://news.ifeng.com/c/8z6oJMH83QO",
-      "published": "2026-12-24T07:26:50+08:00",
-      "genre": "新闻动态"
+      "id": "aebf2a7772bfb815dd05b",
+      "title": "印度国产攻击核潜艇开工，三句话不离中国",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yxsqum7Yu2",
+      "published": "2026-12-18T22:15:53+08:00",
+      "genre": "分析评论"
     },
     {
-      "id": "a08717d66d0413390262d",
-      "title": "港媒分析中国不放过高市言论背后棋局，将解决台湾问题称为“现代版平津战役”",
-      "source": "胡锡进",
-      "url": "https://news.ifeng.com/c/8y3JsaasaYO",
-      "published": "2026-11-14T20:22:14+08:00",
+      "id": "ae35b1bae56f8d0ef8fb8",
+      "title": "“航母五件套”未来还可能升级！专家解读“5+X”新模式",
+      "source": "环球网",
+      "url": "https://mil.ifeng.com/c/8xrQJdoqQxs",
+      "published": "2026-11-08T09:32:42+08:00",
       "genre": "分析评论"
     },
     {
@@ -288,27 +288,27 @@
       "genre": "历史故事"
     },
     {
-      "id": "a1b2bcfb7fcdf93ad8d86",
-      "title": "原创 54岁演员刘丹近况曝光！嫁给日本籍丈夫生下一子，如今婚姻很幸福",
-      "source": "代军哥哥",
-      "url": "https://www.sohu.com/a/1110515853_120695645",
-      "published": "2026-12-05 07:20",
+      "id": "a3f5c0b128b9290ffd15d",
+      "title": "【2026.12.5】关晓彤的父母？卢昱晓虞书欣过节？爽子回国生活？邓恩熙属于资源咖？沈羽洁的圈内口碑？翟潇闻开演唱会的计划？",
+      "source": "娱乐爆姐",
+      "url": "https://www.sohu.com/a/1110866221_242618",
+      "published": "2026-12-05 23:45",
       "genre": "人物与往事"
     },
     {
-      "id": "aa99cc78db245f6ae9391",
-      "title": "联合国秘书长：全球外交领域最高的玻璃天花板已被打破",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8z6qYJe9G00",
-      "published": "2026-12-24T07:15:09+08:00",
+      "id": "a80950cfe2e7b37ec774f",
+      "title": "新潮观鱼对话奥斯卡中国评委单佐龙：只有《欢迎来龙餐馆》“冲奥”没走这条路",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/shanzuolong/2026_12_24_913821_s.shtml",
+      "published": "2026-12-24 16:37:58",
       "genre": "新闻动态"
     },
     {
-      "id": "ae35b1bae56f8d0ef8fb8",
-      "title": "“航母五件套”未来还可能升级！专家解读“5+X”新模式",
-      "source": "环球网",
-      "url": "https://mil.ifeng.com/c/8xrQJdoqQxs",
-      "published": "2026-11-08T09:32:42+08:00",
+      "id": "adfaaf862727f230080fd",
+      "title": "美军导弹，又打向岛上",
+      "source": "中国新闻周刊",
+      "url": "https://news.ifeng.com/c/8xmoY8CmKzF",
+      "published": "2026-11-04T21:50:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -320,27 +320,27 @@
       "genre": "历史故事"
     },
     {
-      "id": "a3da1449bf1bfd012c571",
-      "title": "原创 张怡宁最新露面像少女！平凡母亲是她幸福婚姻的推手",
-      "source": "细品名人",
-      "url": "https://www.sohu.com/a/1110102185_120617247",
-      "published": "2026-12-04 07:31",
+      "id": "a1b2bcfb7fcdf93ad8d86",
+      "title": "原创 54岁演员刘丹近况曝光！嫁给日本籍丈夫生下一子，如今婚姻很幸福",
+      "source": "代军哥哥",
+      "url": "https://www.sohu.com/a/1110515853_120695645",
+      "published": "2026-12-05 07:20",
       "genre": "人物与往事"
     },
     {
-      "id": "a8acc053085262d8dcc9a",
-      "title": "2027年法国总统选举提前",
+      "id": "a0add15d2176a5951e636",
+      "title": "马凯硕：中国明明有力量却不动手，这相当了不起",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z6kxbgcOG4",
-      "published": "2026-12-24T07:10:13+08:00",
+      "url": "https://www.guancha.cn/MaKaiShuo/2026_12_24_913655_s.shtml",
+      "published": "2026-12-24 13:56:07",
       "genre": "新闻动态"
     },
     {
-      "id": "adfaaf862727f230080fd",
-      "title": "美军导弹，又打向岛上",
-      "source": "中国新闻周刊",
-      "url": "https://news.ifeng.com/c/8xmoY8CmKzF",
-      "published": "2026-11-04T21:50:00+08:00",
+      "id": "a697367063de953696261",
+      "title": "美评论员称美方考虑对伊动用核武器，白宫驳斥：他根本不懂军事",
+      "source": "前哨",
+      "url": "https://mil.ifeng.com/c/8xkmZ57RdGv",
+      "published": "2026-11-03T16:33:25+08:00",
       "genre": "分析评论"
     },
     {
@@ -360,19 +360,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a7302f5197fdcc47e79ea",
-      "title": "旧案尘封60多年，巴西正式向9名中国公民道歉",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8z6kxbgcO8w",
-      "published": "2026-12-24T06:42:19+08:00",
+      "id": "a3520f0708b3371e0d982",
+      "title": "外交部：对日本自卫队官员持刀侵闯中国使馆案判决强烈不满",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8z7MfPcuDgs",
+      "published": "2026-12-24T15:36:51+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a697367063de953696261",
-      "title": "美评论员称美方考虑对伊动用核武器，白宫驳斥：他根本不懂军事",
-      "source": "前哨",
-      "url": "https://mil.ifeng.com/c/8xkmZ57RdGv",
-      "published": "2026-11-03T16:33:25+08:00",
+      "id": "a95ade0a68fde6b99debf",
+      "title": "飞行员培训不统一，“阵风”首降印度航母后麻烦多",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8xk7NX10Bc5",
+      "published": "2026-11-03T06:49:43+08:00",
       "genre": "分析评论"
     },
     {
@@ -392,19 +392,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a089cce63b39bca0097e6",
-      "title": "联合国大会通过决议，任命波拉德为代理秘书长",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8z6jdlyiIQ6",
-      "published": "2026-12-24T06:26:11+08:00",
+      "id": "aa38bef10e7c0027a3f4a",
+      "title": "马克龙修改总统选举日期，梅朗雄怒了！",
+      "source": "天下事",
+      "url": "https://news.ifeng.com/c/8z7EU0EBrOm",
+      "published": "2026-12-24T13:34:02+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "aae3ff04123e16e1a792a",
-      "title": "陈赓的军事生涯：为何未能授予元帅军衔",
-      "source": "历史长河无尽头",
-      "url": "https://www.360kuai.com/9fbe51f1873d2c114",
-      "published": "2026-10-19T06:05:21.000Z",
+      "id": "a21fd1610d1fd7515a061",
+      "title": "张维为《这就是中国》第354期：工农红军踏出的山川战略密码",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/ZhangWeiWei/2026_10_25_905649_s.shtml",
+      "published": "2026-10-25 08:23:25",
       "genre": "分析评论"
     },
     {
@@ -424,19 +424,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae555f1dbab396fc6cf12",
-      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
-      "published": "2026-12-17 20:33:17",
-      "genre": "分析评论"
+      "id": "a24ddb2a6c66732715beb",
+      "title": "美高官发生激烈冲突！CIA局长冲进房间手戳对方：我要毁了你",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z6qYJe9FxE",
+      "published": "2026-12-24T08:04:13+08:00",
+      "genre": "新闻动态"
     },
     {
-      "id": "a95ade0a68fde6b99debf",
-      "title": "飞行员培训不统一，“阵风”首降印度航母后麻烦多",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8xk7NX10Bc5",
-      "published": "2026-11-03T06:49:43+08:00",
+      "id": "aae3ff04123e16e1a792a",
+      "title": "陈赓的军事生涯：为何未能授予元帅军衔",
+      "source": "历史长河无尽头",
+      "url": "https://www.360kuai.com/9fbe51f1873d2c114",
+      "published": "2026-10-19T06:05:21.000Z",
       "genre": "分析评论"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a9e588be507f58795b76a",
-      "title": "美媒：强大的中国正成为高新技术的输出国",
-      "source": "世界论见",
-      "url": "https://original.ifeng.com/c/8z5xzDISATS",
-      "published": "2026-12-23T19:22:17+08:00",
+      "id": "aba8c772134d7167a3d99",
+      "title": "一中国男子被从日本引渡到美国，参与诈骗美国人数十亿美元",
+      "source": "中国侨网",
+      "url": "https://news.ifeng.com/c/8z6oJMH83QO",
+      "published": "2026-12-24T07:26:50+08:00",
       "genre": "新闻动态"
     },
     {
@@ -488,12 +488,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aba3ca865969634da977c",
-      "title": "朴东灿：为什么在日韩，一谈中国就要被贴标签？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/ParkDongchan/2026_12_17_912497_s.shtml",
-      "published": "2026-12-17 08:55:44",
-      "genre": "分析评论"
+      "id": "aa99cc78db245f6ae9391",
+      "title": "联合国秘书长：全球外交领域最高的玻璃天花板已被打破",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8z6qYJe9G00",
+      "published": "2026-12-24T07:15:09+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a8c054800cc7f62323abc",
@@ -520,12 +520,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aad08d25adbe2d8e3eaad",
-      "title": "吴启讷| 世界各地谁在纪念孙中山：百年前毁家纾难救中国，百年后呢？",
+      "id": "a8acc053085262d8dcc9a",
+      "title": "2027年法国总统选举提前",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/wuqina/2026_12_17_912365_s.shtml",
-      "published": "2026-12-17 08:48:45",
-      "genre": "分析评论"
+      "url": "https://news.ifeng.com/c/8z6kxbgcOG4",
+      "published": "2026-12-24T07:10:13+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a8d2b0381d4a0043980d3",
@@ -552,11 +552,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a4716792069b746990377",
-      "title": "欧洲官员：库什纳纯属空谈，恰恰反映了特朗普政府的挫败感",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8z5Exm0gzLZ",
-      "published": "2026-12-23T08:59:47+08:00",
+      "id": "a7302f5197fdcc47e79ea",
+      "title": "旧案尘封60多年，巴西正式向9名中国公民道歉",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8z6kxbgcO8w",
+      "published": "2026-12-24T06:42:19+08:00",
       "genre": "新闻动态"
     },
     {
@@ -584,11 +584,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5db50af65938420c2fc5",
-      "title": "泽连斯基与特朗普通话后发声：新一批防空弹药很快运抵，感谢美国总统和所有美国人民支持",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8z5Akm6loiE",
-      "published": "2026-12-23T07:40:43+08:00",
+      "id": "a089cce63b39bca0097e6",
+      "title": "联合国大会通过决议，任命波拉德为代理秘书长",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8z6jdlyiIQ6",
+      "published": "2026-12-24T06:26:11+08:00",
       "genre": "新闻动态"
     },
     {
@@ -616,12 +616,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a355c282a20b7c3b561ff",
-      "title": "被警方追捕时，美国一男子将汽油泼在3岁儿子身上点燃后逃走",
+      "id": "ae555f1dbab396fc6cf12",
+      "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z593HqsDCM",
-      "published": "2026-12-23T07:40:20+08:00",
-      "genre": "新闻动态"
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_17_912872_s.shtml",
+      "published": "2026-12-17 20:33:17",
+      "genre": "分析评论"
     },
     {
       "id": "ac0c0dc2d0eed76a97875",
@@ -648,11 +648,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "adf8b75f717d904ef7c7a",
-      "title": "在“让盟友难受”这件事上，美国两党终于实现了空前团结",
-      "source": "牛弹琴",
-      "url": "https://news.ifeng.com/c/8z5Aik59e9q",
-      "published": "2026-12-23T07:30:02+08:00",
+      "id": "a9e588be507f58795b76a",
+      "title": "美媒：强大的中国正成为高新技术的输出国",
+      "source": "世界论见",
+      "url": "https://original.ifeng.com/c/8z5xzDISATS",
+      "published": "2026-12-23T19:22:17+08:00",
       "genre": "新闻动态"
     },
     {
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa31f37aef03afe890b7b",
-      "title": "巴西递交文书：向9名中国公民及其家人正式道歉",
-      "source": "新华社",
-      "url": "https://news.ifeng.com/c/8z4w6D1wBNl",
-      "published": "2026-12-23T04:42:04+08:00",
+      "id": "a4716792069b746990377",
+      "title": "欧洲官员：库什纳纯属空谈，恰恰反映了特朗普政府的挫败感",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8z5Exm0gzLZ",
+      "published": "2026-12-23T08:59:47+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,11 +712,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a59c9b04e6f01da5d39ca",
-      "title": "美国军营内被曝霉菌肆虐，5000名士兵紧急撤离",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z4fniNCAAj",
-      "published": "2026-12-22T23:48:18+08:00",
+      "id": "a5db50af65938420c2fc5",
+      "title": "泽连斯基与特朗普通话后发声：新一批防空弹药很快运抵，感谢美国总统和所有美国人民支持",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8z5Akm6loiE",
+      "published": "2026-12-23T07:40:43+08:00",
       "genre": "新闻动态"
     },
     {
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a3a7659d5f47f983fc50e",
-      "title": "中国半导体行业协会：全力支持政府采取必要措施，维护我国产业合法权益",
+      "id": "a355c282a20b7c3b561ff",
+      "title": "被警方追捕时，美国一男子将汽油泼在3岁儿子身上点燃后逃走",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z4Xq77nfux",
-      "published": "2026-12-22T22:39:48+08:00",
+      "url": "https://news.ifeng.com/c/8z593HqsDCM",
+      "published": "2026-12-23T07:40:20+08:00",
       "genre": "新闻动态"
     },
     {
@@ -776,11 +776,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0e7149b1d9396ca4d834",
-      "title": "蓝博洲：台湾真正有多少“统派”？还得回到“怎么认识中国共产党”的问题",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/lanbozhou/2026_12_21_913272_s.shtml",
-      "published": "2026-12-21 16:07:36",
+      "id": "adf8b75f717d904ef7c7a",
+      "title": "在“让盟友难受”这件事上，美国两党终于实现了空前团结",
+      "source": "牛弹琴",
+      "url": "https://news.ifeng.com/c/8z5Aik59e9q",
+      "published": "2026-12-23T07:30:02+08:00",
       "genre": "新闻动态"
     },
     {
@@ -800,11 +800,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ab5be09d06e991acda42b",
-      "title": "张化：副总统莎拉被弹劾，菲律宾政局将再陷动荡？",
+      "id": "a0e7149b1d9396ca4d834",
+      "title": "蓝博洲：台湾真正有多少“统派”？还得回到“怎么认识中国共产党”的问题",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/zhanghuayi/2026_12_18_912934_s.shtml",
-      "published": "2026-12-18 10:15:25",
+      "url": "https://www.guancha.cn/lanbozhou/2026_12_21_913272_s.shtml",
+      "published": "2026-12-21 16:07:36",
       "genre": "新闻动态"
     }
   ]
