@@ -1,18 +1,18 @@
 {
-  "revision": "0ec566b80d80b28b93d539d0",
+  "revision": "c85de4bf62ec025adb92bb52",
   "channels": {
-    "news": 26,
-    "military": 24,
+    "news": 25,
+    "military": 25,
     "history": 25,
     "culture": 25
   },
   "articles": [
     {
-      "id": "afa0e56a83aada5262131",
-      "title": "缠斗近两百年，美国为何死咬着古巴不放？",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8zB7uNr0oB2",
-      "published": "2026-12-26T22:07:47+08:00",
+      "id": "a8bd428234e9368b29b92",
+      "title": "亚当·图兹：中国不是“全球化最后的捍卫者”，而是另一种全球化的推动者",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/YaDang·TuZi/2026_12_27_913495_s.shtml",
+      "published": "2026-12-27 09:26:27",
       "genre": "分析评论"
     },
     {
@@ -40,11 +40,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a274bda489ac288450331",
-      "title": "拉斐尔·切：美国想要拉美“去中国化”，自己却拿不出任何替代方案",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/RafaelCh/2026_12_26_912679_s.shtml",
-      "published": "2026-12-26 06:59:50",
+      "id": "aa8b806e3ae2937525aac",
+      "title": "特朗普重构世界秩序，中美竞争进入规则之争",
+      "source": "凤凰周刊",
+      "url": "https://original.ifeng.com/c/8zC7RSj1bKG",
+      "published": "2026-12-27T12:00:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -72,11 +72,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a50bbd3f848302ebbc701",
-      "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
-      "source": "21世纪经济报道",
-      "url": "https://news.ifeng.com/c/8zATvuvDlIM",
-      "published": "2026-12-26T12:16:53+08:00",
+      "id": "afa0e56a83aada5262131",
+      "title": "缠斗近两百年，美国为何死咬着古巴不放？",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8zB7uNr0oB2",
+      "published": "2026-12-26T22:07:47+08:00",
       "genre": "分析评论"
     },
     {
@@ -104,11 +104,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a70df5144aa9a1aaac6c3",
-      "title": "“美国想要拉美‘去中国化’，自己却拿不出任何替代方案”",
+      "id": "a274bda489ac288450331",
+      "title": "拉斐尔·切：美国想要拉美“去中国化”，自己却拿不出任何替代方案",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8zA4QmFs1kS",
-      "published": "2026-12-26T07:00:13+08:00",
+      "url": "https://www.guancha.cn/RafaelCh/2026_12_26_912679_s.shtml",
+      "published": "2026-12-26 06:59:50",
       "genre": "分析评论"
     },
     {
@@ -136,19 +136,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5b561fc6612bfc385086",
-      "title": "两条与中国有关的运河，如何牵动东南亚？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_25_913910_s.shtml",
-      "published": "2026-12-25 19:02:37",
+      "id": "a50bbd3f848302ebbc701",
+      "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
+      "source": "21世纪经济报道",
+      "url": "https://news.ifeng.com/c/8zATvuvDlIM",
+      "published": "2026-12-26T12:16:53+08:00",
       "genre": "分析评论"
     },
     {
-      "id": "acfa86995fa157855611b",
-      "title": "欧洲打造“军事申根” 协议背后有三道考题",
-      "source": "新黄河",
-      "url": "https://mil.ifeng.com/c/8yn7ORJ2vOg",
-      "published": "2026-12-12T10:41:40+08:00",
+      "id": "abfd7e978e17c267c04f9",
+      "title": "张维为《这就是中国》第363集：红军——一支不可战胜的力量",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/ZhangWeiWei/2026_12_27_913987_s.shtml",
+      "published": "2026-12-27 09:24:45",
       "genre": "分析评论"
     },
     {
@@ -168,19 +168,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac171a0218d83263accdb",
-      "title": "一年少打26针，美国制药巨头为何愿为中国减肥药开出最高22亿美元？",
+      "id": "a70df5144aa9a1aaac6c3",
+      "title": "“美国想要拉美‘去中国化’，自己却拿不出任何替代方案”",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z9RoK7LQck",
-      "published": "2026-12-25T21:40:16+08:00",
+      "url": "https://news.ifeng.com/c/8zA4QmFs1kS",
+      "published": "2026-12-26T07:00:13+08:00",
       "genre": "分析评论"
     },
     {
-      "id": "ae85be9d209972a98d904",
-      "title": "“华盛顿”号航母撤出中东，特朗普：此刻打伊朗是严重错误",
-      "source": "前哨",
-      "url": "https://original.ifeng.com/c/8yCtxhmQ0Ev",
-      "published": "2026-11-20T15:08:47+08:00",
+      "id": "acfa86995fa157855611b",
+      "title": "欧洲打造“军事申根” 协议背后有三道考题",
+      "source": "新黄河",
+      "url": "https://mil.ifeng.com/c/8yn7ORJ2vOg",
+      "published": "2026-12-12T10:41:40+08:00",
       "genre": "分析评论"
     },
     {
@@ -200,19 +200,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a2c9f1f55921475f348aa",
-      "title": "美国想封杀中国光模块，又担心被反制",
+      "id": "a5b561fc6612bfc385086",
+      "title": "两条与中国有关的运河，如何牵动东南亚？",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z9EZqR4NZB",
-      "published": "2026-12-25T18:30:18+08:00",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_25_913910_s.shtml",
+      "published": "2026-12-25 19:02:37",
       "genre": "分析评论"
     },
     {
-      "id": "ac05eccf9c7ba9058cd4d",
-      "title": "中国054B最新升级！防空导弹、反舰导弹都有哪些令人振奋的改进？",
-      "source": "风闻社区",
-      "url": "https://news.ifeng.com/c/8yCTz9sfoxR",
-      "published": "2026-11-20T08:38:47+08:00",
+      "id": "ae85be9d209972a98d904",
+      "title": "“华盛顿”号航母撤出中东，特朗普：此刻打伊朗是严重错误",
+      "source": "前哨",
+      "url": "https://original.ifeng.com/c/8yCtxhmQ0Ev",
+      "published": "2026-11-20T15:08:47+08:00",
       "genre": "分析评论"
     },
     {
@@ -232,19 +232,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afa9115624f7a775eb889",
-      "title": "迈克尔·赫德森&拉迪卡·德赛：美国其实就是中央集权的计划经济，但由华尔街操盘",
+      "id": "ac171a0218d83263accdb",
+      "title": "一年少打26针，美国制药巨头为何愿为中国减肥药开出最高22亿美元？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/MichaelHudson/2026_12_25_913521_s.shtml",
-      "published": "2026-12-25 09:36:23",
+      "url": "https://news.ifeng.com/c/8z9RoK7LQck",
+      "published": "2026-12-25T21:40:16+08:00",
       "genre": "分析评论"
     },
     {
-      "id": "a08717d66d0413390262d",
-      "title": "港媒分析中国不放过高市言论背后棋局，将解决台湾问题称为“现代版平津战役”",
-      "source": "胡锡进",
-      "url": "https://news.ifeng.com/c/8y3JsaasaYO",
-      "published": "2026-11-14T20:22:14+08:00",
+      "id": "ac05eccf9c7ba9058cd4d",
+      "title": "中国054B最新升级！防空导弹、反舰导弹都有哪些令人振奋的改进？",
+      "source": "风闻社区",
+      "url": "https://news.ifeng.com/c/8yCTz9sfoxR",
+      "published": "2026-11-20T08:38:47+08:00",
       "genre": "分析评论"
     },
     {
@@ -264,19 +264,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac715b6c10758334d07be",
-      "title": "两人在泰游泳逃生，牵出跨国人口贩运案，背后还有美国的因素？",
+      "id": "a2c9f1f55921475f348aa",
+      "title": "美国想封杀中国光模块，又担心被反制",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z7jPldZHyy",
-      "published": "2026-12-24T21:00:13+08:00",
+      "url": "https://news.ifeng.com/c/8z9EZqR4NZB",
+      "published": "2026-12-25T18:30:18+08:00",
       "genre": "分析评论"
     },
     {
-      "id": "a21fd1610d1fd7515a061",
-      "title": "张维为《这就是中国》第354期：工农红军踏出的山川战略密码",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/ZhangWeiWei/2026_10_25_905649_s.shtml",
-      "published": "2026-10-25 08:23:25",
+      "id": "a08717d66d0413390262d",
+      "title": "港媒分析中国不放过高市言论背后棋局，将解决台湾问题称为“现代版平津战役”",
+      "source": "胡锡进",
+      "url": "https://news.ifeng.com/c/8y3JsaasaYO",
+      "published": "2026-11-14T20:22:14+08:00",
       "genre": "分析评论"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6ac352c99ef2b6572366",
-      "title": "德国没有中美这样的AI成就，教育失败了？",
+      "id": "afa9115624f7a775eb889",
+      "title": "迈克尔·赫德森&拉迪卡·德赛：美国其实就是中央集权的计划经济，但由华尔街操盘",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
-      "published": "2026-12-24 12:03:50",
+      "url": "https://www.guancha.cn/MichaelHudson/2026_12_25_913521_s.shtml",
+      "published": "2026-12-25 09:36:23",
       "genre": "分析评论"
     },
     {
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a57ffdc4cedd9112400b8",
-      "title": "美国祭出“知识禁运”这张牌，中国的工程师红利还能持续多久？",
-      "source": "码头青年",
-      "url": "https://news.ifeng.com/c/8z7GjLbjWyn",
-      "published": "2026-12-24T13:55:25+08:00",
+      "id": "ac715b6c10758334d07be",
+      "title": "两人在泰游泳逃生，牵出跨国人口贩运案，背后还有美国的因素？",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z7jPldZHyy",
+      "published": "2026-12-24T21:00:13+08:00",
       "genre": "分析评论"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac12219416178c6623455",
-      "title": "在华25年的美国人看中美AI之争：决定胜负的不是模型，而是社会吸收冲击的力量",
+      "id": "a6ac352c99ef2b6572366",
+      "title": "德国没有中美这样的AI成就，教育失败了？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/JoshuaCooperRamo/2026_12_23_912522_s.shtml",
-      "published": "2026-12-23 08:10:28",
+      "url": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
+      "published": "2026-12-24 12:03:50",
       "genre": "分析评论"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "acd15d35448a0cc22c78d",
-      "title": "枪杀医保CEO的路易吉，为何被美国人视作英雄？",
-      "source": "Vista看天下",
-      "url": "https://news.ifeng.com/c/8z2CDbGMYmG",
-      "published": "2026-12-21T12:42:51+08:00",
+      "id": "a57ffdc4cedd9112400b8",
+      "title": "美国祭出“知识禁运”这张牌，中国的工程师红利还能持续多久？",
+      "source": "码头青年",
+      "url": "https://news.ifeng.com/c/8z7GjLbjWyn",
+      "published": "2026-12-24T13:55:25+08:00",
       "genre": "分析评论"
     },
     {
@@ -424,19 +424,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a1e5494df4979cf74b7de",
-      "title": "菲前副总统质疑裁决合法性，拟挑战弹劾法庭裁决",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8zBmrykOBDd",
-      "published": "2026-12-27T07:29:21+08:00",
-      "genre": "新闻动态"
+      "id": "ac12219416178c6623455",
+      "title": "在华25年的美国人看中美AI之争：决定胜负的不是模型，而是社会吸收冲击的力量",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/JoshuaCooperRamo/2026_12_23_912522_s.shtml",
+      "published": "2026-12-23 08:10:28",
+      "genre": "分析评论"
     },
     {
-      "id": "aae3ff04123e16e1a792a",
-      "title": "陈赓的军事生涯：为何未能授予元帅军衔",
-      "source": "历史长河无尽头",
-      "url": "https://www.360kuai.com/9fbe51f1873d2c114",
-      "published": "2026-10-19T06:05:21.000Z",
+      "id": "a21fd1610d1fd7515a061",
+      "title": "张维为《这就是中国》第354期：工农红军踏出的山川战略密码",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/ZhangWeiWei/2026_10_25_905649_s.shtml",
+      "published": "2026-10-25 08:23:25",
       "genre": "分析评论"
     },
     {
@@ -456,19 +456,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afcc0b7af05f86e552ebd",
-      "title": "美国对飞往迈阿密航班管制延长，距古巴仅150公里",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8zBXGtoLTKA",
-      "published": "2026-12-27T06:20:12+08:00",
-      "genre": "新闻动态"
+      "id": "acd15d35448a0cc22c78d",
+      "title": "枪杀医保CEO的路易吉，为何被美国人视作英雄？",
+      "source": "Vista看天下",
+      "url": "https://news.ifeng.com/c/8z2CDbGMYmG",
+      "published": "2026-12-21T12:42:51+08:00",
+      "genre": "分析评论"
     },
     {
-      "id": "ab9eebd2d8c252d688e07",
-      "title": "巴里·希利：“澳大利亚拿24枚导弹‘威慑中国’？这不是战略，是愚蠢”",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/BarryHealy/2026_10_16_903500_s.shtml",
-      "published": "2026-10-16 08:13:05",
+      "id": "aae3ff04123e16e1a792a",
+      "title": "陈赓的军事生涯：为何未能授予元帅军衔",
+      "source": "历史长河无尽头",
+      "url": "https://www.360kuai.com/9fbe51f1873d2c114",
+      "published": "2026-10-19T06:05:21.000Z",
       "genre": "分析评论"
     },
     {
@@ -488,20 +488,20 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aac01e7d00804a41a0827",
-      "title": "“2027年可能是美国分崩离析的一年”",
-      "source": "世界论见",
-      "url": "https://original.ifeng.com/c/8zBUHWWKqOl",
-      "published": "2026-12-27T05:39:23+08:00",
+      "id": "a1af25b8ad82fac368372",
+      "title": "一国宣布从古巴撤走外交人员，美国表态",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8zC40yTd4wz",
+      "published": "2026-12-27T11:25:23+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a8c054800cc7f62323abc",
-      "title": "“赤子同心补金瓯”台胞抗日史料图文展河南省巡展启动",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/10-23/10720060.shtml",
-      "published": "2026年10月23日 21:27",
-      "genre": "战史回忆"
+      "id": "ab9eebd2d8c252d688e07",
+      "title": "巴里·希利：“澳大利亚拿24枚导弹‘威慑中国’？这不是战略，是愚蠢”",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/BarryHealy/2026_10_16_903500_s.shtml",
+      "published": "2026-10-16 08:13:05",
+      "genre": "分析评论"
     },
     {
       "id": "a2d1c67b45a5db6b32c6c",
@@ -520,20 +520,20 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a7966d83a370efdd7b4a1",
-      "title": "多名成员被捕后，伊拉克“真主旅”预警：远离美国使馆",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8zB5WMII6SH",
-      "published": "2026-12-26T20:03:56+08:00",
+      "id": "a4318373c5f49d6310a2c",
+      "title": "特朗普要对古巴动武了？美国候任众议长发声",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8zBzb4fnkZf",
+      "published": "2026-12-27T10:34:57+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a8d2b0381d4a0043980d3",
-      "title": "当营救变成“避险”，美军航母成了无人艇的陪衬",
-      "source": "前哨",
-      "url": "https://mil.ifeng.com/c/8tqOyU6X06L",
-      "published": "2026-06-10T15:53:57+08:00",
-      "genre": "分析评论"
+      "id": "a8c054800cc7f62323abc",
+      "title": "“赤子同心补金瓯”台胞抗日史料图文展河南省巡展启动",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/10-23/10720060.shtml",
+      "published": "2026年10月23日 21:27",
+      "genre": "战史回忆"
     },
     {
       "id": "aa8ebaef137e5b72dc23f",
@@ -552,19 +552,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a281b3c05ca7373d07c8e",
-      "title": "塞尔维亚爆炸事件，欧洲怀疑俄罗斯，美国为何谨慎？",
-      "source": "新闻今日谈",
-      "url": "https://original.ifeng.com/c/8zAxmyV4S2c",
-      "published": "2026-12-26T19:42:22+08:00",
+      "id": "a1e5494df4979cf74b7de",
+      "title": "菲前副总统质疑裁决合法性，拟挑战弹劾法庭裁决",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8zBmrykOBDd",
+      "published": "2026-12-27T07:29:21+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a1783c6539437d4dbfaad",
-      "title": "（长征胜利90周年）巍巍大别山红旗不倒，老区如何走好发展新路？",
-      "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/10-29/10722638.shtml",
-      "published": "2026年10月29日 11:38",
+      "id": "a8d2b0381d4a0043980d3",
+      "title": "当营救变成“避险”，美军航母成了无人艇的陪衬",
+      "source": "前哨",
+      "url": "https://mil.ifeng.com/c/8tqOyU6X06L",
+      "published": "2026-06-10T15:53:57+08:00",
       "genre": "分析评论"
     },
     {
@@ -584,19 +584,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "abdb33220d850487a4d79",
-      "title": "89岁院士回应被叫“中国最帅院士”：不喜欢这个称号",
-      "source": "央视网",
-      "url": "https://news.ifeng.com/c/8zB4d5yqYWo",
-      "published": "2026-12-26T19:24:50+08:00",
+      "id": "afcc0b7af05f86e552ebd",
+      "title": "美国对飞往迈阿密航班管制延长，距古巴仅150公里",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8zBXGtoLTKA",
+      "published": "2026-12-27T06:20:12+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "ab1ad8da6e9b5cc923825",
-      "title": "广东5位代表分享奋斗故事：如何走好我们这一代人的长征路？",
+      "id": "a1783c6539437d4dbfaad",
+      "title": "（长征胜利90周年）巍巍大别山红旗不倒，老区如何走好发展新路？",
       "source": "中国新闻网",
-      "url": "https://www.chinanews.com.cn/sh/2026/10-26/10721411.shtml",
-      "published": "2026年10月26日 22:10",
+      "url": "https://www.chinanews.com.cn/sh/2026/10-29/10722638.shtml",
+      "published": "2026年10月29日 11:38",
       "genre": "分析评论"
     },
     {
@@ -616,20 +616,20 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ab46d99e774dab7deb701",
-      "title": "孙喜民，已任济南市政府党组书记",
-      "source": "政知见",
-      "url": "https://news.ifeng.com/c/8zAwkvq6DyF",
-      "published": "2026-12-26T19:11:52+08:00",
+      "id": "aac01e7d00804a41a0827",
+      "title": "“2027年可能是美国分崩离析的一年”",
+      "source": "世界论见",
+      "url": "https://original.ifeng.com/c/8zBUHWWKqOl",
+      "published": "2026-12-27T05:39:23+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "ac0c0dc2d0eed76a97875",
-      "title": "汾酒·凤凰军机处丨海空主力不断迭代 专家介绍航展上的“新质战斗力”",
-      "source": "军机处",
-      "url": "https://mil.ifeng.com/c/8xVPRezymQQ",
-      "published": "2026-11-09T16:05:14+08:00",
-      "genre": "战史回忆"
+      "id": "ab1ad8da6e9b5cc923825",
+      "title": "广东5位代表分享奋斗故事：如何走好我们这一代人的长征路？",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/10-26/10721411.shtml",
+      "published": "2026年10月26日 22:10",
+      "genre": "分析评论"
     },
     {
       "id": "a93d59ea8401654491030",
@@ -648,19 +648,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aef79611dc89aede9abed",
-      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
-      "source": "文化纵横",
-      "url": "https://news.ifeng.com/c/8z113Raq4cz",
-      "published": "2026-12-20T17:30:28+08:00",
-      "genre": "分析评论"
+      "id": "a7966d83a370efdd7b4a1",
+      "title": "多名成员被捕后，伊拉克“真主旅”预警：远离美国使馆",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8zB5WMII6SH",
+      "published": "2026-12-26T20:03:56+08:00",
+      "genre": "新闻动态"
     },
     {
-      "id": "a2324d18cdbbd935ab04c",
-      "title": "日剧歪曲历史离谱抹黑中国，被中国网民痛批",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8xWzGUbgh1v",
-      "published": "2026-10-26T08:10:02+08:00",
+      "id": "ac0c0dc2d0eed76a97875",
+      "title": "汾酒·凤凰军机处丨海空主力不断迭代 专家介绍航展上的“新质战斗力”",
+      "source": "军机处",
+      "url": "https://mil.ifeng.com/c/8xVPRezymQQ",
+      "published": "2026-11-09T16:05:14+08:00",
       "genre": "战史回忆"
     },
     {
@@ -680,20 +680,20 @@
       "genre": "人物与往事"
     },
     {
-      "id": "accb10bc364700527622f",
-      "title": "新的芯片法案到底卡住了中国什么",
-      "source": "报人刘亚东",
-      "url": "https://news.ifeng.com/c/8zAU9Z7A7PW",
-      "published": "2026-12-26T12:05:05+08:00",
+      "id": "a281b3c05ca7373d07c8e",
+      "title": "塞尔维亚爆炸事件，欧洲怀疑俄罗斯，美国为何谨慎？",
+      "source": "新闻今日谈",
+      "url": "https://original.ifeng.com/c/8zAxmyV4S2c",
+      "published": "2026-12-26T19:42:22+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "abcdb21e0681dbd4f7a6a",
-      "title": "波兰官员：不必等北约决定，波兰可直接对俄开战",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8yUjAqBSzYq",
-      "published": "2026-12-01T08:42:23+08:00",
-      "genre": "分析评论"
+      "id": "a2324d18cdbbd935ab04c",
+      "title": "日剧歪曲历史离谱抹黑中国，被中国网民痛批",
+      "source": "环球网",
+      "url": "https://news.ifeng.com/c/8xWzGUbgh1v",
+      "published": "2026-10-26T08:10:02+08:00",
+      "genre": "战史回忆"
     },
     {
       "id": "aff097fd7529d7fc3bb6c",
@@ -712,19 +712,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae066a07b4831c8553dde",
-      "title": "中国第3条跨省地铁，诞生",
-      "source": "国民经略",
-      "url": "https://news.ifeng.com/c/8zALQ1PV5AH",
-      "published": "2026-12-26T10:37:08+08:00",
+      "id": "abdb33220d850487a4d79",
+      "title": "89岁院士回应被叫“中国最帅院士”：不喜欢这个称号",
+      "source": "央视网",
+      "url": "https://news.ifeng.com/c/8zB4d5yqYWo",
+      "published": "2026-12-26T19:24:50+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "a979826c3d2966ef157b4",
-      "title": "放弃部分领土加入北约？乌克兰总统回应",
-      "source": "环球网",
-      "url": "https://news.ifeng.com/c/8y5h6uGwZFV",
-      "published": "2026-11-16T06:45:47+08:00",
+      "id": "abcdb21e0681dbd4f7a6a",
+      "title": "波兰官员：不必等北约决定，波兰可直接对俄开战",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8yUjAqBSzYq",
+      "published": "2026-12-01T08:42:23+08:00",
       "genre": "分析评论"
     },
     {
@@ -744,19 +744,19 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a3b65176f679830d7143c",
-      "title": "流失80载，子弹库帛书《四时令》回归中国",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8zAKxEgalae",
-      "published": "2026-12-26T10:03:01+08:00",
+      "id": "ab46d99e774dab7deb701",
+      "title": "孙喜民，已任济南市政府党组书记",
+      "source": "政知见",
+      "url": "https://news.ifeng.com/c/8zAwkvq6DyF",
+      "published": "2026-12-26T19:11:52+08:00",
       "genre": "新闻动态"
     },
     {
-      "id": "ac6c23d189a60e749df95",
-      "title": "“玄龙”如何隐身？攻击-11无人机更多硬核实力揭秘",
+      "id": "a979826c3d2966ef157b4",
+      "title": "放弃部分领土加入北约？乌克兰总统回应",
       "source": "环球网",
-      "url": "https://mil.ifeng.com/c/8xy1feQB5b3",
-      "published": "2026-11-12T06:37:01+08:00",
+      "url": "https://news.ifeng.com/c/8y5h6uGwZFV",
+      "published": "2026-11-16T06:45:47+08:00",
       "genre": "分析评论"
     },
     {
@@ -776,12 +776,20 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a80950cfe2e7b37ec774f",
-      "title": "新潮观鱼对话奥斯卡中国评委单佐龙：只有《欢迎来龙餐馆》“冲奥”没走这条路",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/shanzuolong/2026_12_24_913821_s.shtml",
-      "published": "2026-12-24 16:37:58",
-      "genre": "新闻动态"
+      "id": "aef79611dc89aede9abed",
+      "title": "英国大学的“中国班”，揭开英政府最尴尬的一笔账",
+      "source": "文化纵横",
+      "url": "https://news.ifeng.com/c/8z113Raq4cz",
+      "published": "2026-12-20T17:30:28+08:00",
+      "genre": "分析评论"
+    },
+    {
+      "id": "ac6c23d189a60e749df95",
+      "title": "“玄龙”如何隐身？攻击-11无人机更多硬核实力揭秘",
+      "source": "环球网",
+      "url": "https://mil.ifeng.com/c/8xy1feQB5b3",
+      "published": "2026-11-12T06:37:01+08:00",
+      "genre": "分析评论"
     },
     {
       "id": "aedc082fb68c44fa7ccfd",
@@ -798,14 +806,6 @@
       "url": "https://www.sohu.com/a/1096192849_120020376",
       "published": "2026-11-02 17:49",
       "genre": "人物与往事"
-    },
-    {
-      "id": "a0add15d2176a5951e636",
-      "title": "马凯硕：中国明明有力量却不动手，这相当了不起",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/MaKaiShuo/2026_12_24_913655_s.shtml",
-      "published": "2026-12-24 13:56:07",
-      "genre": "新闻动态"
     }
   ]
 }
