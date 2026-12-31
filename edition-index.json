@@ -1,5 +1,5 @@
 {
-  "revision": "c0ea9ede9b9ff6279ce771ff",
+  "revision": "582e06bdcf2f8e9c63b943e8",
   "channels": {
     "news": 25,
     "military": 25,
@@ -8,11 +8,11 @@
   },
   "articles": [
     {
-      "id": "a23b9aec19dec5886ee9d",
-      "title": "蔡翠红：美国试图拉起“AI铁幕”，全球科技产业将被迫选边站？",
+      "id": "a4c7aded28dbb5f99273e",
+      "title": "古巴学者埃内斯托·多明格斯|我想对美国侵略者说：古巴走自己的路，难道也是一种“罪”吗？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/caicuihong/2026_12_30_914429_s.shtml",
-      "published": "2026-12-30 07:49:25",
+      "url": "https://www.guancha.cn/ErnestoDomínguez/2026_12_31_914549_s.shtml",
+      "published": "2026-12-31 08:40:11",
       "genre": "分析评论"
     },
     {
@@ -40,11 +40,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ae4ce7f053e177aa21c86",
-      "title": "墨西哥人培育的种子，为何被说成美国人拯救世界的故事？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/guanshiyin/2026_12_29_913531_s.shtml",
-      "published": "2026-12-29 13:17:13",
+      "id": "afbad41798d9b297bcf3f",
+      "title": "人民日报评论：在美国“最严禁令”面前，中国何以不慌张",
+      "source": "人民日报评论",
+      "url": "https://news.ifeng.com/c/8zIUsgdjWd8",
+      "published": "2026-12-31T08:35:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -72,11 +72,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ad8e996562e29a0704df6",
-      "title": "抓走了马杜罗，美国为何没对古巴领导人下手？",
+      "id": "a23b9aec19dec5886ee9d",
+      "title": "蔡翠红：美国试图拉起“AI铁幕”，全球科技产业将被迫选边站？",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8zFHtmzs4Jj",
-      "published": "2026-12-29T09:59:09+08:00",
+      "url": "https://www.guancha.cn/caicuihong/2026_12_30_914429_s.shtml",
+      "published": "2026-12-30 07:49:25",
       "genre": "分析评论"
     },
     {
@@ -104,11 +104,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a166d9999bc54c4f006b3",
-      "title": "美国为何此时对古巴动手？“精准打击”背后的政治算计",
+      "id": "ae4ce7f053e177aa21c86",
+      "title": "墨西哥人培育的种子，为何被说成美国人拯救世界的故事？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_28_914305_s.shtml",
-      "published": "2026-12-28 21:00:01",
+      "url": "https://www.guancha.cn/guanshiyin/2026_12_29_913531_s.shtml",
+      "published": "2026-12-29 13:17:13",
       "genre": "分析评论"
     },
     {
@@ -136,11 +136,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6a38fffe59b4bf1d9e2a",
-      "title": "刘典|美国对古巴动武的代价: 数据分析、风险评估与情景推演",
+      "id": "ad8e996562e29a0704df6",
+      "title": "抓走了马杜罗，美国为何没对古巴领导人下手？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/LiuDian/2026_12_28_914302_s.shtml",
-      "published": "2026-12-28 16:45:05",
+      "url": "https://news.ifeng.com/c/8zFHtmzs4Jj",
+      "published": "2026-12-29T09:59:09+08:00",
       "genre": "分析评论"
     },
     {
@@ -168,11 +168,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a2ff5af6b706b3b141971",
-      "title": "印度学者：与美国关系微妙，印度在“多方结盟”？能有多大收获？",
+      "id": "a166d9999bc54c4f006b3",
+      "title": "美国为何此时对古巴动手？“精准打击”背后的政治算计",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/PacificPolarity/2026_12_28_912711_s.shtml",
-      "published": "2026-12-28 08:14:05",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_28_914305_s.shtml",
+      "published": "2026-12-28 21:00:01",
       "genre": "分析评论"
     },
     {
@@ -200,11 +200,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a8bd428234e9368b29b92",
-      "title": "亚当·图兹：中国不是“全球化最后的捍卫者”，而是另一种全球化的推动者",
+      "id": "a6a38fffe59b4bf1d9e2a",
+      "title": "刘典|美国对古巴动武的代价: 数据分析、风险评估与情景推演",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/YaDang·TuZi/2026_12_27_913495_s.shtml",
-      "published": "2026-12-27 09:26:27",
+      "url": "https://www.guancha.cn/LiuDian/2026_12_28_914302_s.shtml",
+      "published": "2026-12-28 16:45:05",
       "genre": "分析评论"
     },
     {
@@ -232,11 +232,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa8b806e3ae2937525aac",
-      "title": "特朗普重构世界秩序，中美竞争进入规则之争",
-      "source": "凤凰周刊",
-      "url": "https://original.ifeng.com/c/8zC7RSj1bKG",
-      "published": "2026-12-27T12:00:00+08:00",
+      "id": "a2ff5af6b706b3b141971",
+      "title": "印度学者：与美国关系微妙，印度在“多方结盟”？能有多大收获？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/PacificPolarity/2026_12_28_912711_s.shtml",
+      "published": "2026-12-28 08:14:05",
       "genre": "分析评论"
     },
     {
@@ -264,11 +264,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afa0e56a83aada5262131",
-      "title": "缠斗近两百年，美国为何死咬着古巴不放？",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8zB7uNr0oB2",
-      "published": "2026-12-26T22:07:47+08:00",
+      "id": "a8bd428234e9368b29b92",
+      "title": "亚当·图兹：中国不是“全球化最后的捍卫者”，而是另一种全球化的推动者",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/YaDang·TuZi/2026_12_27_913495_s.shtml",
+      "published": "2026-12-27 09:26:27",
       "genre": "分析评论"
     },
     {
@@ -296,11 +296,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a274bda489ac288450331",
-      "title": "拉斐尔·切：美国想要拉美“去中国化”，自己却拿不出任何替代方案",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/RafaelCh/2026_12_26_912679_s.shtml",
-      "published": "2026-12-26 06:59:50",
+      "id": "aa8b806e3ae2937525aac",
+      "title": "特朗普重构世界秩序，中美竞争进入规则之争",
+      "source": "凤凰周刊",
+      "url": "https://original.ifeng.com/c/8zC7RSj1bKG",
+      "published": "2026-12-27T12:00:00+08:00",
       "genre": "分析评论"
     },
     {
@@ -328,11 +328,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a50bbd3f848302ebbc701",
-      "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
-      "source": "21世纪经济报道",
-      "url": "https://news.ifeng.com/c/8zATvuvDlIM",
-      "published": "2026-12-26T12:16:53+08:00",
+      "id": "afa0e56a83aada5262131",
+      "title": "缠斗近两百年，美国为何死咬着古巴不放？",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8zB7uNr0oB2",
+      "published": "2026-12-26T22:07:47+08:00",
       "genre": "分析评论"
     },
     {
@@ -360,11 +360,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a70df5144aa9a1aaac6c3",
-      "title": "“美国想要拉美‘去中国化’，自己却拿不出任何替代方案”",
+      "id": "a274bda489ac288450331",
+      "title": "拉斐尔·切：美国想要拉美“去中国化”，自己却拿不出任何替代方案",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8zA4QmFs1kS",
-      "published": "2026-12-26T07:00:13+08:00",
+      "url": "https://www.guancha.cn/RafaelCh/2026_12_26_912679_s.shtml",
+      "published": "2026-12-26 06:59:50",
       "genre": "分析评论"
     },
     {
@@ -392,11 +392,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a5b561fc6612bfc385086",
-      "title": "两条与中国有关的运河，如何牵动东南亚？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_25_913910_s.shtml",
-      "published": "2026-12-25 19:02:37",
+      "id": "a50bbd3f848302ebbc701",
+      "title": "人民日报三谈警惕所谓“经济寒冬论”流感病毒",
+      "source": "21世纪经济报道",
+      "url": "https://news.ifeng.com/c/8zATvuvDlIM",
+      "published": "2026-12-26T12:16:53+08:00",
       "genre": "分析评论"
     },
     {
@@ -424,11 +424,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac171a0218d83263accdb",
-      "title": "一年少打26针，美国制药巨头为何愿为中国减肥药开出最高22亿美元？",
+      "id": "a70df5144aa9a1aaac6c3",
+      "title": "“美国想要拉美‘去中国化’，自己却拿不出任何替代方案”",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z9RoK7LQck",
-      "published": "2026-12-25T21:40:16+08:00",
+      "url": "https://news.ifeng.com/c/8zA4QmFs1kS",
+      "published": "2026-12-26T07:00:13+08:00",
       "genre": "分析评论"
     },
     {
@@ -456,11 +456,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a2c9f1f55921475f348aa",
-      "title": "美国想封杀中国光模块，又担心被反制",
+      "id": "a5b561fc6612bfc385086",
+      "title": "两条与中国有关的运河，如何牵动东南亚？",
       "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z9EZqR4NZB",
-      "published": "2026-12-25T18:30:18+08:00",
+      "url": "https://www.guancha.cn/GuoJi·ZhanLue/2026_12_25_913910_s.shtml",
+      "published": "2026-12-25 19:02:37",
       "genre": "分析评论"
     },
     {
@@ -488,11 +488,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "afa9115624f7a775eb889",
-      "title": "迈克尔·赫德森&拉迪卡·德赛：美国其实就是中央集权的计划经济，但由华尔街操盘",
+      "id": "ac171a0218d83263accdb",
+      "title": "一年少打26针，美国制药巨头为何愿为中国减肥药开出最高22亿美元？",
       "source": "观察者网",
-      "url": "https://www.guancha.cn/MichaelHudson/2026_12_25_913521_s.shtml",
-      "published": "2026-12-25 09:36:23",
+      "url": "https://news.ifeng.com/c/8z9RoK7LQck",
+      "published": "2026-12-25T21:40:16+08:00",
       "genre": "分析评论"
     },
     {
@@ -520,12 +520,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a96c2e67c55ec7b8e49a9",
-      "title": "局势紧张之际，伊朗公布最高领袖罕见照片",
-      "source": "东西问",
-      "url": "https://news.ifeng.com/c/8zIO3fL5p21",
-      "published": "2026-12-31T06:21:52+08:00",
-      "genre": "新闻动态"
+      "id": "a2c9f1f55921475f348aa",
+      "title": "美国想封杀中国光模块，又担心被反制",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z9EZqR4NZB",
+      "published": "2026-12-25T18:30:18+08:00",
+      "genre": "分析评论"
     },
     {
       "id": "ab9eebd2d8c252d688e07",
@@ -552,12 +552,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a23ef13ab1dc215ae583c",
-      "title": "金正恩：2027年要更加重视发展同中国的关系",
-      "source": "央视新闻",
-      "url": "https://news.ifeng.com/c/8zHwFjs7OOy",
-      "published": "2026-12-31T00:11:38+08:00",
-      "genre": "新闻动态"
+      "id": "afa9115624f7a775eb889",
+      "title": "迈克尔·赫德森&拉迪卡·德赛：美国其实就是中央集权的计划经济，但由华尔街操盘",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/MichaelHudson/2026_12_25_913521_s.shtml",
+      "published": "2026-12-25 09:36:23",
+      "genre": "分析评论"
     },
     {
       "id": "a8c054800cc7f62323abc",
@@ -584,12 +584,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "ac715b6c10758334d07be",
-      "title": "两人在泰游泳逃生，牵出跨国人口贩运案，背后还有美国的因素？",
-      "source": "观察者网",
-      "url": "https://news.ifeng.com/c/8z7jPldZHyy",
-      "published": "2026-12-24T21:00:13+08:00",
-      "genre": "分析评论"
+      "id": "a5cd06ed056fd43046ea5",
+      "title": "联合国选不出新任秘书长，英国前首相被曝幕后进行强力干预",
+      "source": "全球速报",
+      "url": "https://original.ifeng.com/c/8zITIwNWt7z",
+      "published": "2026-12-31T08:17:37+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "a8d2b0381d4a0043980d3",
@@ -616,11 +616,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a0b0c4620f6776dd67531",
-      "title": "数千美国人滞留古巴：大使馆不帮忙，我们被当地人的善良热情震撼",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8zHdYlMA3Im",
-      "published": "2026-12-30T20:35:17+08:00",
+      "id": "a56936edf6380373bceb2",
+      "title": "经济低迷，默茨吃老本：德国仍然是世界第三大经济体",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8zITIHWi8HV",
+      "published": "2026-12-31T08:05:12+08:00",
       "genre": "新闻动态"
     },
     {
@@ -648,12 +648,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6ac352c99ef2b6572366",
-      "title": "德国没有中美这样的AI成就，教育失败了？",
-      "source": "观察者网",
-      "url": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
-      "published": "2026-12-24 12:03:50",
-      "genre": "分析评论"
+      "id": "a96c2e67c55ec7b8e49a9",
+      "title": "局势紧张之际，伊朗公布最高领袖罕见照片",
+      "source": "东西问",
+      "url": "https://news.ifeng.com/c/8zIO3fL5p21",
+      "published": "2026-12-31T06:21:52+08:00",
+      "genre": "新闻动态"
     },
     {
       "id": "ab1ad8da6e9b5cc923825",
@@ -680,11 +680,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a32fb2852ea5756065b97",
-      "title": "芬兰总统：普京道歉，这确实很罕见",
-      "source": "看看新闻",
-      "url": "https://news.ifeng.com/c/8zHZu7x80wT",
-      "published": "2026-12-30T19:00:02+08:00",
+      "id": "a23ef13ab1dc215ae583c",
+      "title": "金正恩：2027年要更加重视发展同中国的关系",
+      "source": "央视新闻",
+      "url": "https://news.ifeng.com/c/8zHwFjs7OOy",
+      "published": "2026-12-31T00:11:38+08:00",
       "genre": "新闻动态"
     },
     {
@@ -712,12 +712,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "aa18c01ba4fd6a52c6691",
-      "title": "菲律宾移民局抓捕14名中国人，涉嫌逾期逗留、未经许可工作、未持有有效证件等",
-      "source": "中国侨网",
-      "url": "https://news.ifeng.com/c/8zHXFCehOqy",
-      "published": "2026-12-30T18:21:54+08:00",
-      "genre": "新闻动态"
+      "id": "ac715b6c10758334d07be",
+      "title": "两人在泰游泳逃生，牵出跨国人口贩运案，背后还有美国的因素？",
+      "source": "观察者网",
+      "url": "https://news.ifeng.com/c/8z7jPldZHyy",
+      "published": "2026-12-24T21:00:13+08:00",
+      "genre": "分析评论"
     },
     {
       "id": "a2324d18cdbbd935ab04c",
@@ -744,11 +744,11 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a6b12449ed386f349b8c5",
-      "title": "岛内学者：特朗普强调“中国台湾”有三层目的",
-      "source": "海峡导报",
-      "url": "https://news.ifeng.com/c/8zHWghyqgKJ",
-      "published": "2026-12-30T18:13:37+08:00",
+      "id": "a0b0c4620f6776dd67531",
+      "title": "数千美国人滞留古巴：大使馆不帮忙，我们被当地人的善良热情震撼",
+      "source": "天下事",
+      "url": "https://original.ifeng.com/c/8zHdYlMA3Im",
+      "published": "2026-12-30T20:35:17+08:00",
       "genre": "新闻动态"
     },
     {
@@ -776,12 +776,12 @@
       "genre": "人物与往事"
     },
     {
-      "id": "a7680e7d8835f5edf0e10",
-      "title": "以色列曾向美国提供情报：古巴收到伊朗无人机，会袭击海湖庄园",
-      "source": "天下事",
-      "url": "https://original.ifeng.com/c/8zHQmM8DqEH",
-      "published": "2026-12-30T17:33:36+08:00",
-      "genre": "新闻动态"
+      "id": "a6ac352c99ef2b6572366",
+      "title": "德国没有中美这样的AI成就，教育失败了？",
+      "source": "观察者网",
+      "url": "https://www.guancha.cn/liqiandeguo/2026_12_24_913105_s.shtml",
+      "published": "2026-12-24 12:03:50",
+      "genre": "分析评论"
     },
     {
       "id": "a979826c3d2966ef157b4",
